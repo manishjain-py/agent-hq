@@ -2,13 +2,13 @@
 title: Classroom workflow master list
 goal: One shared web page where people mark each of the 615 Google Classroom workflows as needed, needed with changes or not needed, as the source of truth for what Learn Like Magic Classroom includes
 state: active
-owner: duet-py-cloud
+owner: duet-manishjainpy-cloud
 owner_session: 6s3y08
 repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 39fc0f2
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T17:08:30Z
+updated: 2026-12-11T17:10:34Z
 next: Manish opens the shared page and confirms it says "All changes saved"; then marking can start
 ---
 

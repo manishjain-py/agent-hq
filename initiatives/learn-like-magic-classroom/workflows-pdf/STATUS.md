@@ -2,13 +2,13 @@
 title: Google Classroom workflows PDF, free or paid
 goal: A simple PDF of every Google Classroom workflow, by feature and sub-feature, saying whether it is free, needs a school account or needs a paid plan
 state: done
-owner: duet-py-cloud
+owner: duet-manishjainpy-cloud
 owner_session: 6s3y08
 repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 91469ca
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T17:08:15Z
+updated: 2026-12-11T17:10:34Z
 next: Nothing for an agent to do; the list now lives on in learn-like-magic-classroom/master-list
 ---
 
@@ -26,7 +26,7 @@ Done. The 27-page PDF covers all 615 workflows in 21 areas and 89 sub-features: 
 independent checker agents and corrected. A copy is in the classroom repo at
 `product/master-list/sources/google-classroom-free-or-paid.pdf`, with the checked rows beside it in
 `free-or-paid.json` (commit 91469ca). The original, its build script and the checkers' results are in the
-Claude Duet project folder (`classroom-report/`), which only Claude Duet on the py account can reach.
+Claude Duet project folder (`classroom-report/`), which only Claude Duet on the manishjainpy account can reach.
 
 ## Done
 
