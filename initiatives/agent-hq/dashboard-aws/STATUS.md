@@ -5,10 +5,10 @@ state: active
 owner: codex-pending-mac48
 owner_session: qil0x8
 repos: manishjain-py/agent-hq@main
-last_commit: 2ec82b2
+last_commit: 4b4a81c
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T15:38:51Z
+updated: 2026-12-11T15:39:26Z
 next: Present the AWS inventory and cost to Manish for approval
 ---
 
@@ -26,6 +26,7 @@ Codex on mac48 owns the work. The account label is provisional because the start
 
 - Read the Agent HQ rulebook, dashboard guide and deploy workflow.
 - Confirmed the target initiative was available.
+- Verified the AWS region and existing GitHub OIDC provider, checked proposed names, and identified the immutable main-branch trust and public-log handling needed. See the [deployment plan](notes/aws-plan.md).
 
 ## Next steps
 
