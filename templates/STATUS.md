@@ -5,6 +5,7 @@ state: active
 owner: tool-account-machine
 owner_session: abc123
 repos: owner/repo@branch
+last_commit: none
 pr: none
 started: YYYY-MM-DD
 updated: YYYY-MM-DDTHH:MM:SSZ

@@ -3,6 +3,7 @@
 // 1. Writes weekly/<year>-W<week>.md for the week that just ended (kept for good).
 // 2. Moves initiatives with state: done into archive/.
 // 3. Deletes diary entries older than 14 days.
+// 4. Deletes answered questions older than 14 days (open ones stay).
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, readInitiatives, isoWeek, weekStart, splitTag } from './lib.mjs';
@@ -95,6 +96,17 @@ for (const i of readInitiatives()) {
     if (Number.isNaN(t.getTime()) || t >= cutoff) continue;
     log('delete', e.file);
     if (!dry) fs.unlinkSync(path.join(ROOT, e.file));
+  }
+}
+
+// ---------- 4. delete old answered questions ----------
+for (const i of readInitiatives()) {
+  for (const q of i.questions) {
+    if (q.status !== 'answered') continue;
+    const t = new Date(q.answered || q.asked);
+    if (Number.isNaN(t.getTime()) || t >= cutoff) continue;
+    log('delete', q.file);
+    if (!dry) fs.unlinkSync(path.join(ROOT, q.file));
   }
 }
 log('done');

@@ -52,3 +52,9 @@ pre { background: var(--panel); border: 1px solid var(--line); border-radius: 8p
 code { font-family: ui-monospace, Menlo, monospace; font-size: .9em; }
 blockquote { border-left: 3px solid var(--line); margin: 0; padding-left: 1rem; color: var(--muted); }
 @media (max-width: 600px) { nav a { margin-left: .6rem; } .facts { grid-template-columns: 1fr; } }
+.count { display: inline-block; min-width: 1.3rem; padding: 0 .35rem; border-radius: 999px; background: var(--blocked); color: #fff; font-size: .75rem; text-align: center; }
+.banner { display: block; background: var(--panel); border: 1px solid var(--blocked); color: var(--blocked); border-radius: 10px; padding: .7rem 1rem; margin-bottom: 1rem; font-weight: 600; }
+.ask { margin: 0; color: var(--blocked); font-size: .9rem; font-weight: 600; }
+.qcard { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--blocked); border-radius: 12px; padding: 1rem; margin-bottom: 1rem; }
+.qcard .q { font-size: 1.1rem; font-weight: 600; margin: 0 0 .6rem; }
+.facts.small { padding: .6rem .8rem; font-size: .9rem; }

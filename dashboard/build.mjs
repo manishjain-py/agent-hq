@@ -85,6 +85,8 @@ const allEntries = initiatives.flatMap((i) => i.diary.map((e) => ({ ...e, title:
 const weekAgo = new Date(now.getTime() - 7 * 86400000);
 const lastWeek = allEntries.filter((e) => new Date(e.time) >= weekAgo);
 const slug = (id) => id.replace('/', '--');
+const openQs = initiatives.filter((i) => !i.archived).flatMap((i) => i.questions.filter((q) => q.status === 'open').map((q) => ({ ...q, title: i.title, owner: i.owner })))
+  .sort((a, b) => String(a.asked).localeCompare(String(b.asked)));
 const weeklyDir = path.join(ROOT, 'weekly');
 const weeklies = fs.existsSync(weeklyDir) ? fs.readdirSync(weeklyDir).filter((f) => f.endsWith('.md')).sort().reverse() : [];
 
@@ -102,7 +104,7 @@ function page(title, body, depth = 0) {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>${esc(title)} · agent-hq</title><link rel="stylesheet" href="${up}style.css"></head>
-<body><header><a class="brand" href="${up}index.html">agent-hq</a><nav><a href="${up}index.html">Now</a><a href="${up}week.html">Last week</a><a href="${up}agents.html">Agents</a><a href="${REPO_URL}">Repo</a></nav></header>
+<body><header><a class="brand" href="${up}index.html">agent-hq</a><nav><a href="${up}index.html">Now</a><a href="${up}input.html">Needs input${openQs.length ? ` <span class="count">${openQs.length}</span>` : ''}</a><a href="${up}week.html">Last week</a><a href="${up}agents.html">Agents</a><a href="${REPO_URL}">Repo</a></nav></header>
 <main>${body}</main>
 <footer>Built ${when(now.toISOString())} from <a href="${REPO_URL}">the repo</a>. Times show as UTC until your browser converts them.</footer>
 <script>
@@ -120,6 +122,7 @@ function card(i) {
   <div class="card-top">${badge(i.state)}<span class="id">${esc(i.id)}</span></div>
   <h3>${esc(i.title || i.id)}</h3>
   <p class="goal">${esc(i.goal || '')}</p>
+  ${i.questions.some((q) => q.status === 'open') ? `<p class="ask">${i.questions.filter((q) => q.status === 'open').length} question(s) waiting on you</p>` : ''}
   ${i.next ? `<p class="next"><span class="label">Next</span> ${esc(i.next)}</p>` : ''}
   <div class="card-foot">${tag(i.owner)}<span>updated ${when(i.updated)}</span></div>
   ${i.warnings.length ? `<p class="warn">${esc(i.warnings.join('; '))}</p>` : ''}
@@ -131,12 +134,31 @@ const entryRow = (e, link = true) => `<li><span class="when">${when(e.time)}</sp
 // index
 const counts = (s) => open.filter((i) => i.state === s).length;
 let index = `<h1>What's going on</h1>
-<div class="stats"><div><b>${counts('active')}</b> active</div><div><b>${counts('blocked')}</b> blocked</div><div><b>${counts('paused')}</b> paused</div><div><b>${lastWeek.length}</b> updates in 7 days</div></div>
+${openQs.length ? `<a class="banner" href="input.html">${openQs.length} question${openQs.length > 1 ? 's' : ''} waiting on you →</a>` : ''}
+<div class="stats"><div><b>${openQs.length}</b> need your input</div><div><b>${counts('active')}</b> active</div><div><b>${counts('blocked')}</b> blocked</div><div><b>${counts('paused')}</b> paused</div><div><b>${lastWeek.length}</b> updates in 7 days</div></div>
 <h2>Initiatives in progress</h2>
 ${open.length ? `<div class="grid">${open.map(card).join('')}</div>` : '<p class="muted">Nothing in progress.</p>'}
 <h2>Latest updates</h2>
 <ul class="feed">${allEntries.slice(0, 15).map((e) => entryRow(e)).join('') || '<li class="muted">No diary entries yet.</li>'}</ul>`;
 if (finished.length) index += `<details><summary>Finished (${finished.length})</summary><ul class="feed">${finished.map((i) => `<li>${badge(i.state)} <a href="i/${esc(slug(i.id))}.html">${esc(i.id)}</a>: ${esc(i.title || '')} <span class="muted">updated ${when(i.updated)}</span></li>`).join('')}</ul></details>`;
+
+// needs input
+const qCard = (q, up = '') => {
+  const { tool, account, machine } = splitTag(q.agent);
+  return `<div class="qcard">
+  <p class="q">${esc(q.question || '(no question text)')}</p>
+  <dl class="facts small">
+    <dt>Where to answer</dt><dd>${esc(q.where || 'not given')}${q.link && q.link !== 'none' && /^https:\/\//.test(q.link) ? ` · <a href="${esc(q.link)}">open the session</a>` : ''}</dd>
+    <dt>Agent</dt><dd>${tag(q.agent)} <span class="muted">tool ${esc(tool)}, account ${esc(account)}, machine ${esc(machine)}${q.session ? `, session ${esc(q.session)}` : ''}</span></dd>
+    <dt>Initiative</dt><dd><a href="${up}i/${esc(slug(q.initiative))}.html">${esc(q.initiative)}</a> ${esc(q.title || '')}</dd>
+    <dt>Asked</dt><dd>${when(q.asked)}</dd>
+  </dl>
+  ${q.body ? `<div class="md small">${markdown(q.body)}</div>` : ''}
+</div>`;
+};
+let input = `<h1>Needs your input</h1>
+<p class="muted">Questions agents are waiting on you for, oldest first. Answer each one where it says; the agent then marks it answered and it leaves this page.</p>
+${openQs.length ? openQs.map((q) => qCard(q)).join('') : '<p class="muted">Nothing is waiting on you.</p>'}`;
 
 // last week
 let week = `<h1>Last 7 days</h1>
@@ -181,6 +203,7 @@ fs.mkdirSync(path.join(OUT, 'i'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'dashboard', 'style.css'), path.join(OUT, 'style.css'));
 fs.writeFileSync(path.join(OUT, 'index.html'), page('Now', index));
 fs.writeFileSync(path.join(OUT, 'week.html'), page('Last week', week));
+fs.writeFileSync(path.join(OUT, 'input.html'), page('Needs input', input));
 fs.writeFileSync(path.join(OUT, 'agents.html'), page('Agents', agents));
 for (const i of initiatives) {
   const facts = [
@@ -192,12 +215,14 @@ for (const i of initiatives) {
 <h1>${esc(i.title || i.id)}</h1><p class="id">${esc(i.id)}${i.archived ? ' · archived' : ''}</p>
 ${i.warnings.length ? `<p class="warn">${esc(i.warnings.join('; '))}</p>` : ''}
 <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
+${i.questions.some((q) => q.status === 'open') ? `<h2>Waiting on you</h2>${i.questions.filter((q) => q.status === 'open').map((q) => qCard(q, '../')).join('')}` : ''}
 <div class="md">${markdown(i.body)}</div>
+${i.questions.some((q) => q.status === 'answered') ? `<h2>Answered questions</h2><ul class="feed">${i.questions.filter((q) => q.status === 'answered').map((q) => `<li>${esc(q.question || '')} <span class="muted">→</span> ${esc(q.answer || '')} <span class="muted">${when(q.answered)}</span></li>`).join('')}</ul>` : ''}
 <h2>Diary</h2>
 <ul class="feed diary">${[...i.diary].reverse().map((e) => `<li><div>${when(e.time)} ${tag(e.agent)} <span class="kind">${esc(e.kind || 'note')}</span> <b>${esc(e.summary || '')}</b></div>${e.body ? `<div class="md small">${markdown(e.body)}</div>` : ''}</li>`).join('') || '<li class="muted">No entries kept (older ones are cleared after 14 days).</li>'}</ul>`;
   fs.writeFileSync(path.join(OUT, 'i', `${slug(i.id)}.html`), page(i.title || i.id, body, 1));
 }
-fs.writeFileSync(path.join(OUT, 'data.json'), JSON.stringify({ built: now.toISOString(), initiatives: initiatives.map(({ body, ...rest }) => rest), machines }, null, 2));
+fs.writeFileSync(path.join(OUT, 'data.json'), JSON.stringify({ built: now.toISOString(), openQuestions: openQs.length, initiatives: initiatives.map(({ body, ...rest }) => rest), machines }, null, 2));
 fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  X-Robots-Tag: noindex\n  X-Frame-Options: DENY\n  Referrer-Policy: no-referrer\n');
 
 const warn = initiatives.filter((i) => i.warnings.length);

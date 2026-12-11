@@ -41,7 +41,20 @@ export function readDiary(dir, id) {
     });
 }
 
-/** "2026-12-11T150148Z--tag.md" -> "2026-12-11T15:01:48Z" */
+/** Question files of one initiative folder, oldest first. */
+export function readQuestions(dir, id) {
+  const d = path.join(dir, 'questions');
+  if (!isDir(d)) return [];
+  return fs.readdirSync(d)
+    .filter((f) => f.endsWith('.md'))
+    .sort()
+    .map((f) => {
+      const { meta, body } = parseFrontMatter(fs.readFileSync(path.join(d, f), 'utf8'));
+      return { initiative: id, file: path.relative(ROOT, path.join(d, f)), ...meta, status: (meta.status || 'open').toLowerCase(), body: body.trim(), asked: meta.asked || fileTime(f) };
+    });
+}
+
+/** "2026-12-11T150148Z--tag--session.md" -> "2026-12-11T15:01:48Z" */
 export function fileTime(f) {
   const m = /^(\d{4}-\d{2}-\d{2})T(\d{2})(\d{2})(\d{2})Z/.exec(f);
   return m ? `${m[1]}T${m[2]}:${m[3]}:${m[4]}Z` : '';
@@ -73,6 +86,7 @@ export function readInitiatives({ includeArchive = true } = {}) {
           state: (meta.state || 'unknown').toLowerCase(),
           body,
           diary: readDiary(dir, id),
+          questions: readQuestions(dir, id),
           warnings,
         });
       }

@@ -6,30 +6,35 @@ pick the work up when one stops, for example when an account hits its usage limi
 
 - **Agents:** read [AGENTS.md](AGENTS.md). It is the whole rulebook.
 - **Manish:** the dashboard (`dashboard/`, setup in [dashboard/README.md](dashboard/README.md)) shows what is in
-  progress, who owns it and what happened last week.
+  progress, who owns it, the questions waiting on you (Needs input) and what happened last week.
 
 > **Public repo.** Never put passwords, keys, tokens, customer or student data, client confidences, or email
 > addresses here.
 
-## Starter prompt
+## Starter prompts
 
-Paste this into any agent, on any account, before asking it to work:
+Paste one of these into any agent, filling in the account and machine (tags are explained below).
 
-```
-Read https://github.com/manishjain-py/agent-hq and follow its AGENTS.md for this work, before you start.
-```
-
-To hand work over when an account hits its limit:
+Starting new work:
 
 ```
-Read https://github.com/manishjain-py/agent-hq and follow its AGENTS.md. Take over the initiative <project/topic> and carry on from its next steps.
+Read https://github.com/manishjain-py/agent-hq and follow its AGENTS.md before you start. You are on the <account> account, on <machine>.
 ```
 
-To just catch up (any agent, even one that can't push):
+Taking over when another account hits its limit:
+
+```
+Read https://github.com/manishjain-py/agent-hq and follow its AGENTS.md. You are on the <account> account, on <machine>. Take over the initiative <project/topic> and carry on from its next steps.
+```
+
+Just catching up (works even for an agent that can't push):
 
 ```
 Read https://github.com/manishjain-py/agent-hq and tell me where <project/topic> stands and what comes next.
 ```
+
+For example: "You are on the hm account, on cloud" for Claude Duet on the Hotmail account, or "You are on the
+py account, on mac48" for Claude Code on the 48 GB Mac.
 
 ## How it is laid out
 
@@ -38,6 +43,7 @@ Read https://github.com/manishjain-py/agent-hq and tell me where <project/topic>
 | `AGENTS.md` | The rulebook. `CLAUDE.md` and `GEMINI.md` point to it. |
 | `initiatives/<project>/<topic>/STATUS.md` | Where one piece of work stands right now. |
 | `initiatives/<project>/<topic>/diary/` | One small file per update, newest last. Cleared after 14 days. |
+| `initiatives/<project>/<topic>/questions/` | Questions an agent is waiting on Manish for; shown on the dashboard's Needs input page. |
 | `machines/` | One file per laptop or desktop, plus `cloud`. |
 | `weekly/` | A summary of each week, written every Monday and kept for good. |
 | `archive/` | Finished initiatives. |
@@ -48,4 +54,5 @@ Read https://github.com/manishjain-py/agent-hq and tell me where <project/topic>
 ## Agent tags
 
 `tool-account-machine`, for example `duet-sl-cloud`. Claude accounts are `work`, `py`, `sl` and `hm`;
-ChatGPT and Gemini accounts are `gpt1`, `gpt2`, `gem1` and so on. Details in AGENTS.md, section 2.
+ChatGPT and Gemini accounts are `gpt1`, `gpt2`, `gem1` and so on. Which Claude account is which short name
+is Manish's to remember and is deliberately not written here. Details in AGENTS.md, section 2.

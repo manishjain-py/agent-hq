@@ -1,7 +1,8 @@
 # The dashboard
 
-A private website built from this repo: cards for every initiative in progress, who owns what, the latest
-updates and a "last 7 days" view. It is plain HTML built by `dashboard/build.mjs` (Node, no dependencies).
+A private website built from this repo: cards for every initiative in progress, a Needs input page with every
+question an agent is waiting on you for (and where to answer it), who owns what, the latest updates and a
+"last 7 days" view. It is plain HTML built by `dashboard/build.mjs` (Node, no dependencies).
 
 Try it locally:
 
