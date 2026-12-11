@@ -1,6 +1,6 @@
 name: Deploy dashboard
 
-# Builds dashboard/ and uploads it to Manish's private S3 + CloudFront site.
+# Builds dashboard/ and uploads it to a private S3 bucket for the public CloudFront site.
 # Runs on every push to main, after the Monday cleanup, once a day (so "last 7 days" stays current),
 # and by hand. It skips until DASHBOARD_DISTRIBUTION_ID is set (see dashboard/README.md).
 
