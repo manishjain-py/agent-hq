@@ -1,15 +1,15 @@
 ---
 title: Host the Agent HQ dashboard on AWS
 goal: Serve the dashboard over HTTPS with a password and automatic deployment from main
-state: active
+state: blocked
 owner: codex-pending-mac48
 owner_session: qil0x8
 repos: manishjain-py/agent-hq@main
-last_commit: 4b4a81c
+last_commit: 1206e37
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T15:39:26Z
-next: Present the AWS inventory and cost to Manish for approval
+updated: 2026-12-11T15:39:50Z
+next: Wait for Manish’s approval, account label and private credential digest
 ---
 
 # Host the Agent HQ dashboard on AWS
@@ -30,12 +30,12 @@ Codex on mac48 owns the work. The account label is provisional because the start
 
 ## Next steps
 
-1. Record the AWS inventory, proposed resources and estimate.
-2. Get Manish’s approval and credential digest privately in this chat.
+1. Wait for Manish’s response in the originating chat.
+2. Record each answer without publishing any sensitive value. Recheck ownership and names before provisioning.
 
 ## Blockers and questions for Manish
 
-AWS provisioning requires explicit approval.
+The [three open questions](questions/) cover approval, the Codex account label and the private credential digest. Nothing for an agent to provision until Manish gives approval.
 
 ## Links
 
