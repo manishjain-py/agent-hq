@@ -70,3 +70,22 @@ be created, and its expected monthly cost, before creating anything.
 
 Disable and delete the distribution, then delete the function, the bucket, the role and the four GitHub
 variables. The deploy workflow then skips itself.
+
+## Prompt for the Mac agent
+
+Manish pastes this into an agent on a Mac that has AWS access, filling in the account and machine:
+
+```
+Read https://github.com/manishjain-py/agent-hq and follow its AGENTS.md. You are on the <account> account, on <machine>.
+
+Create the initiative agent-hq/dashboard-aws, owned by you, and log your work there as AGENTS.md says. The goal: put the agent-hq dashboard live on my AWS account, private behind a password, following "One-time setup" in dashboard/README.md, using the AWS access this Mac already has.
+
+Rules:
+- First look at my AWS setup (region, any existing GitHub OIDC provider), then show me the exact list of resources you will create and the expected monthly cost, and wait for my yes before creating anything.
+- New resources only, named with agent-hq. Do not change any existing bucket, CloudFront distribution, IAM role or Terraform state, including Learn Like Magic's.
+- For the password: ask me to run printf '%s' 'username:password' | shasum -a 256 in my own terminal and paste you only the hash. Never ask for the password itself, and never commit the hash or the filled-in function.
+- Every question you wait on me for goes in a question file, as AGENTS.md section 5 says.
+- Nothing secret in agent-hq: no keys, account numbers, hash or password.
+
+Done means: the Deploy dashboard workflow has run green, the CloudFront address asks for the password, shows the dashboard after it and answers a wrong password with 401. Then tell me the live address and mark the initiative done with an undo note.
+```
