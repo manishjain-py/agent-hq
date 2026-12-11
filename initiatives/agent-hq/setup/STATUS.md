@@ -8,8 +8,8 @@ repos: manishjain-py/agent-hq@main
 last_commit: see git log on main (this initiative's code lives in this repo)
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T15:17:13Z
-next: Manish creates the empty GitHub repo; then the owner pushes the first commits
+updated: 2026-12-11T15:25:38Z
+next: Manish gives the deploy prompt in dashboard/README.md to an agent on a Mac with AWS access
 ---
 
 # Set up agent-hq
@@ -22,8 +22,8 @@ is the shared log and the rulebook, and a private dashboard shows what is in pro
 
 ## Where it stands
 
-Everything is written and committed locally by duet-sl-cloud, but not yet on GitHub: agents cannot create
-repositories on this account, so Manish creates the empty repo and the owner then pushes. The dashboard is not
+Everything is on GitHub at manishjain-py/agent-hq, pushed to main on 2026-12-11 after Manish created the
+empty repo. The dashboard is not
 online yet: Manish chose his own AWS (S3, CloudFront and a password) over Cloudflare, and an agent on one of
 his Macs with AWS access deploys it as its own initiative, agent-hq/dashboard-aws. Nothing for another agent
 to do here until Manish acts; report where things stand and stop.
@@ -44,18 +44,16 @@ to do here until Manish acts; report where things stand and stop.
    where to answer each one, a count on the main page, and cleanup of answered questions after 14 days.
 7. Moved the dashboard's hosting to Manish's AWS on 2026-12-11: deploy workflow with GitHub OIDC, a
    CloudFront Function password template, and setup steps in dashboard/README.md.
+8. Pushed everything to GitHub on 2026-12-11 once Manish created the repo.
 
 ## Next steps
 
-1. Manish: create the empty public repo manishjain-py/agent-hq on GitHub (no README), with the Claude
-   GitHub app allowed on it. Then the owner pushes.
-2. Manish: give the deploy prompt to an agent on a Mac with AWS access (initiative agent-hq/dashboard-aws).
-3. Paste the starter prompt into the other accounts' first sessions and watch the first real initiatives arrive.
-4. After the first Monday, check that weekly/ got its summary and the Action committed cleanly.
+1. Manish: give the deploy prompt to an agent on a Mac with AWS access (initiative agent-hq/dashboard-aws).
+2. Paste the starter prompt into the other accounts' first sessions and watch the first real initiatives arrive.
+3. After the first Monday, check that weekly/ got its summary and the Action committed cleanly.
 
 ## Blockers and questions for Manish
 
-- The repo waits on Manish creating it on GitHub (open question).
 - The dashboard waits on the AWS deploy from his Mac.
 
 ## Links
