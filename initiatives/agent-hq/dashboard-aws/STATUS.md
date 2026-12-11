@@ -5,11 +5,11 @@ state: active
 owner: codex-manishjainpy-mac48
 owner_session: qil0x8
 repos: manishjain-py/agent-hq@main
-last_commit: d80dd3e
+last_commit: ec54824
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T15:45:40Z
-next: Retire the draft function and configure GitHub deployment, then verify public HTTPS from CloudFront.
+updated: 2026-12-11T15:46:19Z
+next: Enable the new public HTTPS distribution and run the deploy after PR 1 merges.
 ---
 
 # Host the Agent HQ dashboard on AWS
@@ -20,7 +20,7 @@ A successful Deploy dashboard job and a working public HTTPS dashboard with no s
 
 ## Where it stands
 
-The private S3 bucket, OAC, scoped IAM role and disabled distribution exist. An unassociated draft function can be removed. The deploy workflow and public-site docs are in PR 1.
+The new distribution is disabled and has no viewer function. Only the private origin can serve objects to this distribution. The credentials, region and bucket settings are ready for the approved workflow.
 
 ## Done
 
@@ -36,9 +36,11 @@ The private S3 bucket, OAC, scoped IAM role and disabled distribution exist. An 
 
 - Closed the hash question after Manish made the dashboard public.
 
+- Removed the unassociated draft password function.
+
 ## Next steps
 
-Retire the draft function and configure GitHub deployment, then verify public HTTPS from CloudFront.
+Enable the new public HTTPS distribution and run the deploy after PR 1 merges.
 
 ## Blockers and questions for Manish
 
