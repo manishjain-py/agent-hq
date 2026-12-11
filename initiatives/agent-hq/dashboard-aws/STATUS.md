@@ -5,11 +5,11 @@ state: active
 owner: codex-manishjainpy-mac48
 owner_session: qil0x8
 repos: manishjain-py/agent-hq@main
-last_commit: a2568a6
+last_commit: 1e43726
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T15:42:42Z
-next: Provision private infrastructure and prepare the deploy workflow.
+updated: 2026-12-11T15:44:02Z
+next: Create the distribution disabled and bind permissions to its identity.
 ---
 
 # Host the Agent HQ dashboard on AWS
@@ -20,7 +20,7 @@ A successful Deploy dashboard job, an HTTPS password prompt, a dashboard page af
 
 ## Where it stands
 
-The approved deployment is starting. The signed-in account gives the owner tag codex-manishjainpy-mac48. No production login value has been supplied.
+The new bucket, origin access control and role exist. The dashboard is offline. The workflow change is under independent review.
 
 ## Done
 
@@ -30,13 +30,15 @@ The approved deployment is starting. The signed-in account gives the owner tag c
 
 - Recorded approval for the AWS plan and scoped workflow change.
 
+- Verified the private bucket, origin access control and deployment role from the approved inventory.
+
 ## Next steps
 
-Provision private infrastructure and prepare the deploy workflow.
+Create the distribution disabled and bind permissions to its identity.
 
 ## Blockers and questions for Manish
 
-Only the [private digest question](questions/) is open.
+The [credential digest](questions/) is needed before enabling the distribution.
 
 ## Links
 
