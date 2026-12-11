@@ -5,11 +5,11 @@ state: active
 owner: codex-manishjainpy-mac48
 owner_session: qil0x8
 repos: manishjain-py/agent-hq@main
-last_commit: 1e43726
+last_commit: e6f6b4f
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T15:44:02Z
-next: Create the distribution disabled and bind permissions to its identity.
+updated: 2026-12-11T15:44:35Z
+next: Prepare and test the unpublished password function, then enable publishing after workflow review.
 ---
 
 # Host the Agent HQ dashboard on AWS
@@ -20,7 +20,7 @@ A successful Deploy dashboard job, an HTTPS password prompt, a dashboard page af
 
 ## Where it stands
 
-The new bucket, origin access control and role exist. The dashboard is offline. The workflow change is under independent review.
+Four AWS resources and their policies exist. The distribution is disabled while the password digest is pending.
 
 ## Done
 
@@ -32,13 +32,15 @@ The new bucket, origin access control and role exist. The dashboard is offline. 
 
 - Verified the private bucket, origin access control and deployment role from the approved inventory.
 
+- Verified the new distribution is disabled and the S3 bucket policy is private.
+
 ## Next steps
 
-Create the distribution disabled and bind permissions to its identity.
+Prepare and test the unpublished password function, then enable publishing after workflow review.
 
 ## Blockers and questions for Manish
 
-The [credential digest](questions/) is needed before enabling the distribution.
+The [credential digest](questions/) is needed before public serving can be enabled.
 
 ## Links
 
