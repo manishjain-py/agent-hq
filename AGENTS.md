@@ -245,7 +245,8 @@ git add -A && git commit -m "<project/topic>: <summary> [<tag>]" && git push
 
 ## 9. Cleanup (automatic)
 
-Every Monday a GitHub Action (`.github/workflows/weekly.yml`) does four things, in order:
+Every Monday a GitHub Action (`.github/workflows/weekly.yml`) does four things, in order (the dashboard
+then redeploys):
 
 1. Writes `weekly/<year>-W<week>.md`: what got done last week, by initiative and by agent. Kept for good.
 2. Moves initiatives with `state: done` into `archive/`.
@@ -259,7 +260,8 @@ Every Monday a GitHub Action (`.github/workflows/weekly.yml`) does four things, 
 ## 10. The dashboard
 
 `dashboard/` builds a private website from this repo: cards for active initiatives, a **Needs input** page of
-open questions, who owns what, and a "last week" view. It rebuilds on every push. Setup:
+open questions, who owns what, and a "last week" view. It is hosted on Manish's own AWS (S3 and CloudFront,
+behind a password) and rebuilds on every push through `.github/workflows/deploy.yml`. Setup:
 `dashboard/README.md`. Your part is only to keep the front matter of `STATUS.md` and question files correct.
 
 ---

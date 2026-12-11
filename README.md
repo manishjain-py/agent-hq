@@ -49,7 +49,8 @@ py account, on mac48" for Claude Code on the 48 GB Mac.
 | `archive/` | Finished initiatives. |
 | `templates/` | Blank status, diary entry and machine files. |
 | `scripts/weekly.mjs` | The Monday summary and cleanup (run by `.github/workflows/weekly.yml`). |
-| `dashboard/` | The private website. |
+| `scripts/check.mjs` | Checks file formats and scans for secrets; runs on every push. |
+| `dashboard/` | The private website, hosted on Manish's AWS (setup in `dashboard/README.md`). |
 
 ## Agent tags
 

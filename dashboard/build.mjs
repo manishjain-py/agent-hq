@@ -1,6 +1,6 @@
 // Builds the private dashboard from the repo's files into dashboard/dist/.
 //   node dashboard/build.mjs
-// Plain Node (18+), no dependencies. Cloudflare Pages runs this on every push.
+// Plain Node (18+), no dependencies. The deploy workflow (.github/workflows/deploy.yml) runs this on every push.
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, readInitiatives, readMachines, splitTag, parseFrontMatter } from '../scripts/lib.mjs';
@@ -223,7 +223,6 @@ ${i.questions.some((q) => q.status === 'answered') ? `<h2>Answered questions</h2
   fs.writeFileSync(path.join(OUT, 'i', `${slug(i.id)}.html`), page(i.title || i.id, body, 1));
 }
 fs.writeFileSync(path.join(OUT, 'data.json'), JSON.stringify({ built: now.toISOString(), openQuestions: openQs.length, initiatives: initiatives.map(({ body, ...rest }) => rest), machines }, null, 2));
-fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  X-Robots-Tag: noindex\n  X-Frame-Options: DENY\n  Referrer-Policy: no-referrer\n');
 
 const warn = initiatives.filter((i) => i.warnings.length);
 console.log(`dashboard: ${initiatives.length} initiatives (${open.length} open), ${allEntries.length} diary entries -> ${path.relative(ROOT, OUT)}`);

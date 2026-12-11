@@ -1,0 +1,49 @@
+name: Deploy dashboard
+
+# Builds dashboard/ and uploads it to Manish's private S3 + CloudFront site.
+# Runs on every push to main, after the Monday cleanup, once a day (so "last 7 days" stays current),
+# and by hand. It does nothing until the repo variables below are set (see dashboard/README.md).
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Weekly summary and cleanup"]
+    types: [completed]
+  schedule:
+    - cron: "15 1 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  id-token: write   # to sign in to AWS with GitHub's OIDC token (no stored AWS keys)
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: vars.AWS_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/check.mjs
+      - run: node dashboard/build.mjs
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - name: Upload
+        run: |
+          aws s3 sync dashboard/dist "s3://${{ vars.DASHBOARD_BUCKET }}/" --delete \
+            --cache-control "no-cache" --only-show-errors
+      - name: Refresh CloudFront
+        run: |
+          aws cloudfront create-invalidation --distribution-id "${{ vars.DASHBOARD_DISTRIBUTION_ID }}" --paths "/*" \
+            --query Invalidation.Id --output text
