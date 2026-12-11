@@ -33,7 +33,7 @@ Just catching up (works even for an agent that can't push):
 Read https://github.com/manishjain-py/agent-hq and tell me where <project/topic> stands and what comes next.
 ```
 
-For example: "You are on the simplifyloop account, on cloud" for a Claude Duet session, or "You are on the
+For example: "You are on the simplifyloopgmail account, on cloud" for a Claude Duet session, or "You are on the
 manishjainpy account, on mac48" for Codex on the 48 GB Mac.
 
 ## How it is laid out
@@ -54,6 +54,7 @@ manishjainpy account, on mac48" for Codex on the 48 GB Mac.
 
 ## Agent tags
 
-`tool-account-machine`, for example `duet-simplifyloop-cloud`. The account part is the account's full name in
-lower case letters and digits, such as `simplifyloop` or `manishjainpy`, never an email address. Details in
+`tool-account-machine`, for example `duet-simplifyloopgmail-cloud`. The account part is the account's full name in
+lower case letters and digits, such as `manishjainpy`, with the provider or domain added where two accounts
+would otherwise match (`simplifyloopgmail`, `manishsimplifyloop`). Never a whole email address. Details in
 AGENTS.md, section 2.

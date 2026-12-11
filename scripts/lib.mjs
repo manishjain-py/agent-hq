@@ -104,7 +104,7 @@ export function readMachines() {
   });
 }
 
-/** "duet-simplifyloop-cloud" -> { tool, account, machine } */
+/** "duet-simplifyloopgmail-cloud" -> { tool, account, machine } */
 export function splitTag(tag = '') {
   const [tool = '', account = '', ...rest] = tag.split('-');
   return { tool, account, machine: rest.join('-') };

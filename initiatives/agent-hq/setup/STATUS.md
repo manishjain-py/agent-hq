@@ -2,13 +2,13 @@
 title: Set up agent-hq
 goal: Every agent on every account and machine logs here, and any agent can take over work from the repo alone
 state: active
-owner: duet-simplifyloop-cloud
+owner: duet-simplifyloopgmail-cloud
 owner_session: psltp2
 repos: manishjain-py/agent-hq@main
 last_commit: see git log on main (this initiative's code lives in this repo)
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T17:20:02Z
+updated: 2026-12-11T17:34:06Z
 next: Introduce the starter prompt to the other accounts and check the first Monday summary
 ---
 
