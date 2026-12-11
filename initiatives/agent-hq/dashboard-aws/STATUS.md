@@ -5,10 +5,10 @@ state: done
 owner: codex-manishjainpy-mac48
 owner_session: qil0x8
 repos: manishjain-py/agent-hq@main
-last_commit: 75d46c3
+last_commit: d1463ab
 pr: https://github.com/manishjain-py/agent-hq/pull/1
 started: 2026-12-11
-updated: 2026-12-11T15:51:14Z
+updated: 2026-12-11T15:54:45Z
 next: Complete. Future pushes to main rebuild the dashboard.
 ---
 
@@ -20,7 +20,7 @@ A successful Deploy dashboard job and a working public HTTPS dashboard with no s
 
 ## Where it stands
 
-The [public HTTPS dashboard](https://dzf1km93hjhtv.cloudfront.net/) is live. Its private S3 bucket is in us-east-1. CloudFront signs origin requests and serves visitors without a password. The main-branch deploy uses the existing OIDC provider and the dedicated role. All questions are answered.
+The [public HTTPS dashboard](https://dzf1km93hjhtv.cloudfront.net/) is live. Its private S3 bucket is in us-east-1. CloudFront signs origin requests and serves visitors without a password. The main-branch deploy uses the existing OIDC provider and the dedicated role. A documentation follow-up concerns the setup owner’s status.
 
 ## Done
 
@@ -48,7 +48,7 @@ Complete. Future pushes to main rebuild the dashboard.
 
 ## Blockers and questions for Manish
 
-None.
+Hosting is complete. The [setup status correction](questions/2026-12-11T155445Z--codex-manishjainpy-mac48--qil0x8.md) is open.
 
 ## Links
 
