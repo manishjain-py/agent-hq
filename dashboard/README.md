@@ -54,12 +54,21 @@ be created, and its expected monthly cost, before creating anything.
    request, and price class 100. Add the bucket policy that lets only this distribution read the bucket.
 4. **Deploy role.** If the AWS account has no GitHub OIDC identity provider for
    `token.actions.githubusercontent.com`, add one (reuse it if it exists). Create an IAM role
-   `agent-hq-dashboard-deploy` that trusts it only for `repo:manishjain-py/agent-hq:ref:refs/heads/main`,
-   allowed only `s3:ListBucket` on the bucket, `s3:PutObject` and `s3:DeleteObject` on its objects, and
+   `agent-hq-dashboard-deploy` with audience `sts.amazonaws.com` and an exact `main` subject match.
+   This repo uses immutable OIDC subjects (`use_immutable_subject: true`). Read its current
+   `sub_claim_prefix` from the [repository OIDC settings API](https://docs.github.com/en/rest/actions/oidc#get-the-customization-template-for-an-oidc-subject-claim-for-a-repository)
+   (API version `2026-03-10`) and append `:ref:refs/heads/main`. The format is
+   `repo:manishjain-py@OWNER_ID/agent-hq@REPO_ID:ref:refs/heads/main`; replace the placeholders privately
+   with the current IDs. The older name-only subject does not match this repo. See GitHub's
+   [immutable subject guidance](https://docs.github.com/en/actions/reference/security/oidc#immutable-subject-claims).
+   Allow only `s3:ListBucket` on the bucket, `s3:PutObject` and `s3:DeleteObject` on its objects, and
    `cloudfront:CreateInvalidation` on the distribution.
-5. **GitHub variables.** On the agent-hq repo, set these Actions variables (Settings → Secrets and variables
-   → Actions → Variables, or `gh variable set`): `AWS_ROLE_ARN`, `AWS_REGION`, `DASHBOARD_BUCKET`,
-   `DASHBOARD_DISTRIBUTION_ID`. They are set there only, never written in this repo's files.
+5. **GitHub secret and variables.** In this repo's Settings → Secrets and variables → Actions, store
+   `AWS_ROLE_ARN` as an encrypted Actions **secret** (Secrets tab, or `gh secret set`), since the ARN
+   contains the AWS account number. Set `AWS_REGION`, `DASHBOARD_BUCKET` and
+   `DASHBOARD_DISTRIBUTION_ID` as Actions **variables** (Variables tab, or `gh variable set`). Set the
+   distribution variable last: the deploy job skips while it is empty. The credentials action also masks
+   the AWS account number in public workflow logs. Keep all real values out of repo files.
 6. **First deploy.** Run the "Deploy dashboard" workflow (`gh workflow run deploy.yml --repo
    manishjain-py/agent-hq`), wait for it to pass, then open the CloudFront address: it must ask for the
    password, show the dashboard after it, and answer a wrong password with 401.
@@ -68,8 +77,9 @@ be created, and its expected monthly cost, before creating anything.
 
 ## Undo
 
-Disable and delete the distribution, then delete the function, the bucket, the role and the four GitHub
-variables. The deploy workflow then skips itself.
+Remove the `DASHBOARD_DISTRIBUTION_ID` variable first so the deploy workflow skips itself. Disable and
+delete the distribution, then delete the function, the bucket, the role, the `AWS_ROLE_ARN` Actions secret
+and the remaining two GitHub variables.
 
 ## Prompt for the Mac agent
 

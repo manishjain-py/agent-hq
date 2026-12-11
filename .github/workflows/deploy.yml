@@ -2,7 +2,7 @@ name: Deploy dashboard
 
 # Builds dashboard/ and uploads it to Manish's private S3 + CloudFront site.
 # Runs on every push to main, after the Monday cleanup, once a day (so "last 7 days" stays current),
-# and by hand. It does nothing until the repo variables below are set (see dashboard/README.md).
+# and by hand. It skips until DASHBOARD_DISTRIBUTION_ID is set (see dashboard/README.md).
 
 on:
   push:
@@ -24,7 +24,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: vars.AWS_ROLE_ARN != ''
+    if: vars.DASHBOARD_DISTRIBUTION_ID != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -37,8 +37,9 @@ jobs:
       - run: node dashboard/build.mjs
       - uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
+          mask-aws-account-id: true
       - name: Upload
         run: |
           aws s3 sync dashboard/dist "s3://${{ vars.DASHBOARD_BUCKET }}/" --delete \
