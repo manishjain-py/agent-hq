@@ -5,11 +5,11 @@ state: active
 owner: codex-manishjainpy-mac48
 owner_session: qil0x8
 repos: manishjain-py/agent-hq@main
-last_commit: ec54824
+last_commit: 5b2ee34
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T15:46:19Z
-next: Enable the new public HTTPS distribution and run the deploy after PR 1 merges.
+updated: 2026-12-11T15:46:41Z
+next: Finish the reviewed workflow change, run Deploy dashboard and check public HTTP responses.
 ---
 
 # Host the Agent HQ dashboard on AWS
@@ -20,7 +20,7 @@ A successful Deploy dashboard job and a working public HTTPS dashboard with no s
 
 ## Where it stands
 
-The new distribution is disabled and has no viewer function. Only the private origin can serve objects to this distribution. The credentials, region and bucket settings are ready for the approved workflow.
+CloudFront is enabled. The S3 origin is private. The deploy activation variable is withheld until the reviewed masked workflow is on main.
 
 ## Done
 
@@ -38,9 +38,11 @@ The new distribution is disabled and has no viewer function. Only the private or
 
 - Removed the unassociated draft password function.
 
+- Enabled HTTPS serving and wrote the [undo note](notes/undo.md).
+
 ## Next steps
 
-Enable the new public HTTPS distribution and run the deploy after PR 1 merges.
+Finish the reviewed workflow change, run Deploy dashboard and check public HTTP responses.
 
 ## Blockers and questions for Manish
 
