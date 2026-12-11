@@ -1,26 +1,26 @@
 ---
 title: Host the Agent HQ dashboard on AWS
-goal: Serve the dashboard over HTTPS with a password and automatic deployment from main
+goal: Serve the dashboard publicly over HTTPS from private S3 with automatic deployment from main
 state: active
 owner: codex-manishjainpy-mac48
 owner_session: qil0x8
 repos: manishjain-py/agent-hq@main
-last_commit: e6f6b4f
+last_commit: d80dd3e
 pr: none
 started: 2026-12-11
-updated: 2026-12-11T15:44:35Z
-next: Prepare and test the unpublished password function, then enable publishing after workflow review.
+updated: 2026-12-11T15:45:40Z
+next: Retire the draft function and configure GitHub deployment, then verify public HTTPS from CloudFront.
 ---
 
 # Host the Agent HQ dashboard on AWS
 
 ## Goal
 
-A successful Deploy dashboard job, an HTTPS password prompt, a dashboard page after sign-in, and a 401 for a wrong password. Leave an undo note.
+A successful Deploy dashboard job and a working public HTTPS dashboard with no sign-in. Keep the S3 origin private and leave an undo note.
 
 ## Where it stands
 
-Four AWS resources and their policies exist. The distribution is disabled while the password digest is pending.
+The private S3 bucket, OAC, scoped IAM role and disabled distribution exist. An unassociated draft function can be removed. The deploy workflow and public-site docs are in PR 1.
 
 ## Done
 
@@ -34,13 +34,15 @@ Four AWS resources and their policies exist. The distribution is disabled while 
 
 - Verified the new distribution is disabled and the S3 bucket policy is private.
 
+- Closed the hash question after Manish made the dashboard public.
+
 ## Next steps
 
-Prepare and test the unpublished password function, then enable publishing after workflow review.
+Retire the draft function and configure GitHub deployment, then verify public HTTPS from CloudFront.
 
 ## Blockers and questions for Manish
 
-The [credential digest](questions/) is needed before public serving can be enabled.
+None.
 
 ## Links
 

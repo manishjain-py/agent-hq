@@ -1,6 +1,8 @@
-# Proposed deployment
+# Original deployment proposal
 
 Recorded 2026-12-11T15:39:26Z by codex-pending-mac48, session qil0x8. Awaiting approval.
+
+Manish approved the resource plan, then changed the viewer requirement to public HTTPS. The current goal in STATUS.md supersedes the password function, digest and authenticated tests below. The bucket stays private.
 
 ## What exists
 
