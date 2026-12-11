@@ -34,12 +34,12 @@ You can be cut off at any time without warning. So log early and often: whatever
 
 Every file you write is signed with a **tag** and a **session id**.
 
-**Tag = `tool-account-machine`**, all lower case, for example `duet-sl-cloud` or `code-py-mac48`.
+**Tag = `tool-account-machine`**, all lower case, for example `duet-simplifyloop-cloud` or `codex-manishjainpy-mac48`.
 
 | Part | Values |
 | --- | --- |
 | tool | `duet` (Claude Duet), `code` (Claude Code), `codex` (OpenAI Codex), `chatgpt` (ChatGPT app or web), `gemini`, `cursor`, or another short name for a new tool |
-| account | Claude: `work`, `py`, `sl`, `hm`. ChatGPT: `gpt1`, `gpt2`. Gemini: `gem1`, `gem2`. Further accounts take the next number. |
+| account | The account's full name, as Manish calls it, in lower case letters and digits with no dots, dashes or underscores, for example `simplifyloop` or `manishjainpy`. Never the part after an @. |
 | machine | `cloud` for any cloud session (Claude Duet, Claude Code on the web, Codex cloud). Otherwise the laptop's or desktop's name from `machines/`. |
 
 Manish's starter prompt usually tells you your account and machine. If it doesn't and you can't tell, ask him
@@ -98,7 +98,7 @@ The top block (between the `---` lines) is read by the dashboard, so keep every 
 title: Audio upload
 goal: Teachers can upload their own narration for a chapter
 state: active            # active | paused | blocked | done
-owner: duet-sl-cloud     # tag of the agent that owns it now
+owner: duet-simplifyloop-cloud     # tag of the agent that owns it now
 owner_session: psltp2
 repos: manishjain-py/learnlikemagic@duet/audio-upload   # repo@branch, comma separated
 last_commit: abc1234     # newest pushed commit on that branch
@@ -127,7 +127,7 @@ One new file per entry in `diary/`, named `<time>--<tag>--<session>.md`, where `
 ```
 ---
 time: 2026-12-11T15:10:00Z
-agent: duet-sl-cloud
+agent: duet-simplifyloop-cloud
 session: psltp2
 kind: step        # start | step | decision | question | handoff | takeover | stop | note
 summary: Pushed the upload endpoint (commit abc1234)
@@ -182,9 +182,9 @@ So **every time you ask Manish something and wait for the answer**, also do this
    question: Should uploads be limited to 10 MB?
    status: open                # open | answered
    asked: 2026-12-11T15:20:00Z
-   agent: duet-sl-cloud
+   agent: duet-simplifyloop-cloud
    session: psltp2
-   where: Claude Duet on the sl account, task "Audio upload"
+   where: Claude Duet on the simplifyloop account, task "Audio upload"
    link: none                  # a link that opens this session, if your tool has one
    answered:
    answer:
