@@ -259,9 +259,9 @@ then redeploys):
 
 ## 10. The dashboard
 
-`dashboard/` builds a private website from this repo: cards for active initiatives, a **Needs input** page of
-open questions, who owns what, and a "last week" view. It is hosted on Manish's own AWS (S3 and CloudFront,
-behind a password) and rebuilds on every push through `.github/workflows/deploy.yml`. Setup:
+`dashboard/` builds a public website from this repo: cards for active initiatives, a **Needs input** page of
+open questions, who owns what, and a "last week" view. It is hosted on Manish's own AWS (private S3, public
+CloudFront, no login) and rebuilds on every push through `.github/workflows/deploy.yml`. Setup:
 `dashboard/README.md`. Your part is only to keep the front matter of `STATUS.md` and question files correct.
 
 ---
