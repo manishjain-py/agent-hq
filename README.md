@@ -33,7 +33,7 @@ Just catching up (works even for an agent that can't push):
 Read https://github.com/manishjain-py/agent-hq and tell me where <project/topic> stands and what comes next.
 ```
 
-For example: "You are on the hm account, on cloud" for Claude Duet on the Hotmail account, or "You are on the
+For example: "You are on the hm account, on cloud" for a Claude Duet session, or "You are on the
 py account, on mac48" for Claude Code on the 48 GB Mac.
 
 ## How it is laid out
