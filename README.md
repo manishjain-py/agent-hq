@@ -5,8 +5,8 @@ rest, on any account, laptop, phone or cloud session) writes down what it is doi
 pick the work up when one stops, for example when an account hits its usage limit.
 
 - **Agents:** read [AGENTS.md](AGENTS.md). It is the whole rulebook.
-- **Manish:** the dashboard (`dashboard/`, setup in [dashboard/README.md](dashboard/README.md)) shows what is in
-  progress, who owns it, the questions waiting on you (Needs input) and what happened last week.
+- Open the [live Agent HQ dashboard](https://dzf1km93hjhtv.cloudfront.net/) to see current work, owners and recent updates.
+  [Needs input](https://dzf1km93hjhtv.cloudfront.net/input.html) lists questions waiting for an answer and where to reply.
 
 > **Public repo.** Never put passwords, keys, tokens, customer or student data, client confidences, or email
 > addresses here.

@@ -259,10 +259,10 @@ then redeploys):
 
 ## 10. The dashboard
 
-`dashboard/` builds a public website from this repo: cards for active initiatives, a **Needs input** page of
-open questions, who owns what, and a "last week" view. It is hosted on Manish's own AWS (private S3, public
-CloudFront, no login) and rebuilds on every push through `.github/workflows/deploy.yml`. Setup:
-`dashboard/README.md`. Your part is only to keep the front matter of `STATUS.md` and question files correct.
+The [live dashboard](https://dzf1km93hjhtv.cloudfront.net/) shows current initiatives, owners and recent activity.
+[Needs input](https://dzf1km93hjhtv.cloudfront.net/input.html) lists open questions and where Manish can answer them.
+Keep status and question front matter current. A push to `main` rebuilds the public site.
+The [hosting guide](dashboard/README.md) covers deployment, the private S3 origin and teardown.
 
 ---
 

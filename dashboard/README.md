@@ -1,8 +1,8 @@
 # The dashboard
 
-A public website built from this repo: cards for every initiative in progress, a Needs input page with every
-question an agent is waiting on Manish for (and where to answer it), who owns what, the latest updates and a
-"last 7 days" view. It is plain HTML built by `dashboard/build.mjs` (Node, no dependencies).
+The [public dashboard](https://dzf1km93hjhtv.cloudfront.net/) shows initiatives, owners, recent updates and questions waiting
+for Manish. Anyone can open it without signing in. The pages are built from this repo by
+`dashboard/build.mjs` using Node with no external dependencies.
 
 Try it locally:
 
@@ -11,32 +11,30 @@ node dashboard/build.mjs
 open dashboard/dist/index.html      # or any browser
 ```
 
-## Hosting: Manish's own AWS
+## Live deployment
 
-```
-push to agent-hq ──► GitHub Action (deploy.yml) ──► builds dashboard/dist
-                          │  signs in with GitHub OIDC (no stored keys)
-                          ▼
-                 private S3 bucket ◄── public CloudFront (HTTPS) ◄── browser
-```
+CloudFront redirects HTTP visitors to HTTPS and signs each request it sends to the private S3 origin.
+A direct anonymous request for `index.html` at S3 returns `403`.
 
-- **A private S3 bucket** holds the built pages. Public access stays blocked; only CloudFront reads it,
-  through an Origin Access Control.
-- **CloudFront** serves the public site over HTTPS on its own `*.cloudfront.net` address (a custom domain
-  can come later). There is no login, password or authentication function. The site contains only the
-  public repo's data; secrets and private data must stay out of both.
-- **It rebuilds by itself**: `.github/workflows/deploy.yml` runs on every push to `main`, after the Monday
-  cleanup, and once a day. It signs in to AWS with GitHub's OIDC token and a role that may only write this
-  one bucket and refresh this one distribution, so no AWS keys are stored in GitHub.
+| Resource | Live configuration |
+| --- | --- |
+| S3 | `agent-hq-dashboard-manishjain-py` in `us-east-1`, with Block Public Access and bucket-owner-enforced ownership |
+| CloudFront | Distribution labeled `agent-hq-dashboard`, Price Class 100, with origin access control `agent-hq-dashboard-oac` |
+| IAM | Role `agent-hq-dashboard-deploy` and inline policy `agent-hq-dashboard-publish`, using the account’s existing GitHub OIDC provider |
+
+[Deploy dashboard](https://github.com/manishjain-py/agent-hq/actions/workflows/deploy.yml) runs on pushes to
+`main`, after the weekly cleanup, daily at 01:15 UTC, and on manual dispatch. It builds the pages, uploads
+them to S3 and invalidates the CloudFront cache. Its role can list the site bucket, publish or delete its
+objects, and invalidate this distribution.
 
 Expected cost at one person's traffic: well under 1 US dollar a month (a few hundred KB in S3, CloudFront
 requests), most of it inside AWS's free tier.
 
-## One-time setup (done by an agent on a Mac that has AWS access)
+## One-time setup
 
-Keep this separate from any other project's infrastructure: new resources only, all named with `agent-hq`,
-and no change to existing buckets, distributions, roles or Terraform state. Show Manish the list of what will
-be created, and its expected monthly cost, before creating anything.
+Hosting was provisioned on 2026-12-11. Routine updates use the existing workflow. For a fresh deployment,
+inspect the AWS region and OIDC provider, then get Manish’s approval for the new `agent-hq` resources and
+expected cost. Keep other projects’ infrastructure and Terraform state outside this deployment.
 
 1. **Bucket.** Create a private S3 bucket for the site (Block Public Access on, owner-enforced ownership).
 2. **Distribution.** Create a public CloudFront distribution with the bucket as origin through an Origin
@@ -59,7 +57,7 @@ be created, and its expected monthly cost, before creating anything.
    contains the AWS account number. Set `AWS_REGION`, `DASHBOARD_BUCKET` and
    `DASHBOARD_DISTRIBUTION_ID` as Actions **variables** (Variables tab, or `gh variable set`). Set the
    distribution variable last: the deploy job skips while it is empty. The credentials action also masks
-   the AWS account number in public workflow logs. Keep all real values out of repo files.
+   the AWS account number in public workflow logs. Keep the role ARN, AWS account number and credentials out of repo files.
 5. **First deploy.** Run the "Deploy dashboard" workflow (`gh workflow run deploy.yml --repo
    manishjain-py/agent-hq`), wait for it to pass, then open the HTTPS CloudFront address in a fresh browser
    session: it must show the dashboard without a login prompt. Confirm direct S3 object access is denied.
@@ -68,25 +66,11 @@ be created, and its expected monthly cost, before creating anything.
 
 ## Undo
 
-Remove the `DASHBOARD_DISTRIBUTION_ID` variable first so the deploy workflow skips itself. Disable and
-delete the distribution, then delete the bucket, the role, the `AWS_ROLE_ARN` Actions secret and the
-remaining two GitHub variables.
+1. Remove the `DASHBOARD_DISTRIBUTION_ID` Actions variable and wait for any running deploy to finish.
+2. Disable the `agent-hq-dashboard` distribution. Wait for CloudFront to report `Deployed`, then delete the distribution using its current ETag.
+3. Delete the released origin access control, `agent-hq-dashboard-oac`.
+4. Empty and delete the site bucket, `agent-hq-dashboard-manishjain-py`, in `us-east-1`.
+5. Remove the inline policy `agent-hq-dashboard-publish` and then delete its role, `agent-hq-dashboard-deploy`.
+6. Remove the `AWS_ROLE_ARN` Actions secret and the `AWS_REGION` and `DASHBOARD_BUCKET` Actions variables.
 
-## Prompt for the Mac agent
-
-Manish pastes this into an agent on a Mac that has AWS access, filling in the account and machine:
-
-```
-Read https://github.com/manishjain-py/agent-hq and follow its AGENTS.md. You are on the <account> account, on <machine>.
-
-Create the initiative agent-hq/dashboard-aws, owned by you, and log your work there as AGENTS.md says. The goal: put the agent-hq dashboard live on my AWS account, public through CloudFront with a private S3 bucket, following "One-time setup" in dashboard/README.md, using the AWS access this Mac already has.
-
-Rules:
-- First look at my AWS setup (region, any existing GitHub OIDC provider), then show me the exact list of resources you will create and the expected monthly cost, and wait for my yes before creating anything.
-- New resources only, named with agent-hq. Do not change any existing bucket, CloudFront distribution, IAM role or Terraform state, including Learn Like Magic's.
-- The dashboard is public: no login, password or authentication function. Keep S3 public access blocked and allow only CloudFront to read it through Origin Access Control.
-- Every question you wait on me for goes in a question file, as AGENTS.md section 5 says.
-- Nothing secret in agent-hq or the public dashboard: no keys, account numbers or credentials.
-
-Done means: the Deploy dashboard workflow has run green, the HTTPS CloudFront address shows the dashboard without a login prompt, and direct S3 object access is denied. Then tell me the live address and mark the initiative done with an undo note.
-```
+Keep the shared GitHub OIDC provider in place.

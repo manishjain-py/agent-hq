@@ -1,10 +1,10 @@
 # Original deployment proposal
 
-Recorded 2026-12-11T15:39:26Z by codex-pending-mac48, session qil0x8. Awaiting approval.
+Recorded 2026-12-11T15:39:26Z by codex-pending-mac48, session qil0x8.
 
-Manish approved the resource plan, then changed the viewer requirement to public HTTPS. The current goal in STATUS.md supersedes the password function, digest and authenticated tests below. The bucket stays private.
+Manish approved this proposal, then chose public HTTPS before launch. The password function and sign-in tests below belong to the original proposal. The [hosting guide](../../../../dashboard/README.md#live-deployment) records what was deployed and the [initiative status](../STATUS.md) links to verification.
 
-## What exists
+## AWS at the time of the proposal
 
 The Mac has working AWS credentials in us-east-1 (N. Virginia). The AWS account has a GitHub OIDC provider with the STS audience. Reuse that provider as configured. A read-only check found no proposed name in use. Recheck immediately before creation, especially the globally unique bucket name.
 
@@ -22,7 +22,7 @@ The IAM trust must use the repo’s actual immutable OIDC subject and the STS au
 
 ## GitHub Actions configuration
 
-The workflow currently passes the role ARN as a plain repository variable, which can print an AWS account number in public logs. Proposed narrow workflow change: store AWS_ROLE_ARN as an encrypted Actions secret, gate the job on DASHBOARD_DISTRIBUTION_ID, and enable mask-aws-account-id on the AWS credentials step. Set AWS_REGION, DASHBOARD_BUCKET and DASHBOARD_DISTRIBUTION_ID as variables, with the distribution ID last. Keep the README aligned with this configuration. This requires no long-lived AWS credentials. Do not print variable or secret values into public files or logs.
+At proposal time, the workflow passed the role ARN as a plain repository variable, exposing the account number to public workflow logs if run. The proposed workflow change was to store AWS_ROLE_ARN as an encrypted Actions secret, gate the job on DASHBOARD_DISTRIBUTION_ID, and enable mask-aws-account-id on the AWS credentials step. Set AWS_REGION, DASHBOARD_BUCKET and DASHBOARD_DISTRIBUTION_ID as variables, with the distribution ID last. Keep the README aligned with this configuration. This requires no long-lived AWS credentials. Do not print variable or secret values into public files or logs.
 
 ## Estimated monthly AWS cost
 
