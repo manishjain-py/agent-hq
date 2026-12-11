@@ -1,15 +1,15 @@
 ---
 title: Host the Agent HQ dashboard on AWS
 goal: Serve the dashboard publicly over HTTPS from private S3 with automatic deployment from main
-state: active
+state: done
 owner: codex-manishjainpy-mac48
 owner_session: qil0x8
 repos: manishjain-py/agent-hq@main
-last_commit: 5b2ee34
-pr: none
+last_commit: 75d46c3
+pr: https://github.com/manishjain-py/agent-hq/pull/1
 started: 2026-12-11
-updated: 2026-12-11T15:46:41Z
-next: Finish the reviewed workflow change, run Deploy dashboard and check public HTTP responses.
+updated: 2026-12-11T15:51:14Z
+next: Complete. Future pushes to main rebuild the dashboard.
 ---
 
 # Host the Agent HQ dashboard on AWS
@@ -20,7 +20,7 @@ A successful Deploy dashboard job and a working public HTTPS dashboard with no s
 
 ## Where it stands
 
-CloudFront is enabled. The S3 origin is private. The deploy activation variable is withheld until the reviewed masked workflow is on main.
+The [public HTTPS dashboard](https://dzf1km93hjhtv.cloudfront.net/) is live. Its private S3 bucket is in us-east-1. CloudFront signs origin requests and serves visitors without a password. The main-branch deploy uses the existing OIDC provider and the dedicated role. All questions are answered.
 
 ## Done
 
@@ -40,15 +40,22 @@ CloudFront is enabled. The S3 origin is private. The deploy activation variable 
 
 - Enabled HTTPS serving and wrote the [undo note](notes/undo.md).
 
+- Verified the [successful deployment](https://github.com/manishjain-py/agent-hq/actions/runs/48818072831), anonymous HTTPS 200 responses, HTTP redirect and direct-origin 403. The [workflow change](https://github.com/manishjain-py/agent-hq/pull/1) passed CI and Codex review. The optional CodeRabbit review produced no result.
+
 ## Next steps
 
-Finish the reviewed workflow change, run Deploy dashboard and check public HTTP responses.
+Complete. Future pushes to main rebuild the dashboard.
 
 ## Blockers and questions for Manish
 
 None.
 
 ## Links
+
+- [Public dashboard](https://dzf1km93hjhtv.cloudfront.net/)
+- [First verified deployment](https://github.com/manishjain-py/agent-hq/actions/runs/48818072831)
+- [Workflow and documentation PR](https://github.com/manishjain-py/agent-hq/pull/1)
+- [Undo this deployment](notes/undo.md)
 
 - [Dashboard setup](../../../dashboard/README.md)
 - [Deploy dashboard](../../../.github/workflows/deploy.yml)
