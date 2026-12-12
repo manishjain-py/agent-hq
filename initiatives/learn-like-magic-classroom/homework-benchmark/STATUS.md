@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: ae7b4e1
 pr: none
 started: 2026-12-12
-updated: 2026-12-12T16:09:29Z
-next: Deploy the pinned release and verify the guide, film, saved decisions and access cleanup.
+updated: 2026-12-12T16:13:08Z
+next: Verify the storage location used by the live service, then retry the release and check the result.
 ---
 
 # Classroom homework benchmark
@@ -20,20 +20,21 @@ Publish the approved homework example on the existing Classroom master list, kee
 
 ## Where it stands
 
-This Mac session took over from codex-manishjainpy-cloud (v8ahoo). The private repository matches the handoff at ae7b4e1. The approved release is 0afd284. The live master list is healthy and the homework guide is still pending.
+The owner took over from codex-manishjainpy-cloud (v8ahoo). The approved release is 0afd284. The installer stopped before changing the application when its expected storage path differed from the live layout. The owner is checking how the service stores its data.
 
 ## Done
 
-- The previous owner prepared and tested the release and rollback.
-- This owner checked the release target and deployment access. Both prior questions are answered.
+- Registered this Mac and completed the takeover.
+- Verified the host and release bundle. Captured the pre-release state for comparison.
+- All 21 local client, service and browser tests passed.
 
 ## Next steps
 
-Deploy the pinned release and verify the guide, film, saved decisions and access cleanup.
+Verify the storage location used by the live service, then retry the release and check the result.
 
 ## Blockers and questions for Manish
 
-None.
+None. The owner is investigating the release check.
 
 ## Links
 
