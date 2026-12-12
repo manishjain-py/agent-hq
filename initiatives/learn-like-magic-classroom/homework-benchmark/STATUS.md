@@ -5,11 +5,11 @@ state: active
 owner: codex-manishlearnlikemagic-mac36
 owner_session: 6gmnni
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 25e94c8
+last_commit: cf94bb6
 pr: none
 started: 2026-12-12
-updated: 2026-12-12T17:00:18Z
-next: Implement the reviewed design, check it on phone and desktop, film the final review path and publish both.
+updated: 2026-12-12T17:10:05Z
+next: Release the tested application and reviewer film on the existing site and verify them there.
 ---
 
 # Classroom homework benchmark
@@ -20,16 +20,17 @@ Make groups, individual workflows and review actions clear on the existing maste
 
 ## Where it stands
 
-The existing homework example is live. The owner reopened this initiative for Manish’s interface feedback and the requested reviewer tutorial. The first independent design review is complete.
+The redesigned master list and its 79-second narrated phone tutorial have passed independent review. There are 19 service and Chromium browser tests, alongside phone WebKit playback and navigation checks. The release is being prepared for the existing host.
 
 ## Done
 
-- Identified the ambiguous group heading, unlabeled color counts and competing actions.
-- Agreed a distinct group heading, actionable workflow, prominent review filter and labeled guide link.
+- Reviewed the proposed design before implementation and the finished guide after recording.
+- Verified reading, navigation, editing, review persistence, keyboard access and both videos.
+- Committed the new interface and shareable tutorial to the private repository.
 
 ## Next steps
 
-Implement the reviewed design, check it on phone and desktop, film the final review path and publish both.
+Release the tested application and reviewer film on the existing site and verify them there.
 
 ## Blockers and questions for Manish
 
