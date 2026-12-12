@@ -1,15 +1,15 @@
 ---
 title: Classroom homework benchmark
 goal: Deliver the three-step homework guide and walkthrough on the existing Classroom master list
-state: active
+state: done
 owner: codex-manishlearnlikemagic-mac36
 owner_session: 6gmnni
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: ae7b4e1
+last_commit: 25e94c8
 pr: none
 started: 2026-12-12
-updated: 2026-12-12T16:18:12Z
-next: Push the verified release record and close the initiative.
+updated: 2026-12-12T16:19:37Z
+next: The deployment is complete. Further workflow work starts only when Manish requests it.
 ---
 
 # Classroom homework benchmark
@@ -20,17 +20,19 @@ Publish the approved homework example on the existing Classroom master list, kee
 
 ## Where it stands
 
-The homework guide is live at 0afd284 and ready for founder review. The service and its backup timer are active. The owner is finishing the release record.
+Homework v2 is live on the existing Classroom master list and ready for founder review. The application runs at 0afd284. The private repository records the release and its verification at 25e94c8. The verified owner handoff is complete.
 
 ## Done
 
-- Verified the same three steps, 82.6-second film and review form in phone and desktop browsers.
-- Confirmed the saved decisions and event history match the pre-release backup.
-- Verified the rollback, retry, and repeat release without a service restart in an isolated Linux test.
+- Followed the ready homework row to the three-step guide at phone and desktop sizes. The 82.6-second film played and sought correctly at both sizes.
+- Opened the version 2 review form using read-only live checks. Saving and recovering reviews passed in disposable tests.
+- Confirmed the saved rows and event history matched before and after. Both live data files matched the pre-release backup byte for byte.
+- Verified temporary deployment access closed. The service and its daily backup timer are active and enabled.
+- All 21 local client, service and browser tests passed. A separate Linux test verified the rollback, retry and repeat release with the live storage layout.
 
 ## Next steps
 
-Push the verified release record and close the initiative.
+The deployment is complete. Further workflow work starts only when Manish requests it.
 
 ## Blockers and questions for Manish
 
