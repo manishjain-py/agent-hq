@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: ae7b4e1
 pr: none
 started: 2026-12-12
-updated: 2026-12-12T16:15:15Z
-next: Verify the corrected deployment over the existing public site and exercise the phone and desktop review paths.
+updated: 2026-12-12T16:18:12Z
+next: Push the verified release record and close the initiative.
 ---
 
 # Classroom homework benchmark
@@ -20,17 +20,17 @@ Publish the approved homework example on the existing Classroom master list, kee
 
 ## Where it stands
 
-The owner verified both the service’s data directory and its sparse checkout. The first restart rolled back when the homework folder was missing. The rollback preserved the complete saved state. A corrected release is being verified.
+The homework guide is live at 0afd284 and ready for founder review. The service and its backup timer are active. The owner is finishing the release record.
 
 ## Done
 
-- Checked the authenticated host and pre-release backup.
-- Confirmed the rollback preserved the row data and events.
-- Added release checks for the live storage and checkout arrangement.
+- Verified the same three steps, 82.6-second film and review form in phone and desktop browsers.
+- Confirmed the saved decisions and event history match the pre-release backup.
+- Verified the rollback, retry, and repeat release without a service restart in an isolated Linux test.
 
 ## Next steps
 
-Verify the corrected deployment over the existing public site and exercise the phone and desktop review paths.
+Push the verified release record and close the initiative.
 
 ## Blockers and questions for Manish
 
