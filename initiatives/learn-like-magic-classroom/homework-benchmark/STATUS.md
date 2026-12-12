@@ -1,15 +1,15 @@
 ---
 title: Classroom homework benchmark
 goal: Deliver one reviewed example linking research, an interactive homework proposal and films to a master-list row
-state: active
+state: paused
 owner: codex-manishjainpy-cloud
 owner_session: v8ahoo
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 9be0510
+last_commit: 976c28c
 pr: none
 started: 2026-12-12
-updated: 2026-12-12T14:24:08Z
-next: Record the independent product checks and final handoff.
+updated: 2026-12-12T14:26:09Z
+next: Wait for Manish to evaluate the benchmark and approve any further scope.
 ---
 
 # Classroom homework benchmark
@@ -20,16 +20,16 @@ Build the one approved homework example for review. Keep the existing master-lis
 
 ## Where it stands
 
-The approved pilot is on main. All 18 automated checks passed. No other workflow is in progress.
+The pilot, both films and the handoff are on main at 976c28c. Independent reviews and 18 automated tests passed. No changes to the shared service. Nothing for another agent to do until Manish gives feedback or a new go-ahead.
 
 ## Done
 
 - 2026-12-12 · Scope and process agreed. Only the single homework benchmark is authorized.
-- Pushed the homework guide, prototype, review tools and both films
+- Delivered the homework benchmark and handoff on main
 
 ## Next steps
 
-1. Record the independent product checks and final handoff.
+1. Wait for Manish to evaluate the benchmark and approve any further scope.
 2. Do not start another workflow without Manish's go-ahead.
 
 ## Blockers and questions for Manish
