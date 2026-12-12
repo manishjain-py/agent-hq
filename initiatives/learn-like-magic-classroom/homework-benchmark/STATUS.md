@@ -1,15 +1,15 @@
 ---
 title: Classroom homework benchmark
 goal: Make the shared master list easier to read and provide a phone video showing how to review homework
-state: active
+state: done
 owner: codex-manishlearnlikemagic-mac36
 owner_session: 6gmnni
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: cf94bb6
+last_commit: c977953
 pr: none
 started: 2026-12-12
-updated: 2026-12-12T17:10:05Z
-next: Release the tested application and reviewer film on the existing site and verify them there.
+updated: 2026-12-12T17:12:31Z
+next: The reviewer tutorial is ready for Manish to share. Further workflow work starts on his request.
 ---
 
 # Classroom homework benchmark
@@ -20,17 +20,19 @@ Make groups, individual workflows and review actions clear on the existing maste
 
 ## Where it stands
 
-The redesigned master list and its 79-second narrated phone tutorial have passed independent review. There are 19 service and Chromium browser tests, alongside phone WebKit playback and navigation checks. The release is being prepared for the existing host.
+The redesigned master list and 79-second reviewer tutorial are live at cf94bb6. The private repository records the release and checks at c977953. The original homework guide and walkthrough are available from its workflow card.
 
 ## Done
 
-- Reviewed the proposed design before implementation and the finished guide after recording.
-- Verified reading, navigation, editing, review persistence, keyboard access and both videos.
-- Committed the new interface and shareable tutorial to the private repository.
+- Independently reviewed the proposed hierarchy and the finished UI and film.
+- Introduced labeled workflow groups, larger readable cards and explicit reading and editing actions.
+- Produced a portrait Hinglish tutorial with captions showing the filter, workflow, example film and design review.
+- Verified the existing site at phone and desktop sizes in Chromium and at phone size in WebKit. Both films played and sought correctly.
+- The saved rows and event history matched the baseline. Deployment access is closed.
 
 ## Next steps
 
-Release the tested application and reviewer film on the existing site and verify them there.
+The reviewer tutorial is ready for Manish to share. Further workflow work starts on his request.
 
 ## Blockers and questions for Manish
 
