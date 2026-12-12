@@ -5,11 +5,11 @@ state: active
 owner: codex-manishjainpy-cloud
 owner_session: v8ahoo
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 39fc0f2
+last_commit: 06eea68
 pr: none
 started: 2026-12-12
-updated: 2026-12-12T14:12:43Z
-next: Trace the single reference row and build a reviewable pilot.
+updated: 2026-12-12T14:15:08Z
+next: Complete both independent reviews and connect the prototype and films to the pilot row.
 ---
 
 # Classroom homework benchmark
@@ -20,16 +20,16 @@ Build the one approved homework example for review. Keep the existing master-lis
 
 ## Where it stands
 
-Working from the existing master list on main. Research, design and media are in progress in the private checkout. No changes to the live service.
+The research milestone is pushed. The prototype, comparison film and review view are in progress. No live service changes.
 
 ## Done
 
 - 2026-12-12 · Scope and process agreed. Only the single homework benchmark is authorized.
-- Started the approved homework pilot
+- Recorded research and pilot scope
 
 ## Next steps
 
-1. Trace the single reference row and build a reviewable pilot.
+1. Complete both independent reviews and connect the prototype and films to the pilot row.
 2. Do not start another workflow without Manish's go-ahead.
 
 ## Blockers and questions for Manish
