@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 976c28c
 pr: none
 started: 2026-12-12
-updated: 2026-12-12T15:13:50Z
-next: Simplify the two items for phone readers and confirm the scope of the text.
+updated: 2026-12-12T15:14:29Z
+next: Finish the simplified homework guide and verify the walkthrough on phone screens.
 ---
 
 # Classroom homework benchmark
@@ -20,16 +20,16 @@ Build the one approved homework example for review. Keep the existing master-lis
 
 ## Where it stands
 
-Revising the previously approved homework pilot. No other workflow or shared service is being changed.
+One short explanation and one walkthrough will cover the same experience. The pilot remains limited to homework.
 
 ## Done
 
 - 2026-12-12 · Scope and process agreed. Only the single homework benchmark is authorized.
-- Resumed the homework pilot with one explanation and one walkthrough
+- Confirmed the two items cover Learn Like Magic only
 
 ## Next steps
 
-1. Simplify the two items for phone readers and confirm the scope of the text.
+1. Finish the simplified homework guide and verify the walkthrough on phone screens.
 2. Do not start another workflow without Manish's go-ahead.
 
 ## Blockers and questions for Manish
