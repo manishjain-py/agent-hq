@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: 87b39b6
+last_commit: 69ee93e
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T06:18:52Z
-next: Watch the final reviews before merging the two remaining changes.
+updated: 2026-12-13T07:11:16Z
+next: Check the final lab guidance and ensure agent sends are not duplicated.
 ---
 
 # Reporting across eleven repositories
@@ -20,7 +20,7 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-The app launcher now allows a delayed retry when reporting explicitly fails before weekly research. Mocked startup and duplicate protection cases passed. Hosted app quality and all seven lab checks are green. Their final independent reviews share a queue.
+All eighteen tests passed, including simulated proxy receipts, redirects and failures. The independent reviews also identified two restricted lab tasks that must keep their existing no-send rules.
 
 ## Done
 
@@ -38,10 +38,11 @@ The app launcher now allows a delayed retry when reporting explicitly fails befo
 - Verified native Gemini imports and clarified recovery guidance
 - Tested all eleven Gemini startup paths and Windows line endings on the app
 - App and Content Lab checks passed on the revised changes
+- Matched Telegram proxy handling to existing project senders
 
 ## Next steps
 
-Watch the final reviews before merging the two remaining changes.
+Check the final lab guidance and ensure agent sends are not duplicated.
 
 ## Blockers and questions for Manish
 

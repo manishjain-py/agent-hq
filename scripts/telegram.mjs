@@ -1,6 +1,31 @@
-// Optional fallback sender. Only the CLI reads the environment or makes live requests.
+// Optional direct Telegram sender. Importing this module does not make a request.
+import { spawnSync } from 'node:child_process';
 import { realpathSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+
+// Node versions differ in how fetch handles proxy settings. In proxy environments
+// use the same curl rules as the project senders, including NO_PROXY. Do not retry
+// on a different transport. The request may already have reached Telegram.
+export async function telegramRequest(url, options) {
+  if (!(process.env.HTTPS_PROXY || process.env.https_proxy || process.env.ALL_PROXY || process.env.all_proxy)) {
+    return fetch(url, options);
+  }
+  if (!/^https:\/\/api\.telegram\.org\/bot[0-9]+:[\w-]+\/(?:getMe|getChat|getChatMember|sendMessage)$/.test(url)) {
+    throw new Error('Unexpected Telegram endpoint.');
+  }
+  // Use stdin for both the URL and body. Never put either on the command line.
+  const result = spawnSync('curl', [
+    '-q', '--silent', '--max-time', '10', '--proto', '=https', '--header', 'Content-Type: application/json',
+    '--write-out', '\\n%{http_code}', '--config', '-',
+  ], {
+    input: 'url = "' + url + '"\ndata = ' + JSON.stringify(options.body) + '\n',
+    encoding: 'utf8', timeout: 12000, maxBuffer: 1024 * 1024,
+  });
+  if (result.error || result.status !== 0 || !result.stdout.endsWith('\n200')) {
+    throw new Error('Telegram request through curl failed.');
+  }
+  return { ok: true, json: async () => JSON.parse(result.stdout.slice(0, -4)) };
+}
 
 class Failure extends Error {}
 const requireThat = (ok, reason) => { if (!ok) throw new Failure(reason); };
@@ -97,7 +122,7 @@ export async function telegram(args, env, input, request) {
 
 if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
-    console.log(await telegram(process.argv.slice(2), process.env, process.stdin, fetch));
+    console.log(await telegram(process.argv.slice(2), process.env, process.stdin, telegramRequest));
   } catch (err) {
     console.error(err instanceof Failure ? err.message : 'Telegram command failed.');
     process.exitCode = 1;

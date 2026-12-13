@@ -7,7 +7,10 @@ A push to Agent HQ never invokes this script.
 
 ## Set up a trusted session
 
-Use Node 20 or newer in an Agent HQ checkout. No packages are needed. Supply three values through
+Use Node 20 or newer in a trusted Agent HQ checkout. No packages are needed.
+With HTTPS_PROXY or ALL_PROXY set (including lowercase spellings), put a trusted curl on PATH.
+The CLI then uses curl for the same proxy and NO_PROXY behaviour as the shell senders.
+It never retries a failed proxy request on a direct connection. Otherwise it uses Node fetch. Supply three values through
 the session's private environment or secret manager. Never print them, pass them as command arguments
 or put them in Git, task prompts, diary entries or chat.
 
