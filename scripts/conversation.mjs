@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseFrontMatter } from './lib.mjs';
+import { parseFrontMatter, projectName } from './lib.mjs';
 
 const script = fileURLToPath(import.meta.url);
 const usage = 'Usage: node scripts/conversation.mjs <project> <tool-account-machine> <session> <start|step|stop|note|decision|handoff>\nSupply a public summary line and optional public detail on stdin.';
@@ -17,7 +17,8 @@ function directory(parent, name) {
 }
 
 export function record(root, args, input, now = new Date()) {
-  const [project, agent, session, kind] = args;
+  const [repo, agent, session, kind] = args;
+  const project = projectName(repo || '');
   if (args.length !== 4 || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(project) ||
       !/^[a-z0-9]+-[a-z0-9]+-[a-z0-9]+$/.test(agent) || !/^[a-z0-9]{6}$/.test(session) ||
       !['start', 'step', 'stop', 'note', 'decision', 'handoff'].includes(kind)) throw new Error(usage);

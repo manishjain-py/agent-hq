@@ -2,7 +2,7 @@
 // Exits 1 on errors (also run on every push by .github/workflows/check.yml).
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, readInitiatives, readMachines, fileTime } from './lib.mjs';
+import { ROOT, readInitiatives, readMachines, fileTime, projectName } from './lib.mjs';
 
 const errors = [];
 const STATES = ['active', 'paused', 'blocked', 'done'];
@@ -23,6 +23,9 @@ function checkEvent(event) {
 }
 
 for (const i of readInitiatives()) {
+  if (!i.archived && i.project !== projectName(i.project)) {
+    errors.push(`${i.dir}: use project ${projectName(i.project)} to keep the history together`);
+  }
   const where = i.dir + '/STATUS.md';
   for (const w of i.warnings) errors.push(`${i.dir}: ${w}`);
   if (i.state && !STATES.includes(i.state)) errors.push(`${where}: state "${i.state}" is not one of ${STATES.join(', ')}`);

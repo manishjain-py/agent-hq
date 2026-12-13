@@ -4,7 +4,7 @@ Put this near the top of the shared guide. Preserve local instructions and worke
 
 > For every independent session for Manish, even a quick question, first follow
 > [Agent HQ](https://raw.githubusercontent.com/manishjain-py/agent-hq/main/AGENTS.md).
-> Verify writes to HQ and direct Telegram delivery separately. If either is unavailable, explain and wait.
+> Verify writes to HQ and direct Telegram delivery separately. If blocked, pause the task and follow HQ recovery (§7–8).
 > Log every session. Supervisors report for workers.
 
 Add the project’s short name, approved sender and any special private route beside it.

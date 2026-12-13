@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: 42c3a0f
+last_commit: 2148478
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T05:22:56Z
-next: Complete the two pull requests, then verify all eleven default branches.
+updated: 2026-12-13T05:25:34Z
+next: Retest app startup on Windows-style checkouts and await reviews.
 ---
 
 # Reporting across eleven repositories
@@ -20,7 +20,7 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-Fresh Codex cloud session 714c87 confirmed the saved startup instructions. Its public blocker note reached main. No product work or Telegram send followed. All seven Content Lab CI jobs passed. The app and lab reviews are pending.
+An app review found that two spellings could split related chats. The helper now routes both spellings to one project. All seventeen offline tests pass, including the eleven-repo mapping and concurrent sessions.
 
 ## Done
 
@@ -34,10 +34,11 @@ Fresh Codex cloud session 714c87 confirmed the saved startup instructions. Its p
 - Codex cloud tested two repositories and found Telegram access blocked
 - Classroom startup smoke test blocked by missing Telegram configuration
 - Published and retested a private Codex cloud environment
+- Kept repo names and project names in one history
 
 ## Next steps
 
-Complete the two pull requests, then verify all eleven default branches.
+Retest app startup on Windows-style checkouts and await reviews.
 
 ## Blockers and questions for Manish
 

@@ -5,6 +5,11 @@ import path from 'node:path';
 
 export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 
+// Keep quick chats and regular initiatives under the same family of project names.
+export function projectName(repo) {
+  return repo.replace(/^learnlikemagic(?=-|$)/, 'learn-like-magic');
+}
+
 /** Split "---\nkey: value\n---\nbody" into { meta, body }. Values are one line; "# comment" tails are dropped. */
 export function parseFrontMatter(text) {
   const m = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(text);

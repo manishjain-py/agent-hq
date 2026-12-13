@@ -75,3 +75,16 @@ test('refuses symlinks in the directory chain and at the status file', t => {
   assert.throws(() => record(dir, args, 'Question'));
   assert.deepEqual(fs.readdirSync(outside), []);
 });
+
+test('each onboarded repo and its project spelling write to the same log', t => {
+  const dir = fixture(t);
+  const guide = fs.readFileSync(new URL('../ONBOARDING.md', import.meta.url), 'utf8');
+  const rows = [...guide.matchAll(/^\| ([a-z][a-z0-9-]*) \| ([a-z][a-z0-9-]*) \|/gm)];
+  assert.ok(rows.length >= 11);
+  for (const [, repo, project] of rows) {
+    const fromRepo = record(dir, [repo, args[1], 'abc123', 'start'], 'First');
+    const fromProject = record(dir, [project, args[1], 'def456', 'start'], 'Second');
+    assert.equal(path.dirname(fromRepo), path.join('initiatives', project, 'conversations', 'diary'));
+    assert.equal(path.dirname(fromRepo), path.dirname(fromProject));
+  }
+});

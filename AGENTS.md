@@ -27,7 +27,7 @@ Logging, access checks and notification delivery do not themselves start session
    its work, disclosures and Telegram routes. Identify your tag and session (§2).
 2. **Before doing the task, check both paths independently.** Verify the approved Telegram sender and its
    destinations (§7). Confirm a real write on HQ main by pushing your start or authorised takeover and checking
-   the remote file. If blocked, follow §7. Reading public files, a local commit or a PR alone proves no delivery.
+   the remote file. On a racing push, reconcile and retry (§8). If blocked, follow §7. Reading public files, a local commit or a PR alone proves no delivery.
 3. Keep one session ID for the chat. Record the start, substantive steps, questions and decisions, including
    quick conversations. Use §3 for where to write. Push promptly. Record what changed, proof and next steps.
    For a follow-up after a stop, log resumption with the same session ID before continuing.
@@ -87,6 +87,14 @@ initiatives/<project>/<topic>/
   questions/         one file per question waiting on Manish (section 5)
   notes/             optional: research, plans, designs (no product code)
 ```
+
+### Choose the project and sender
+
+Use the [rollout map](ONBOARDING.md#rollout-map) for each repo. For project names, replace the leading
+`learnlikemagic` with `learn-like-magic`, keeping the suffix. For example, `learnlikemagic-content-lab`
+uses `learn-like-magic-content-lab`. Keep `llm-competitive-wiki` and `agent-hq` unchanged. Use the same
+name for conversations and initiatives. Use the approved project sender or the fallback in §7.
+For one request spanning repos, the supervisor records the outcome once under its owning project.
 
 ### Quick conversations
 
@@ -182,7 +190,7 @@ Because each entry is its own file, named with your tag and session, two agents 
   5. Open questions asked by the previous owner are now yours: re-ask them in your own session if Manish has
      not answered them yet, and update each file's `where:` (section 5).
   6. Push. Then tell Manish in a few lines where things stand before you continue from "Next steps".
-- **If your push is rejected**, pull and look again. If `owner:` or `owner_session:` changed under you, someone else took it: stop,
+- **If your push is rejected**, pull and look again. If `owner:` or `owner_session:` changed under you on owned work, someone else took it: stop,
   do not overwrite, and tell Manish.
 - **Handing off on purpose** (you are about to stop): write a `handoff` entry and leave `owner:` as is. The next
   agent takes over only on Manish's word.
