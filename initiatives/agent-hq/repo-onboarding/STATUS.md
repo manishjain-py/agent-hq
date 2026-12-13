@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: e199e1d
+last_commit: 98888f2
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T04:57:15Z
-next: Verify a fresh Classroom session and check other repo entry points.
+updated: 2026-12-13T05:01:46Z
+next: Verify direct cloud reporting, local startup and remaining pull requests.
 ---
 
 # Reporting across eleven repositories
@@ -20,16 +20,17 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-The shared rulebook and onboarding template are ready. All 14 offline tests, dashboard build, format check and weekly dry run passed. The optional sender contacts Telegram independently.
+The new dashboard is live. Classroom and Business link checks passed. A Claude cloud session correctly stopped with no bot access and a single attached repository. Testing the second repository separately.
 
 ## Done
 
 - Started the agreed eleven-repo rollout
 - Enabled supervisor reporting, session tracking and access checks
+- Published eight default-branch changes and tested cloud startup
 
 ## Next steps
 
-Verify a fresh Classroom session and check other repo entry points.
+Verify direct cloud reporting, local startup and remaining pull requests.
 
 ## Blockers and questions for Manish
 
