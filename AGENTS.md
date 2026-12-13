@@ -25,8 +25,8 @@ Logging, access checks and notification delivery do not themselves start session
 
 1. Refresh this rulebook from `manishjain-py/agent-hq` on `main`. Follow the originating project's rules for
    its work, disclosures and Telegram routes. Identify your tag and session (§2).
-2. **Before doing the task, check both paths independently.** Verify the approved Telegram sender and its
-   destinations (§7). Confirm a real write on HQ main by pushing your start or authorised takeover and checking
+2. **Before doing the task, check both paths independently.** Verify local sender prerequisites
+   **and** the actual Telegram destinations (§7). Confirm a real write on HQ main by pushing your start or authorised takeover and checking
    the remote file. On a racing push, reconcile and retry (§8). If blocked, follow §7. Reading public files, a local commit or a PR alone proves no delivery.
 3. Keep one session ID for the chat. Record the start, substantive steps, questions and decisions, including
    quick conversations. Use §3 for where to write. Push promptly. Record what changed, proof and next steps.
@@ -248,7 +248,20 @@ Never delete an open question. The weekly cleanup removes answered ones after 14
 
 Send directly from the responsible session, independently of the HQ update. Use the repo's approved sender and
 any dedicated destinations first. Otherwise use the trusted local Notify skill or [fallback sender](TELEGRAM.md).
-For example, check `~/.config/agent-hq/telegram check` if installed, or `node scripts/telegram.mjs check` in a
+**Before any network check**, verify the exact sender can run in the same checkout and environment.
+For Bash senders run `bash "$AGENT_HQ/scripts/check-sender.sh" "$sender"` for each approved script.
+Use the actual sender path and absolute path to the trusted HQ checkout. Append any extra dependencies,
+such as `jq` for Classroom. In Content Lab, before the rule 6 API probe, run this from the lab root on
+both direct and proxied connections:
+
+```sh
+bash "$AGENT_HQ/scripts/check-sender.sh" .claude/skills/ship-chapter/scripts/tg-notify.sh
+```
+
+If using a connected action instead of a script, check that its send permission is available.
+A missing dependency, invalid Bash, CRLF sender or failed check blocks work even if the API responds.
+Then follow the project's own destination checks. For the fallback only,
+check `~/.config/agent-hq/telegram check` if installed, or `node scripts/telegram.mjs check` in a
 trusted, privately configured HQ checkout. Check credentials, reachability and posting rights without a test ping
 each time. Confirm actual delivery with receipts during onboarding and on every real send. A dry run is insufficient.
 

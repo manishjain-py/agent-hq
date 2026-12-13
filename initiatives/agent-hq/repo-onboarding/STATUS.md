@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: 9cb8d5f
+last_commit: 3ff2412
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T08:28:21Z
-next: Finish Content Lab and reconcile the rollout report.
+updated: 2026-12-13T09:51:47Z
+next: Verify deployment and close the cross-repo review.
 ---
 
 # Reporting across eleven repositories
@@ -20,7 +20,7 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-App PR 890 landed at c2a8e409 after the final build, review and rollback check. Sync idle launchers before their next due tick. Existing local edits and schedule settings were preserved. A late manual rerun can affect the next start time. Lab checks passed and the final review is waiting.
+A lab review showed that a Telegram probe alone could miss a missing curl or unusable shell sender. HQ section 7 now requires the local check first. All nineteen tests passed, including negative fixtures. The lab, app and Classroom sender scripts passed.
 
 ## Done
 
@@ -40,10 +40,11 @@ App PR 890 landed at c2a8e409 after the final build, review and rollback check. 
 - App and Content Lab checks passed on the revised changes
 - Matched Telegram proxy handling to existing project senders
 - Merged the app reporting changes and scheduled startup protection
+- Required the actual sender to work before checking network access
 
 ## Next steps
 
-Finish Content Lab and reconcile the rollout report.
+Verify deployment and close the cross-repo review.
 
 ## Blockers and questions for Manish
 

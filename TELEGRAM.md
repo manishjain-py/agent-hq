@@ -5,6 +5,15 @@ Use this fallback only when there is no local sender and the session is allowed 
 A worker reports to its controller. Only the responsible session sends a message, once.
 A push to Agent HQ never invokes this script.
 
+## Project senders
+
+Check the exact project sender before the network probe. For a Bash sender use
+`bash "$AGENT_HQ/scripts/check-sender.sh" /path/to/the/approved/sender.sh`.
+Append extra tools as arguments if needed. Set `AGENT_HQ` to a current trusted checkout.
+This checks local dependencies, Bash syntax, line endings and temporary file creation.
+It neither runs the sender nor reads the bot credential. For the Content Lab route follow
+[section 7](AGENTS.md#7-telegram-and-unavailable-access) and then the lab's own check.
+
 ## Set up a trusted session
 
 Use Node 20 or newer in a trusted Agent HQ checkout. No packages are needed.
