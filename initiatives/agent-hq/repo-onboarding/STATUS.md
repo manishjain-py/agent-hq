@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: 69ee93e
+last_commit: 9cb8d5f
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T07:11:16Z
-next: Check the final lab guidance and ensure agent sends are not duplicated.
+updated: 2026-12-13T08:28:21Z
+next: Finish Content Lab and reconcile the rollout report.
 ---
 
 # Reporting across eleven repositories
@@ -20,7 +20,7 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-All eighteen tests passed, including simulated proxy receipts, redirects and failures. The independent reviews also identified two restricted lab tasks that must keep their existing no-send rules.
+App PR 890 landed at c2a8e409 after the final build, review and rollback check. Sync idle launchers before their next due tick. Existing local edits and schedule settings were preserved. A late manual rerun can affect the next start time. Lab checks passed and the final review is waiting.
 
 ## Done
 
@@ -39,10 +39,11 @@ All eighteen tests passed, including simulated proxy receipts, redirects and fai
 - Tested all eleven Gemini startup paths and Windows line endings on the app
 - App and Content Lab checks passed on the revised changes
 - Matched Telegram proxy handling to existing project senders
+- Merged the app reporting changes and scheduled startup protection
 
 ## Next steps
 
-Check the final lab guidance and ensure agent sends are not duplicated.
+Finish Content Lab and reconcile the rollout report.
 
 ## Blockers and questions for Manish
 
