@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow review interview
 goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 812b4ed
+last_commit: da7378e
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T18:57:47Z
-next: Record the answer and continue the interview
+updated: 2026-12-13T18:58:11Z
+next: Wait for the answer to question 20 in Codex
 ---
 
 # Classroom workflow review interview
@@ -27,7 +27,7 @@ Checked existing rules, the live guide and both videos. All 19 isolated service 
 After the reply, record the decision and ask the next unresolved question in the same chat.
 
 ## Blockers and questions for Manish
-Question 19. Once a discussion is summarized, which original reviewer uploads should stay with the workflow?
+Question 20. When a reviewer opens a workflow on a phone, how should the design and conversation appear?
 
 ## Links
 Related initiative is learn-like-magic-classroom/master-list. The interview record is in the private Classroom repo under docs/definition.
