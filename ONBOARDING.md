@@ -40,12 +40,13 @@ For sustained work use a normal initiative from the start. See [§3](AGENTS.md#3
 
 ## Rollout map
 
+Use the repo name from its origin URL. Do not use a checkout folder name, which can contain a task suffix.
 Use the existing project if it already has history. The following are the default names for new records.
 
 | Repo | Project | Special handling |
 | --- | --- | --- |
 | agent-hq | agent-hq | No recursive reporting or Telegram forwarding |
-| learnlikemagic | learn-like-magic | Shared guide and README. For clients that skip them, set project instructions explicitly |
+| learnlikemagic | learn-like-magic | Shared guide and README. For Gemini CLI include AGENTS.md in context.fileName as the app README describes |
 | learnlikemagic-business | learn-like-magic-business | Keep financial and private source details in the business repo |
 | learnlikemagic-classroom | learn-like-magic-classroom | Controller uses the Classroom sender |
 | learnlikemagic-content-lab | learn-like-magic-content-lab | Supervisors watch detached jobs and use lab routes |

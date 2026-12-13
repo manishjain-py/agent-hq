@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: 2148478
+last_commit: 9610fff
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T05:25:34Z
-next: Retest app startup on Windows-style checkouts and await reviews.
+updated: 2026-12-13T05:43:46Z
+next: Finish the lab adjustments and recheck both pull requests.
 ---
 
 # Reporting across eleven repositories
@@ -20,7 +20,7 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-An app review found that two spellings could split related chats. The helper now routes both spellings to one project. All seventeen offline tests pass, including the eleven-repo mapping and concurrent sessions.
+The installed Gemini loader read the reporting policy without account access in the available guides. The app uses its documented context configuration. The lab needs adjustments for its isolated watch and sender. All seven lab test jobs passed on the preceding head.
 
 ## Done
 
@@ -35,10 +35,11 @@ An app review found that two spellings could split related chats. The helper now
 - Classroom startup smoke test blocked by missing Telegram configuration
 - Published and retested a private Codex cloud environment
 - Kept repo names and project names in one history
+- Verified native Gemini imports and clarified recovery guidance
 
 ## Next steps
 
-Retest app startup on Windows-style checkouts and await reviews.
+Finish the lab adjustments and recheck both pull requests.
 
 ## Blockers and questions for Manish
 
