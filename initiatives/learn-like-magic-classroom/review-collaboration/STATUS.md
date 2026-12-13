@@ -1,33 +1,33 @@
 ---
 title: Classroom workflow review interview
 goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 7417818
+last_commit: 43aec08
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T11:27:41Z
-next: Check the current tools and decisions before asking one question at a time
+updated: 2026-12-13T11:32:25Z
+next: Wait for Manish to answer the first interview question in Codex
 ---
 
 # Classroom workflow review interview
 
 ## Goal
-Agree the requirements for reviewing text, examples and films together, including a way to defer work.
+Agree how to collaborate on workflow designs, retain reasons for choices and defer work.
 
 ## Where it stands
-A separate discovery interview for the next phase of the master list. The existing list stays with its owner.
+Discovery only. The private interview record is on main. The current shared review page remains unchanged. No task runs in the background.
 
 ## Done
-Checked reporting access and the existing initiative.
+Checked existing rules, the live guide and both videos. All 19 isolated service and browser tests passed. Recorded the first question and confirmed notification delivery.
 
 ## Next steps
-Read the project evidence, identify open choices, then interview Manish.
+After the reply, record the decision and ask the next unresolved question in the same chat.
 
 ## Blockers and questions for Manish
-None yet.
+Question 1 asks how a personal endorsement should affect the team's choice.
 
 ## Links
-Related initiative is learn-like-magic-classroom/master-list. Details stay in the private Classroom repo.
+Related initiative is learn-like-magic-classroom/master-list. The interview record is in the private Classroom repo under docs/definition.
