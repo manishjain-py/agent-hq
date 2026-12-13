@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow review interview
 goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: bd509ec
+last_commit: d4ec2d7
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T12:48:25Z
-next: Record the answer and continue the interview
+updated: 2026-12-13T12:49:13Z
+next: Wait for the answer to question 6 in Codex
 ---
 
 # Classroom workflow review interview
@@ -27,7 +27,7 @@ Checked existing rules, the live guide and both videos. All 19 isolated service 
 After the reply, record the decision and ask the next unresolved question in the same chat.
 
 ## Blockers and questions for Manish
-Question 5. How much of a workflow discussion should the private project record retain?
+Question 6. How should reviewers signal when they want AI to act on a comment?
 
 ## Links
 Related initiative is learn-like-magic-classroom/master-list. The interview record is in the private Classroom repo under docs/definition.
