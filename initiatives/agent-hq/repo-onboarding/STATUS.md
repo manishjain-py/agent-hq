@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: d8cad75
+last_commit: 092ac97
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T05:09:09Z
-next: Check the app and lab review results and any new cloud approval.
+updated: 2026-12-13T05:14:13Z
+next: Finish the remaining reviews. Cloud delivery still needs access approval.
 ---
 
 # Reporting across eleven repositories
@@ -20,7 +20,7 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-Codex rendered each root prompt in a fresh configuration. Marketing routes through its shared Claude guide. A simulated takeover preserved both session histories. All sixteen offline checks passed. Two repo changes still await review and the cloud setup question remains open.
+Classroom 9c330e2 checks the bot and both destinations without a startup ping. The live check and offline allowed and denied cases passed, as did link validation. The Codex cloud setup draft is under test and has no credentials from this session.
 
 ## Done
 
@@ -30,10 +30,11 @@ Codex rendered each root prompt in a fresh configuration. Marketing routes throu
 - Cloud session can write to HQ main but cannot send Telegram (no sender credential, host not allowed)
 - Verified local reporting and a genuine Claude cloud write
 - Verified startup guidance across all eleven candidates and tested handoffs
+- Verified Classroom startup checks for both Telegram destinations
 
 ## Next steps
 
-Check the app and lab review results and any new cloud approval.
+Finish the remaining reviews. Cloud delivery still needs access approval.
 
 ## Blockers and questions for Manish
 
