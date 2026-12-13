@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: 9610fff
+last_commit: 76dfe9c
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T05:43:46Z
-next: Finish the lab adjustments and recheck both pull requests.
+updated: 2026-12-13T05:46:00Z
+next: Finish checks for app b599cc9a and lab b77ffa77.
 ---
 
 # Reporting across eleven repositories
@@ -20,7 +20,7 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-The installed Gemini loader read the reporting policy without account access in the available guides. The app uses its documented context configuration. The lab needs adjustments for its isolated watch and sender. All seven lab test jobs passed on the preceding head.
+The installed Gemini loader found the guide in all eleven checkouts, using the documented app setting. The app and lab reviewed changes address truncated guidance and isolated supervisors. Nine default branches have landed. The two revised heads are awaiting verification.
 
 ## Done
 
@@ -36,10 +36,11 @@ The installed Gemini loader read the reporting policy without account access in 
 - Published and retested a private Codex cloud environment
 - Kept repo names and project names in one history
 - Verified native Gemini imports and clarified recovery guidance
+- Tested all eleven Gemini startup paths and Windows line endings on the app
 
 ## Next steps
 
-Finish the lab adjustments and recheck both pull requests.
+Finish checks for app b599cc9a and lab b77ffa77.
 
 ## Blockers and questions for Manish
 
