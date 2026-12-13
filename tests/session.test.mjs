@@ -30,7 +30,7 @@ function fixture(t) {
   });
   const run = (script) => spawnSync(process.execPath, [script], { cwd: dir, encoding: 'utf8' });
   const page = (name) => fs.readFileSync(path.join(dir, 'dashboard/dist', name + '.html'), 'utf8');
-  return { status, note, run, page, record };
+  return { status, note, run, page, record, dir };
 }
 
 test('same tag, different sessions, shared notes and an older closed initiative', (t) => {
@@ -77,4 +77,41 @@ test('check rejects missing or malformed owner sessions and mismatched diary nam
   assert.match(result.stderr, /malformed\/STATUS.md: owner_session/);
   assert.match(result.stderr, /def456.md: agent or session does not match/);
   assert.match(result.stderr, /short.md: session should contain six/);
+});
+
+test('weekly history and a takeover keep the previous session distinct', (t) => {
+  const { status, note, run, page, record, dir } = fixture(t);
+  fs.copyFileSync(path.join(ROOT, 'scripts/weekly.mjs'), path.join(dir, 'scripts/weekly.mjs'));
+  status('handoff', 'aaa111');
+  note('handoff', 'aaa111');
+  note('handoff', 'bbb222');
+  assert.equal(run('dashboard/build.mjs').status, 0);
+  assert.match(page('agents').split('</tr>').find(row => row.includes('session aaa111')), /sample\/handoff/);
+  assert.match(page('agents').split('</tr>').find(row => row.includes('session bbb222')), /nothing/);
+  // Simulate an explicit transfer. Both sessions used the same unidentified subscription.
+  status('handoff', 'bbb222');
+  record('handoff/diary/' + stamp + '--' + agent + '--bbb222.md', {
+    time, agent, session: 'bbb222', kind: 'takeover', summary: 'Took over with permission from Manish',
+  });
+  assert.equal(run('scripts/check.mjs').status, 0);
+  assert.equal(run('dashboard/build.mjs').status, 0);
+  const rows = page('agents').split('</tr>');
+  assert.match(rows.find(row => row.includes('session bbb222')), /sample\/handoff/);
+  assert.match(rows.find(row => row.includes('session aaa111')), /nothing/);
+  const nextWeek = new Date(Date.parse(time) + 7 * 86400000).toISOString();
+  const result = spawnSync(process.execPath, ['scripts/weekly.mjs', '--now', nextWeek], {cwd: dir, encoding: 'utf8'});
+  assert.equal(result.status, 0, result.stderr);
+  const weekly = path.join(dir, 'weekly');
+  const summary = fs.readFileSync(path.join(weekly, fs.readdirSync(weekly)[0]), 'utf8').split('## By agent')[1];
+  for (const id of ['aaa111', 'bbb222']) assert.ok(summary.includes(agent + ' / session ' + id));
+});
+
+test('checks reject bot credentials in public notes without echoing them', t => {
+  const { record, run } = fixture(t);
+  const secret = '123456789' + ':' + 'x'.repeat(35);
+  record('demo/STATUS.md', {title:'demo', goal:'demo', state:'paused', owner:agent, updated: time, next:secret});
+  const result = run('scripts/check.mjs');
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /looks like a secret/);
+  assert.ok(!result.stderr.includes(secret));
 });

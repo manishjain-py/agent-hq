@@ -65,3 +65,27 @@ Use the existing project if it already has history. The following are the defaul
 - Record working, blocked and untested environments separately. An interrupted session may have no stop.
 - Undo by reverting the appropriate onboarding commit and removing any corresponding project instruction.
   Preserve the history. If reverting HQ itself, remove dependent pointers first.
+
+## What worked in the 13 December 2026 pilot
+
+These observations apply to the tested sessions. Repeat the checks on each new account.
+
+- **Local Codex on mac36.** A fresh Classroom chat read the instructions, checked the reporting paths,
+  pushed a [start](https://github.com/manishjain-py/agent-hq/commit/c17bc9d), sent one routine message
+  through the Classroom sender, then pushed a [stop and related note](https://github.com/manishjain-py/agent-hq/commit/7f167e9).
+  The [Agents page](https://dzf1km93hjhtv.cloudfront.net/agents.html) showed the distinct session.
+- **Claude Code cloud.** Choosing only the working repo produced a read-only copy of public HQ.
+  Adding HQ after launch still gave read-only access in that test. On **New**, select the working repo.
+  Open the repository picker again, find `manishjain-py/agent-hq` and use Shift+Enter to add it alongside.
+  Check that both names appear before starting. A new session then [wrote a blocker note to main](https://github.com/manishjain-py/agent-hq/commit/43c2e60).
+  A dedicated personal environment can save that selection. Check scheduled tasks separately.
+  The default environment in this test lacked both the Telegram credential and access to `api.telegram.org`.
+  See [Claude's environment settings](https://code.claude.com/docs/en/cloud-environments).
+- **Other clients.** The repo instructions do not confer access. If the tool only reads public files,
+  attach a write-capable connection. Check Telegram separately with an approved sender. Test both from
+  inside the running job. A setup script alone cannot prove runtime permissions. See
+  [Codex cloud environment settings](https://learn.chatgpt.com/docs/environments/cloud-environment) and
+  [ChatGPT app permissions](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt).
+
+If a raw GitHub link serves a stale guide just after a policy change, use the file at the latest verified
+main commit. For example, in a trusted HQ checkout use `git fetch origin main` then `git show FETCH_HEAD:AGENTS.md`.
