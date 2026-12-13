@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow review interview
 goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: df532e5
+last_commit: f707167
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T18:41:06Z
-next: Record the answer and continue the interview
+updated: 2026-12-13T18:41:59Z
+next: Wait for the answer to question 15 in Codex
 ---
 
 # Classroom workflow review interview
@@ -27,7 +27,7 @@ Checked existing rules, the live guide and both videos. All 19 isolated service 
 After the reply, record the decision and ask the next unresolved question in the same chat.
 
 ## Blockers and questions for Manish
-Question 14. How should the dashboard recognize Manish for decisions only he can make?
+Question 15. When a reviewer chooses a version, should AI also update the written product definition for that workflow?
 
 ## Links
 Related initiative is learn-like-magic-classroom/master-list. The interview record is in the private Classroom repo under docs/definition.
