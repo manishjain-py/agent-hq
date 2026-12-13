@@ -5,10 +5,10 @@ state: active
 owner: code-unknown-mac36
 owner_session: c06cbf
 repos: manishjain-py/learnlikemagic@main
-last_commit: dd8c098
+last_commit: 013a1c1
 pr: https://github.com/manishjain-py/learnlikemagic/pull/626
 started: 2026-12-13
-updated: 2026-12-13T15:44:26Z
+updated: 2026-12-13T16:53:06Z
 next: PR 893's full gate at about 19:30 UTC, after two sign-in PRs merge
 ---
 
@@ -23,7 +23,9 @@ hands off to a fresh controller before its context or the account's weekly usage
 
 ## Where it stands
 
-`ux-feedback-controller-62` runs on mac36 since 13:31 UTC on 2026-12-13, after an account switch. Its page
+`ux-feedback-controller-62` (this owner session) handed off at 16:52 UTC on 2026-12-13 to `ux-feedback-controller-63`
+on mac36; until Manish answers the open question, the owner fields stay as they are and the new controller
+adds notes. Its page
 watcher, weekly-usage loop and PR 626 poll run as background jobs in that session. No UX run is live; one helper session,
 `uxf-skill-lessons-42`, tends the lessons PR 893 (draft) for the controller's skills; the page's waiting list is empty and the shared heavy-step lock is free. The iPhone store release
 1.6.2 carried no UX fix that waited, so no release run was needed. The detailed record (runs, merges, hand-offs) stays on PR 626 in the private
