@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow review interview
 goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 56bb2a0
+last_commit: d11af40
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T18:50:44Z
-next: Record the answer and continue the interview
+updated: 2026-12-13T18:51:08Z
+next: Wait for the answer to question 17 in Codex
 ---
 
 # Classroom workflow review interview
@@ -27,7 +27,7 @@ Checked existing rules, the live guide and both videos. All 19 isolated service 
 After the reply, record the decision and ask the next unresolved question in the same chat.
 
 ## Blockers and questions for Manish
-Question 16. When should AI make the first description and walkthrough for a workflow marked Needed or Needed with changes?
+Question 17. What should reviewers be able to send AI along with a comment?
 
 ## Links
 Related initiative is learn-like-magic-classroom/master-list. The interview record is in the private Classroom repo under docs/definition.
