@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow review interview
 goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: ac1b0e7
+last_commit: f0a9823
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T13:05:53Z
-next: Record the answer and continue the interview
+updated: 2026-12-13T13:06:18Z
+next: Wait for the answer to question 9 in Codex
 ---
 
 # Classroom workflow review interview
@@ -27,7 +27,7 @@ Checked existing rules, the live guide and both videos. All 19 isolated service 
 After the reply, record the decision and ask the next unresolved question in the same chat.
 
 ## Blockers and questions for Manish
-Question 8. Can a reviewer choose a quick preview as the team’s design before the full video is ready?
+Question 9. How much design work should AI do for a workflow marked “Needed later”?
 
 ## Links
 Related initiative is learn-like-magic-classroom/master-list. The interview record is in the private Classroom repo under docs/definition.
