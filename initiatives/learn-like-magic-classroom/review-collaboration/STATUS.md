@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow review interview
 goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 1cbd477
+last_commit: 2f41c67
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T12:19:53Z
-next: Record the answer and continue the interview
+updated: 2026-12-13T12:20:31Z
+next: Wait for the answer to question 4 in Codex
 ---
 
 # Classroom workflow review interview
@@ -27,7 +27,7 @@ Checked existing rules, the live guide and both videos. All 19 isolated service 
 After the reply, record the decision and ask the next unresolved question in the same chat.
 
 ## Blockers and questions for Manish
-Question 3. How should someone get reviewer access to the new collaboration tools?
+Question 4. What should AI show by default when a reviewer asks to see a change without specifying a format?
 
 ## Links
 Related initiative is learn-like-magic-classroom/master-list. The interview record is in the private Classroom repo under docs/definition.
