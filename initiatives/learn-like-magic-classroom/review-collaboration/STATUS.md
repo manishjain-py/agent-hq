@@ -1,33 +1,33 @@
 ---
 title: Classroom workflow review interview
 goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: active
+state: done
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: da7378e
+last_commit: c274131
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T19:03:26Z
-next: Record the answer and continue the interview
+updated: 2026-12-13T19:05:30Z
+next: The interview is complete. The brief includes checks for a future pilot.
 ---
 
 # Classroom workflow review interview
 
 ## Goal
-Agree how to collaborate on workflow designs, retain reasons for choices and defer work.
+Agree how reviewers and AI collaborate on each workflow and retain useful history.
 
 ## Where it stands
-Discovery only. The private interview record is on main. The current shared review page remains unchanged. No task runs in the background.
+All twenty questions are answered. The requirements and proposed checks are on main in the private Classroom repo. No implementation or release was part of this interview. Nothing is running.
 
 ## Done
-Checked existing rules, the live guide and both videos. All 19 isolated service and browser tests passed. Interview in progress. Confirmed notification delivery.
+Checked existing review flows and live guide, verified all 19 existing isolated tests and reviewed the controller reference. Confirmed all answers and checked links in the five changed documents.
 
 ## Next steps
-After the reply, record the decision and ask the next unresolved question in the same chat.
+The brief recommends an isolated test of the existing example when implementation starts.
 
 ## Blockers and questions for Manish
-Question 20. When a reviewer opens a workflow on a phone, how should the design and conversation appear?
+None for this interview.
 
 ## Links
-Related initiative is learn-like-magic-classroom/master-list. The interview record is in the private Classroom repo under docs/definition.
+The private Classroom repo holds docs/definition/workflow-review.md and the interview record.
