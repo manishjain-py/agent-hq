@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow review interview
 goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: paused
+state: active
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: f0a9823
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T13:06:18Z
-next: Wait for the answer to question 9 in Codex
+updated: 2026-12-13T13:08:00Z
+next: Record the answer and continue the interview
 ---
 
 # Classroom workflow review interview
