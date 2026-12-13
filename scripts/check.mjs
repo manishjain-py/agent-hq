@@ -8,28 +8,39 @@ const errors = [];
 const STATES = ['active', 'paused', 'blocked', 'done'];
 const KINDS = ['start', 'step', 'decision', 'question', 'handoff', 'takeover', 'stop', 'note'];
 const TAG = /^[a-z0-9]+-[a-z0-9]+-[a-z0-9]+$/;
-const NAME = /^\d{4}-\d{2}-\d{2}T\d{6}Z--[a-z0-9-]+--[a-z0-9]+\.md$/;
+const SESSION = /^[a-z0-9]{6}$/;
+const NAME = /^\d{4}-\d{2}-\d{2}T\d{6}Z--[a-z0-9]+-[a-z0-9]+-[a-z0-9]+--[a-z0-9]+\.md$/;
 const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
-const SECRETISH = /(AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9_-]{20,}|ghp_[A-Za-z0-9]{30,}|github_pat_|xox[bap]-|-----BEGIN [A-Z ]*PRIVATE KEY|postgres(ql)?:\/\/[^\s]*:[^\s]*@|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})/;
+const SECRETISH = /(\b\d{6,}:[A-Za-z0-9_-]{30,}|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9_-]{20,}|ghp_[A-Za-z0-9]{30,}|github_pat_|xox[bap]-|-----BEGIN [A-Z ]*PRIVATE KEY|postgres(ql)?:\/\/[^\s]*:[^\s]*@|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})/;
 const ALLOWED_EMAILS = /noreply@anthropic\.com|users\.noreply\.github\.com/;
+
+function checkEvent(event) {
+  const f = path.basename(event.file);
+  if (!NAME.test(f)) errors.push(`${event.file}: name should be <YYYY-MM-DDTHHMMSSZ>--<tag>--<session>.md`);
+  if (!TAG.test(event.agent || '')) errors.push(`${event.file}: agent "${event.agent || ''}" is not a tag`);
+  if (!SESSION.test(event.session || '')) errors.push(`${event.file}: session should contain six lower-case letters or digits`);
+  if (!f.endsWith(`--${event.agent}--${event.session}.md`)) errors.push(`${event.file}: agent or session does not match the file name`);
+}
 
 for (const i of readInitiatives()) {
   const where = i.dir + '/STATUS.md';
   for (const w of i.warnings) errors.push(`${i.dir}: ${w}`);
   if (i.state && !STATES.includes(i.state)) errors.push(`${where}: state "${i.state}" is not one of ${STATES.join(', ')}`);
   if (i.owner && !TAG.test(i.owner)) errors.push(`${where}: owner "${i.owner}" is not a tool-account-machine tag`);
+  // A shared conversation log has no current session. Older closed records can lack one too.
+  const needsSession = !i.archived && ['active', 'blocked'].includes(i.state);
+  if ((needsSession || i.owner_session) && !SESSION.test(i.owner_session || '')) {
+    errors.push(`${where}: owner_session should contain six lower-case letters or digits`);
+  }
   if (i.updated && !ISO.test(i.updated)) errors.push(`${where}: updated "${i.updated}" should look like 2026-12-11T15:10:00Z`);
   for (const e of i.diary) {
-    const f = path.basename(e.file);
-    if (!NAME.test(f)) errors.push(`${e.file}: name should be <YYYY-MM-DDTHHMMSSZ>--<tag>--<session>.md`);
-    else if (e.time !== fileTime(f)) errors.push(`${e.file}: time "${e.time}" does not match the file name`);
+    checkEvent(e);
+    if (e.time !== fileTime(path.basename(e.file))) errors.push(`${e.file}: time "${e.time}" does not match the file name`);
     if (e.kind && !KINDS.includes(e.kind)) errors.push(`${e.file}: kind "${e.kind}" is not one of ${KINDS.join(', ')}`);
-    if (!e.agent || !TAG.test(e.agent)) errors.push(`${e.file}: agent "${e.agent || ''}" is not a tag`);
     if (!e.summary) errors.push(`${e.file}: no summary`);
   }
   for (const q of i.questions) {
-    const f = path.basename(q.file);
-    if (!NAME.test(f)) errors.push(`${q.file}: name should be <YYYY-MM-DDTHHMMSSZ>--<tag>--<session>.md`);
+    checkEvent(q);
     if (!q.question) errors.push(`${q.file}: no question`);
     if (!['open', 'answered'].includes(q.status)) errors.push(`${q.file}: status "${q.status}" should be open or answered`);
     if (!q.where) errors.push(`${q.file}: no "where" (where Manish answers it)`);

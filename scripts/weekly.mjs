@@ -46,14 +46,14 @@ lines.push('## By initiative', '');
 if (!active.length) lines.push('- No diary entries this week.');
 for (const i of active) {
   lines.push(`### ${i.id}: ${i.title || ''}`, '', `State: ${i.state}. Owner: ${i.owner || 'none'}. ${i.week.length} entries.`, '');
-  for (const e of i.week) lines.push(`- ${e.time.slice(0, 16).replace('T', ' ')} ${e.agent || '?'} (${e.kind || 'note'}): ${e.summary || ''}`);
+  for (const e of i.week) lines.push(`- ${e.time.slice(0, 16).replace('T', ' ')} ${e.agent || '?'} / session ${e.session || 'unrecorded'} (${e.kind || 'note'}): ${e.summary || ''}`);
   lines.push('');
 }
 
 lines.push('## By agent', '');
-const byAgent = {};
+const byAgent = Object.create(null);
 for (const i of active) for (const e of i.week) {
-  const a = e.agent || 'unknown';
+  const a = (e.agent || 'unknown') + ' / session ' + (e.session || 'unrecorded');
   byAgent[a] ??= { count: 0, initiatives: new Set() };
   byAgent[a].count++;
   byAgent[a].initiatives.add(i.id);
@@ -61,7 +61,7 @@ for (const i of active) for (const e of i.week) {
 const agents = Object.keys(byAgent).sort();
 if (!agents.length) lines.push('- None.');
 for (const a of agents) {
-  const { machine } = splitTag(a);
+  const { machine } = splitTag(a.split(' / ')[0]);
   lines.push(`- **${a}** (machine ${machine || '?'}): ${byAgent[a].count} entries on ${[...byAgent[a].initiatives].join(', ')}`);
 }
 lines.push('');

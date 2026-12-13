@@ -15,18 +15,28 @@ file before you start. It is short on purpose.
 
 ---
 
-## 1. The four things you must do
+## 1. Start here, even for a greeting or a quick question
 
-1. **Before you start**, find or create the initiative for your work and write a `start` diary entry (or a
-   `takeover` entry if Manish told you to take it over).
-2. **After each real step** (a commit pushed, a decision made, research finished, a PR opened), update the
-   initiative's `STATUS.md` and write a diary entry. Push right away.
-3. **Whenever you ask Manish something and wait for his answer**, write it as an open question (section 5) so
-   it shows on his "Needs input" page. Mark it answered as soon as he answers.
-4. **Before you stop** (or when you notice you are near a usage limit or a context limit), write a `stop`
-   diary entry that says exactly where things stand and what comes next.
+This applies to **every independent session working for Manish**, including work here, on a phone, in the cloud,
+on a schedule or without file changes. It does not apply to unrelated contributors. An isolated worker, delegated
+reviewer or sub-agent reports only to its supervisor. The supervisor records progress, results and failures for the
+whole job. Never give workers reporting credentials. Track detached runs until verified or hand off the check.
+Logging, access checks and notification delivery do not themselves start sessions.
 
-You can be cut off at any time without warning. So log early and often: whatever is not pushed here is lost.
+1. Refresh this rulebook from `manishjain-py/agent-hq` on `main`. Follow the originating project's rules for
+   its work, disclosures and Telegram routes. Identify your tag and session (§2).
+2. **Before doing the task, check both paths independently.** Verify the approved Telegram sender and its
+   destinations (§7). Confirm a real write on HQ main by pushing your start or authorised takeover and checking
+   the remote file. If blocked, follow §7. Reading public files, a local commit or a PR alone proves no delivery.
+3. Keep one session ID for the chat. Record the start, substantive steps, questions and decisions, including
+   quick conversations. Use §3 for where to write. Push promptly. Record what changed, proof and next steps.
+   For a follow-up after a stop, log resumption with the same session ID before continuing.
+4. Send the appropriate independent Telegram updates (§7). Track every question you wait on in Needs input (§5).
+   Before stopping or reaching a usage limit, write a stop or handoff and confirm the push. State what is still
+   running. A session ending does not mean an initiative or background run is done.
+
+An interruption can leave a start without a stop. Never assume completion or take ownership because of silence.
+The [onboarding guide](ONBOARDING.md) covers setup and tests. There is no automatic GitHub activity feed.
 
 ---
 
@@ -42,19 +52,21 @@ Every file you write is signed with a **tag** and a **session id**.
 | account | The account's full name, as Manish calls it, in lower case letters and digits with no dots, dashes or underscores, for example `manishjainpy`. When two accounts would share a name, add the provider or domain so each is unique: the Gmail account is `simplifyloopgmail` and the company account is `manishsimplifyloop`. Never write a whole email address. |
 | machine | `cloud` for any cloud session (Claude Duet, Claude Code on the web, Codex cloud). Otherwise the laptop's or desktop's name from `machines/`. |
 
-Manish's starter prompt usually tells you your account and machine. If it doesn't and you can't tell, ask him
-once, in the same message as anything else you need to ask. Never put an email address in a tag or anywhere
-else in this repo.
+Use only information the current tool or environment actually confirms. Use `unknown` independently for each
+missing field, e.g. `codex-unknown-mac36` or `unknown-unknown-cloud`. Never ask Manish for identification.
+Do not infer a subscription from Git, the machine, old entries or a previous login. Recheck on account switches.
+A phone controlling a cloud job still means `cloud`. Never inspect credentials for identity. Use only approved
+public aliases. Identify a session by **tag and session ID together**. Matching tags alone confer no ownership.
 
 **Session id**: six random lower-case letters and digits (for example `psltp2`), chosen once at the start of
 your session, so two sessions with the same tag can be told apart.
 
 ### Registering a machine
 
-If you run on a laptop or desktop, look in `machines/` for its file. If there is none:
+If you run on a laptop or desktop, look in `machines/` for its file. If uncertain, use `unknown` and skip registration. For a confirmed new device:
 
 1. Pick a short name from its kind and memory or model, letters and digits only: `mac48` (a Mac with 48 GB),
-   `mac16`, `winlaptop`, `pixel8`. If you can't tell what the machine is, ask Manish for a name.
+   `mac16`, `winlaptop`, `pixel8`. Never invent a device.
 2. Make sure no existing file describes the same machine under another name.
 3. Copy `templates/machine.md` to `machines/<name>.md`, fill it in, and push it with the commit message
    `machines: add <name> [<tag>]`.
@@ -76,10 +88,18 @@ initiatives/<project>/<topic>/
   notes/             optional: research, plans, designs (no product code)
 ```
 
+### Quick conversations
+
+Group unrelated short chats in `initiatives/<project>/conversations/`. Create its STATUS once with the creator's
+tag and session and `state: paused`. This is a shared log, with no work owner. Append each session's own
+diary and question files. Never rewrite that shared status or start a new initiative for each greeting.
+Record the topic and outcome briefly. Keep raw chats private. The [conversation helper](ONBOARDING.md#quick-chat-from-the-command-line) creates these files. If work grows, link a new initiative from a note.
+For a conversation about another owner's work, add a note there without changing their status or doing their task.
+
 ### Finding the right initiative
 
 1. List `initiatives/` (and `archive/` for finished work).
-2. Match Manish's words to a `project/topic` and its `title`/`goal`. If two could fit, ask him which one.
+2. Match Manish's words to a `project/topic` and its `title`/`goal`. If the match is unclear, log the discussion under conversations until the goal is clear.
 3. If none fits and you are starting new work, create one.
 
 ### Creating one
@@ -148,7 +168,7 @@ Because each entry is its own file, named with your tag and session, two agents 
 
 ## 4. Ownership and takeover
 
-- **Every active initiative has exactly one owner**, named in `owner:`. Only the owner changes the work and
+- **Every active initiative has exactly one owner**, named in `owner:`. Only the owner (tag plus owner_session) changes the work and
   rewrites `STATUS.md`. Anyone may add a `note` diary entry.
 - **Take over only when Manish tells you to**, in so many words ("take over learn-like-magic/audio-upload").
   Never because the owner looks quiet or stale: it may still be running on another machine.
@@ -162,7 +182,7 @@ Because each entry is its own file, named with your tag and session, two agents 
   5. Open questions asked by the previous owner are now yours: re-ask them in your own session if Manish has
      not answered them yet, and update each file's `where:` (section 5).
   6. Push. Then tell Manish in a few lines where things stand before you continue from "Next steps".
-- **If your push is rejected**, pull and look again. If `owner:` changed under you, someone else took it: stop,
+- **If your push is rejected**, pull and look again. If `owner:` or `owner_session:` changed under you, someone else took it: stop,
   do not overwrite, and tell Manish.
 - **Handing off on purpose** (you are about to stop): write a `handoff` entry and leave `owner:` as is. The next
   agent takes over only on Manish's word.
@@ -185,7 +205,7 @@ So **every time you ask Manish something and wait for the answer**, also do this
    agent: duet-simplifyloopgmail-cloud
    session: psltp2
    where: Claude Duet on the simplifyloopgmail account, task "Audio upload"
-   link: none                  # a link that opens this session, if your tool has one
+   link: none                  # only a public-safe link, otherwise none
    answered:
    answer:
    ---
@@ -207,21 +227,35 @@ Never delete an open question. The weekly cleanup removes answered ones after 14
 
 ## 6. Code and other repos
 
-- **Product code lives in its own repo, never here.** Work on a branch there (for example
-  `duet/audio-upload`) and push it after every step, because a cloud session's files vanish when it stops.
+- **Product code lives in its own repo, never here.** Follow that repo’s own branch and push rules.
+  Preserve progress before a cloud session stops.
   Record `repos:` and `last_commit:` in `STATUS.md`.
 - This repo holds only notes, plans, research, questions and the log, plus its own small tools
-  (`scripts/` and `dashboard/`), which belong to the `agent-hq/setup` initiative.
+  (`scripts/` and `dashboard/`).
 - Follow the product repo's own rules (its `AGENTS.md` or `CLAUDE.md`) for the code itself.
 
 ---
 
-## 7. Agents that cannot push
+## 7. Telegram and unavailable access
 
-ChatGPT, Gemini and other agents on the web often cannot push to GitHub. They are **read-only**: they can read
-this public repo to catch up on any initiative and give Manish a summary or advice, but they never own an
-initiative. If such an agent has a question for Manish, it asks him in its own chat. If it produces something
-worth keeping, Manish (or an agent that can push) adds it as a `note` entry.
+Send directly from the responsible session, independently of the HQ update. Use the repo's approved sender and
+any dedicated destinations first. Otherwise use the trusted local Notify skill or [fallback sender](TELEGRAM.md).
+For example, check `~/.config/agent-hq/telegram check` if installed, or `node scripts/telegram.mjs check` in a
+trusted, privately configured HQ checkout. Check credentials, reachability and posting rights without a test ping
+each time. Confirm actual delivery with receipts during onboarding and on every real send. A dry run is insufficient.
+
+- **Attention** for a question needing Manish, decisions, blockers, failures and major completions.
+- **Routine** for progress, task completions and session endings, including a one-line quick-chat closeout.
+- Send once per event. Combine overlapping events, count an existing delivery or hook, never echo a message
+  across chats. Preserve dedicated report and attachment deliveries. No forwarding from HQ. Say which project,
+  what happened and where to reply. Keep private detail in the original session.
+
+**If either path is missing, unverified or fails**, pause before further work. Diagnose and repair access autonomously
+within existing authority. Access repair and verification are allowed while blocked. Report once in the originating
+chat and via the working path when possible. Name the missing permission, network access or sender, never a secret.
+If only HQ works, log a blocker. If only Telegram works, send an Attention alert. Ask only for indispensable human
+action. Save pending summaries privately where possible. Check receipts and remote entries before retrying, then
+verify both paths and record recovery. A read-only chat must wait as well. Never pretend an unsent update landed.
 
 ---
 
@@ -231,14 +265,15 @@ worth keeping, Manish (or an agent that can push) adds it as a `note` entry.
 git clone https://github.com/manishjain-py/agent-hq    # or: git pull --rebase, if already cloned
 # ... edit or add files ...
 node scripts/check.mjs                                  # optional: catches format mistakes
-git add -A && git commit -m "<project/topic>: <summary> [<tag>]" && git push
+git add -- <your-files> && git commit -m "<project/topic>: <summary> [<tag>]" && git push
 ```
 
 - Pull before you read and before you write. Keep commits small: one step, one commit.
 - Commit messages start with the initiative (`learn-like-magic/audio-upload: ...`), or `machines:` for a
   machine file, and end with your tag in brackets.
 - On a rejected push: `git pull --rebase`, re-check ownership (section 4), then push again.
-- No GitHub access in your environment? Write the entry in your reply instead, and ask Manish to paste it in.
+- With an authorised GitHub app, use equivalent file operations on main and verify the resulting files. If unavailable, follow §7.
+- Work in an isolated checkout. Never stage another session’s work. On concurrent log creation keep the existing status and add only your own files. Never force-push.
 - `dashboard/dist/` is build output and never committed; ignore it.
 
 ---
@@ -268,9 +303,9 @@ The [hosting guide](dashboard/README.md) covers deployment, the private S3 origi
 
 ## 11. Checklist
 
-- [ ] Read this file. Know my tag (tool-account-machine) and picked a session id. Machine registered.
-- [ ] Found or created the initiative. Wrote `start` (or `takeover`, on Manish's word only).
-- [ ] After each step: product code pushed, `STATUS.md` updated (incl. `last_commit`), diary entry written, pushed here.
+- [ ] Identified the supervisor. Verified Telegram and HQ writes. Used unknown for missing identity fields.
+- [ ] Found the initiative or conversation log. Wrote `start` (or `takeover`, on Manish's word only).
+- [ ] Pushed each event. Updated owned status and last_commit where applicable. Sent Telegram once per appropriate event.
 - [ ] Every question I wait on Manish for is a question file; answered ones marked answered.
 - [ ] Backed off on an ownership conflict.
 - [ ] Wrote no secret, customer data or email address.

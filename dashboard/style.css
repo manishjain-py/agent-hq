@@ -58,3 +58,12 @@ blockquote { border-left: 3px solid var(--line); margin: 0; padding-left: 1rem; 
 .qcard { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--blocked); border-radius: 12px; padding: 1rem; margin-bottom: 1rem; }
 .qcard .q { font-size: 1.1rem; font-weight: 600; margin: 0 0 .6rem; }
 .facts.small { padding: .6rem .8rem; font-size: .9rem; }
+.identity, .sessions, .facts dd { overflow-wrap: anywhere; }
+.session { white-space: nowrap; font-size: .82rem; color: var(--muted); }
+.sessions .session { display: block; }
+@media (max-width: 600px) {
+  .card-foot { flex-wrap: wrap; }
+  .sessions { font-size: .85rem; }
+  .sessions th, .sessions td { padding: .4rem .25rem; }
+  .sessions .session { white-space: normal; }
+}

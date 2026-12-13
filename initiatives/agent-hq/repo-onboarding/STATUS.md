@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: a6faf3c
+last_commit: e199e1d
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T04:52:24Z
-next: Update the rulebook and test onboarding in Classroom.
+updated: 2026-12-13T04:57:15Z
+next: Verify a fresh Classroom session and check other repo entry points.
 ---
 
 # Reporting across eleven repositories
@@ -20,15 +20,16 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-Confirmed routine Telegram delivery and Attention access on the 36 GB Mac. The supervisor reports for workers. The account is unknown.
+The shared rulebook and onboarding template are ready. All 14 offline tests, dashboard build, format check and weekly dry run passed. The optional sender contacts Telegram independently.
 
 ## Done
 
 - Started the agreed eleven-repo rollout
+- Enabled supervisor reporting, session tracking and access checks
 
 ## Next steps
 
-Update the rulebook and test onboarding in Classroom.
+Verify a fresh Classroom session and check other repo entry points.
 
 ## Blockers and questions for Manish
 

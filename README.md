@@ -11,30 +11,16 @@ pick the work up when one stops, for example when an account hits its usage limi
 > **Public repo.** Never put passwords, keys, tokens, customer or student data, client confidences, or email
 > addresses here.
 
-## Starter prompts
+## Start a session
 
-Paste one of these into any agent, filling in the account and machine (tags are explained below).
+[Read the rulebook](AGENTS.md) for every independent session, even a quick chat. Confirm HQ writes and
+Telegram access first. Supervisors report for workers. Identity comes from the current session, with
+`unknown` for any missing part. No identification prompt is needed.
 
-Starting new work:
-
-```
-Read https://github.com/manishjain-py/agent-hq and follow its AGENTS.md before you start. You are on the <account> account, on <machine>.
-```
-
-Taking over when another account hits its limit:
-
-```
-Read https://github.com/manishjain-py/agent-hq and follow its AGENTS.md. You are on the <account> account, on <machine>. Take over the initiative <project/topic> and carry on from its next steps.
-```
-
-Just catching up (works even for an agent that can't push):
-
-```
-Read https://github.com/manishjain-py/agent-hq and tell me where <project/topic> stands and what comes next.
-```
-
-For example: "You are on the simplifyloopgmail account, on cloud" for a Claude Duet session, or "You are on the
-manishjainpy account, on mac48" for Codex on the 48 GB Mac.
+- [Connect a repo or cloud account](ONBOARDING.md) and [copy the startup instruction](templates/onboarding.md).
+- [Configure direct Telegram delivery](TELEGRAM.md) when an approved project sender is unavailable.
+- For a takeover, Manish explicitly names the initiative, for example “Take over learn-like-magic/audio-upload”.
+  A new account never automatically takes over a quiet session.
 
 ## How it is laid out
 

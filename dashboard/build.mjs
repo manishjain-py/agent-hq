@@ -1,4 +1,4 @@
-// Builds the private dashboard from the repo's files into dashboard/dist/.
+// Builds the public dashboard from the repo's files into dashboard/dist/.
 //   node dashboard/build.mjs
 // Plain Node (18+), no dependencies. The deploy workflow (.github/workflows/deploy.yml) runs this on every push.
 import fs from 'node:fs';
@@ -79,7 +79,10 @@ const initiatives = readInitiatives();
 const machines = readMachines();
 const ORDER = { blocked: 0, active: 1, paused: 2, unknown: 3, done: 4 };
 const byUpdated = (a, b) => String(b.updated || '').localeCompare(String(a.updated || ''));
-const open = initiatives.filter((i) => !i.archived && i.state !== 'done').sort((a, b) => (ORDER[a.state] ?? 3) - (ORDER[b.state] ?? 3) || byUpdated(a, b));
+// Each project can keep one shared log of notes. It has no active owner or pending work.
+const sharedLog = (i) => i.topic === 'conversations' && i.state === 'paused';
+const conversations = initiatives.filter((i) => !i.archived && sharedLog(i));
+const open = initiatives.filter((i) => !i.archived && !sharedLog(i) && i.state !== 'done').sort((a, b) => (ORDER[a.state] ?? 3) - (ORDER[b.state] ?? 3) || byUpdated(a, b));
 const finished = initiatives.filter((i) => i.archived || i.state === 'done').sort(byUpdated);
 const allEntries = initiatives.flatMap((i) => i.diary.map((e) => ({ ...e, title: i.title }))).sort((a, b) => String(b.time).localeCompare(String(a.time)));
 const weekAgo = new Date(now.getTime() - 7 * 86400000);
@@ -98,6 +101,8 @@ const tag = (t) => {
   const { tool, account, machine } = splitTag(t);
   return `<span class="tag" title="tool ${esc(tool)}, account ${esc(account)}, machine ${esc(machine)}">${esc(t)}</span>`;
 };
+
+const identity = (agent, session) => `<span class="identity">${tag(agent)} <span class="session">session ${esc(session || 'unrecorded')}</span></span>`;
 
 function page(title, body, depth = 0) {
   const up = depth ? '../' : '';
@@ -124,12 +129,12 @@ function card(i) {
   <p class="goal">${esc(i.goal || '')}</p>
   ${i.questions.some((q) => q.status === 'open') ? `<p class="ask">${i.questions.filter((q) => q.status === 'open').length} question(s) waiting on you</p>` : ''}
   ${i.next ? `<p class="next"><span class="label">Next</span> ${esc(i.next)}</p>` : ''}
-  <div class="card-foot">${tag(i.owner)}<span>updated ${when(i.updated)}</span></div>
+  <div class="card-foot">${identity(i.owner, i.owner_session)}<span>updated ${when(i.updated)}</span></div>
   ${i.warnings.length ? `<p class="warn">${esc(i.warnings.join('; '))}</p>` : ''}
 </a>`;
 }
 
-const entryRow = (e, link = true) => `<li><span class="when">${when(e.time)}</span> ${tag(e.agent)} <span class="kind">${esc(e.kind || 'note')}</span> ${link ? `<a href="i/${esc(slug(e.initiative))}.html">${esc(e.initiative)}</a>: ` : ''}${esc(e.summary || '')}</li>`;
+const entryRow = (e, link = true) => `<li><span class="when">${when(e.time)}</span> ${identity(e.agent, e.session)} <span class="kind">${esc(e.kind || 'note')}</span> ${link ? `<a href="i/${esc(slug(e.initiative))}.html">${esc(e.initiative)}</a>: ` : ''}${esc(e.summary || '')}</li>`;
 
 // index
 const counts = (s) => open.filter((i) => i.state === s).length;
@@ -138,6 +143,8 @@ ${openQs.length ? `<a class="banner" href="input.html">${openQs.length} question
 <div class="stats"><div><b>${openQs.length}</b> need your input</div><div><b>${counts('active')}</b> active</div><div><b>${counts('blocked')}</b> blocked</div><div><b>${counts('paused')}</b> paused</div><div><b>${lastWeek.length}</b> updates in 7 days</div></div>
 <h2>Initiatives in progress</h2>
 ${open.length ? `<div class="grid">${open.map(card).join('')}</div>` : '<p class="muted">Nothing in progress.</p>'}
+${conversations.length ? `<h2>Project conversations</h2>
+<ul class="feed">${conversations.map((i) => `<li><a href="i/${esc(slug(i.id))}.html">${esc(i.project)}</a> · last note ${when(i.diary.at(-1)?.time)}</li>`).join('')}</ul>` : ''}
 <h2>Latest updates</h2>
 <ul class="feed">${allEntries.slice(0, 15).map((e) => entryRow(e)).join('') || '<li class="muted">No diary entries yet.</li>'}</ul>`;
 if (finished.length) index += `<details><summary>Finished (${finished.length})</summary><ul class="feed">${finished.map((i) => `<li>${badge(i.state)} <a href="i/${esc(slug(i.id))}.html">${esc(i.id)}</a>: ${esc(i.title || '')} <span class="muted">updated ${when(i.updated)}</span></li>`).join('')}</ul></details>`;
@@ -149,7 +156,7 @@ const qCard = (q, up = '') => {
   <p class="q">${esc(q.question || '(no question text)')}</p>
   <dl class="facts small">
     <dt>Where to answer</dt><dd>${esc(q.where || 'not given')}${q.link && q.link !== 'none' && /^https:\/\//.test(q.link) ? ` · <a href="${esc(q.link)}">open the session</a>` : ''}</dd>
-    <dt>Agent</dt><dd>${tag(q.agent)} <span class="muted">tool ${esc(tool)}, account ${esc(account)}, machine ${esc(machine)}${q.session ? `, session ${esc(q.session)}` : ''}</span></dd>
+    <dt>Agent</dt><dd>${identity(q.agent, q.session)} <span class="muted">tool ${esc(tool)}, account ${esc(account)}, machine ${esc(machine)}</span></dd>
     <dt>Initiative</dt><dd><a href="${up}i/${esc(slug(q.initiative))}.html">${esc(q.initiative)}</a> ${esc(q.title || '')}</dd>
     <dt>Asked</dt><dd>${when(q.asked)}</dd>
   </dl>
@@ -177,18 +184,26 @@ if (weeklies.length) {
 }
 
 // agents and machines
-const owners = {};
-for (const i of open) (owners[i.owner || 'no owner'] ??= []).push(i);
-const lastSeen = {};
-for (const e of allEntries) if (e.agent && !lastSeen[e.agent]) lastSeen[e.agent] = e;
+// Tags alone cannot distinguish concurrent chats on the same machine. Keep
+// unlabelled historical records separate rather than guessing a session.
+const sessions = new Map();
+function sessionRow(agent, session, source) {
+  const key = `${agent}/${session || source}`;
+  if (!sessions.has(key)) sessions.set(key, { agent, session, owns: [] });
+  return sessions.get(key);
+}
+for (const i of open) sessionRow(i.owner, i.owner_session, i.dir).owns.push(i);
+for (const e of allEntries) sessionRow(e.agent, e.session, e.file).latest ??= e;
 let agents = `<h1>Agents and machines</h1>
 <h2>Who owns what</h2>
-<table><thead><tr><th>Agent</th><th>Machine</th><th>Owns</th><th>Last seen</th></tr></thead><tbody>
-${Object.keys({ ...owners, ...lastSeen }).sort().map((a) => {
-  const { machine } = splitTag(a);
-  const own = (owners[a] || []).map((i) => `<a href="i/${esc(slug(i.id))}.html">${esc(i.id)}</a> ${badge(i.state)}`).join('<br>') || '<span class="muted">nothing</span>';
-  const seen = lastSeen[a] ? `${when(lastSeen[a].time)}<br><span class="muted">${esc(lastSeen[a].initiative)}</span>` : '<span class="muted">no entries</span>';
-  return `<tr><td>${tag(a)}</td><td>${esc(machine || '')}</td><td>${own}</td><td>${seen}</td></tr>`;
+<p class="muted">Each row shows a tag and session together. “Unknown” means the agent could not confirm that part of its identity.</p>
+<table class="sessions"><thead><tr><th>Agent and session</th><th>Machine</th><th>Owns</th><th>Last seen</th></tr></thead><tbody>
+${[...sessions.keys()].sort().map((key) => {
+  const { agent, session, owns, latest } = sessions.get(key);
+  const { machine } = splitTag(agent);
+  const own = owns.map((i) => `<a href="i/${esc(slug(i.id))}.html">${esc(i.id)}</a> ${badge(i.state)}`).join('<br>') || '<span class="muted">nothing</span>';
+  const seen = latest ? `${when(latest.time)}<br><a href="i/${esc(slug(latest.initiative))}.html">${esc(latest.initiative)}</a>` : '<span class="muted">no entries</span>';
+  return `<tr><td>${identity(agent, session)}</td><td>${esc(machine || '')}</td><td>${own}</td><td>${seen}</td></tr>`;
 }).join('')}
 </tbody></table>
 <h2>Machines</h2>
@@ -207,9 +222,10 @@ fs.writeFileSync(path.join(OUT, 'input.html'), page('Needs input', input));
 fs.writeFileSync(path.join(OUT, 'agents.html'), page('Agents', agents));
 for (const i of initiatives) {
   const facts = [
-    ['State', badge(i.state)], ['Owner', `${tag(i.owner)}${i.owner_session ? ` <span class="muted">session ${esc(i.owner_session)}</span>` : ''}`],
+    ['State', sharedLog(i) ? 'Shared conversation log' : badge(i.state)],
+    ['Owner', sharedLog(i) ? 'Shared' : identity(i.owner, i.owner_session)],
     ['Goal', esc(i.goal || '')], ['Next', esc(i.next || '')], ['Repos', inline(i.repos || '')], ['PR', inline(i.pr || 'none')],
-    ['Started', esc(i.started || '')], ['Updated', when(i.updated)], ['Files', `<a href="${REPO_URL}/tree/main/${esc(i.dir)}">${esc(i.dir)}</a>`],
+    ['Started', esc(i.started || '')], ['Updated', when(sharedLog(i) ? i.diary.at(-1)?.time || i.updated : i.updated)], ['Files', `<a href="${REPO_URL}/tree/main/${esc(i.dir)}">${esc(i.dir)}</a>`],
   ];
   const body = `<p><a href="../index.html">← all initiatives</a></p>
 <h1>${esc(i.title || i.id)}</h1><p class="id">${esc(i.id)}${i.archived ? ' · archived' : ''}</p>
@@ -217,9 +233,9 @@ ${i.warnings.length ? `<p class="warn">${esc(i.warnings.join('; '))}</p>` : ''}
 <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
 ${i.questions.some((q) => q.status === 'open') ? `<h2>Waiting on you</h2>${i.questions.filter((q) => q.status === 'open').map((q) => qCard(q, '../')).join('')}` : ''}
 <div class="md">${markdown(i.body)}</div>
-${i.questions.some((q) => q.status === 'answered') ? `<h2>Answered questions</h2><ul class="feed">${i.questions.filter((q) => q.status === 'answered').map((q) => `<li>${esc(q.question || '')} <span class="muted">→</span> ${esc(q.answer || '')} <span class="muted">${when(q.answered)}</span></li>`).join('')}</ul>` : ''}
+${i.questions.some((q) => q.status === 'answered') ? `<h2>Answered questions</h2><ul class="feed">${i.questions.filter((q) => q.status === 'answered').map((q) => `<li>${identity(q.agent, q.session)} ${esc(q.question || '')} <span class="muted">→</span> ${esc(q.answer || '')} <span class="muted">${when(q.answered)}</span></li>`).join('')}</ul>` : ''}
 <h2>Diary</h2>
-<ul class="feed diary">${[...i.diary].reverse().map((e) => `<li><div>${when(e.time)} ${tag(e.agent)} <span class="kind">${esc(e.kind || 'note')}</span> <b>${esc(e.summary || '')}</b></div>${e.body ? `<div class="md small">${markdown(e.body)}</div>` : ''}</li>`).join('') || '<li class="muted">No entries kept (older ones are cleared after 14 days).</li>'}</ul>`;
+<ul class="feed diary">${[...i.diary].reverse().map((e) => `<li><div>${when(e.time)} ${identity(e.agent, e.session)} <span class="kind">${esc(e.kind || 'note')}</span> <b>${esc(e.summary || '')}</b></div>${e.body ? `<div class="md small">${markdown(e.body)}</div>` : ''}</li>`).join('') || '<li class="muted">No entries kept (older ones are cleared after 14 days).</li>'}</ul>`;
   fs.writeFileSync(path.join(OUT, 'i', `${slug(i.id)}.html`), page(i.title || i.id, body, 1));
 }
 fs.writeFileSync(path.join(OUT, 'data.json'), JSON.stringify({ built: now.toISOString(), openQuestions: openQs.length, initiatives: initiatives.map(({ body, ...rest }) => rest), machines }, null, 2));

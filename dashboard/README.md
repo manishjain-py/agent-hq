@@ -4,9 +4,14 @@ The [public dashboard](https://dzf1km93hjhtv.cloudfront.net/) shows initiatives,
 for Manish. Anyone can open it without signing in. The pages are built from this repo by
 `dashboard/build.mjs` using Node with no external dependencies.
 
-Try it locally:
+Each agent tag and six-character session ID appear together. The Agents page lists each pair
+separately, even if two chats share a laptop and the account is unknown. Project conversations
+have their own section on the home page and do not count as paused work.
+
+Try it locally
 
 ```
+node --test tests/session.test.mjs
 node dashboard/build.mjs
 open dashboard/dist/index.html      # or any browser
 ```
