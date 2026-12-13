@@ -1,15 +1,15 @@
 ---
-title: Classroom workflow review interview
-goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: done
+title: Classroom collaborative workflow review
+goal: Implement and verify the interview requirements on homework and roll them out across the master list
+state: active
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: c274131
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T19:05:30Z
-next: The interview is complete. The brief includes checks for a future pilot.
+updated: 2026-12-13T19:07:50Z
+next: Build and test in isolation before release
 ---
 
 # Classroom workflow review interview
@@ -18,7 +18,7 @@ next: The interview is complete. The brief includes checks for a future pilot.
 Agree how reviewers and AI collaborate on each workflow and retain useful history.
 
 ## Where it stands
-All twenty questions are answered. The requirements and proposed checks are on main in the private Classroom repo. No implementation or release was part of this interview. Nothing is running.
+All twenty questions are answered. The requirements and proposed checks are on main in the private Classroom repo. Implementation now authorized following discovery.
 
 ## Done
 Checked existing review flows and live guide, verified all 19 existing isolated tests and reviewed the controller reference. Confirmed all answers and checked links in the five changed documents.
