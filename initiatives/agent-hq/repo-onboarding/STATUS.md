@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: 76dfe9c
+last_commit: 87b39b6
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T05:46:00Z
-next: Finish checks for app b599cc9a and lab b77ffa77.
+updated: 2026-12-13T06:18:52Z
+next: Watch the final reviews before merging the two remaining changes.
 ---
 
 # Reporting across eleven repositories
@@ -20,7 +20,7 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-The installed Gemini loader found the guide in all eleven checkouts, using the documented app setting. The app and lab reviewed changes address truncated guidance and isolated supervisors. Nine default branches have landed. The two revised heads are awaiting verification.
+The app launcher now allows a delayed retry when reporting explicitly fails before weekly research. Mocked startup and duplicate protection cases passed. Hosted app quality and all seven lab checks are green. Their final independent reviews share a queue.
 
 ## Done
 
@@ -37,10 +37,11 @@ The installed Gemini loader found the guide in all eleven checkouts, using the d
 - Kept repo names and project names in one history
 - Verified native Gemini imports and clarified recovery guidance
 - Tested all eleven Gemini startup paths and Windows line endings on the app
+- App and Content Lab checks passed on the revised changes
 
 ## Next steps
 
-Finish checks for app b599cc9a and lab b77ffa77.
+Watch the final reviews before merging the two remaining changes.
 
 ## Blockers and questions for Manish
 
