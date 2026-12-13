@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic@main
 last_commit: dd8c098
 pr: https://github.com/manishjain-py/learnlikemagic/pull/626
 started: 2026-12-13
-updated: 2026-12-13T13:50:03Z
+updated: 2026-12-13T13:52:55Z
 next: Watch the page; start a fix run when the UX team writes
 ---
 
@@ -24,8 +24,8 @@ hands off to a fresh controller before its context or the account's weekly usage
 ## Where it stands
 
 `ux-feedback-controller-62` runs on mac36 since 13:31 UTC on 2026-12-13, after an account switch. Its page
-watcher, weekly-usage loop and PR 626 poll run as background jobs in that session. No UX run or helper session
-is live, the page's waiting list is empty and the shared heavy-step lock is free. The iPhone store release
+watcher, weekly-usage loop and PR 626 poll run as background jobs in that session. No UX run is live; one helper session,
+`uxf-skill-lessons-41`, prepares a lessons-only PR for the controller's skills; the page's waiting list is empty and the shared heavy-step lock is free. The iPhone store release
 1.6.2 carried no UX fix that waited, so no release run was needed. The detailed record (runs, merges, hand-offs) stays on PR 626 in the private
 product repo; this file holds only a public summary.
 
@@ -37,7 +37,7 @@ product repo; this file holds only a public summary.
 ## Next steps
 
 1. Watch the page and start a fix run for new UX team reports.
-2. At a quiet step, one helper session opens a lessons-only PR for the controller's skills.
+2. Tend `uxf-skill-lessons-41`'s PR: its full gate on the controller's go, then the merge on green.
 
 ## Blockers and questions for Manish
 
