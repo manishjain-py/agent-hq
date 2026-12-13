@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: 98888f2
+last_commit: 43c2e60
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T05:01:46Z
-next: Verify direct cloud reporting, local startup and remaining pull requests.
+updated: 2026-12-13T05:06:52Z
+next: Finish review checks on the app and lab while the cloud permission question is open.
 ---
 
 # Reporting across eleven repositories
@@ -20,17 +20,19 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-The new dashboard is live. Classroom and Business link checks passed. A Claude cloud session correctly stopped with no bot access and a single attached repository. Testing the second repository separately.
+A fresh local quick chat logged start and stop and delivered one routine update. The dual-repo Claude cloud pilot wrote note 43c2e60 on main. Cloud Telegram is blocked. The Schools PR merged after review.
 
 ## Done
 
 - Started the agreed eleven-repo rollout
 - Enabled supervisor reporting, session tracking and access checks
 - Published eight default-branch changes and tested cloud startup
+- Cloud session can write to HQ main but cannot send Telegram (no sender credential, host not allowed)
+- Verified local reporting and a genuine Claude cloud write
 
 ## Next steps
 
-Verify direct cloud reporting, local startup and remaining pull requests.
+Finish review checks on the app and lab while the cloud permission question is open.
 
 ## Blockers and questions for Manish
 
