@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic@main
 last_commit: dd8c098
 pr: https://github.com/manishjain-py/learnlikemagic/pull/626
 started: 2026-12-13
-updated: 2026-12-13T13:38:11Z
-next: Arm the page watcher, the usage loop and the PR 626 poll
+updated: 2026-12-13T13:48:08Z
+next: Watch the page; start a fix run when the UX team writes
 ---
 
 # UX Feedback auto-watch
@@ -23,18 +23,21 @@ hands off to a fresh controller before its context or the account's weekly usage
 
 ## Where it stands
 
-`ux-feedback-controller-62` started at 13:38 UTC on 2026-12-13 after an account switch, from the newest hand-off
-on the product repo's PR 626. No UX run or helper session is live, the page's waiting list is empty and the
-shared heavy-step lock is free. The detailed record (runs, merges, hand-offs) stays on PR 626 in the private
+`ux-feedback-controller-62` runs on mac36 since 13:31 UTC on 2026-12-13, after an account switch. Its page
+watcher, weekly-usage loop and PR 626 poll run as background jobs in that session. No UX run or helper session
+is live, the page's waiting list is empty and the shared heavy-step lock is free. The iPhone store release
+1.6.2 carried no UX fix that waited, so no release run was needed. The detailed record (runs, merges, hand-offs) stays on PR 626 in the private
 product repo; this file holds only a public summary.
 
 ## Done
 
 1. 2026-12-13: preflight and its self-test passed; the shared checkout fast-forwarded to `dd8c098`.
+2. 2026-12-13: watcher and loops armed; start record posted on PR 626; one routine Telegram line delivered.
 
 ## Next steps
 
-1. Arm the page watcher, the usage loop and the PR 626 poll; post the start record on PR 626.
+1. Watch the page and start a fix run for new UX team reports.
+2. At a quiet step, one helper session opens a lessons-only PR for the controller's skills.
 
 ## Blockers and questions for Manish
 
