@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: 092ac97
+last_commit: 42c3a0f
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T05:14:13Z
-next: Finish the remaining reviews. Cloud delivery still needs access approval.
+updated: 2026-12-13T05:22:56Z
+next: Complete the two pull requests, then verify all eleven default branches.
 ---
 
 # Reporting across eleven repositories
@@ -20,7 +20,7 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-Classroom 9c330e2 checks the bot and both destinations without a startup ping. The live check and offline allowed and denied cases passed, as did link validation. The Codex cloud setup draft is under test and has no credentials from this session.
+Fresh Codex cloud session 714c87 confirmed the saved startup instructions. Its public blocker note reached main. No product work or Telegram send followed. All seven Content Lab CI jobs passed. The app and lab reviews are pending.
 
 ## Done
 
@@ -31,10 +31,13 @@ Classroom 9c330e2 checks the bot and both destinations without a startup ping. T
 - Verified local reporting and a genuine Claude cloud write
 - Verified startup guidance across all eleven candidates and tested handoffs
 - Verified Classroom startup checks for both Telegram destinations
+- Codex cloud tested two repositories and found Telegram access blocked
+- Classroom startup smoke test blocked by missing Telegram configuration
+- Published and retested a private Codex cloud environment
 
 ## Next steps
 
-Finish the remaining reviews. Cloud delivery still needs access approval.
+Complete the two pull requests, then verify all eleven default branches.
 
 ## Blockers and questions for Manish
 

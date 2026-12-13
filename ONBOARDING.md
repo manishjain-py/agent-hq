@@ -81,6 +81,11 @@ These observations apply to the tested sessions. Repeat the checks on each new a
   A dedicated personal environment can save that selection. Check scheduled tasks separately.
   The default environment in this test lacked both the Telegram credential and access to `api.telegram.org`.
   See [Claude's environment settings](https://code.claude.com/docs/en/cloud-environments).
+- **Codex cloud.** Use a private environment with Classroom and HQ on their default branches. In the
+  tested account, select **Location → Cloud → Classroom + Agent HQ**. The saved start skill reads both
+  guides and checks access. Setup passed all 16 offline HQ tests and [verified a push](https://github.com/manishjain-py/agent-hq/commit/a5f8688).
+  A fresh session from the published version [recorded the missing Telegram credential and stopped](https://github.com/manishjain-py/agent-hq/commit/42c3a0f).
+  The setup probe also found the Telegram host blocked. The saved pilot has no bot token.
 - **Other clients.** The repo instructions do not confer access. If the tool only reads public files,
   attach a write-capable connection. Check Telegram separately with an approved sender. Test both from
   inside the running job. A setup script alone cannot prove runtime permissions. See
