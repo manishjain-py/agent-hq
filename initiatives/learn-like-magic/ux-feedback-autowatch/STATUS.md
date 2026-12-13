@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic@main
 last_commit: dd8c098
 pr: https://github.com/manishjain-py/learnlikemagic/pull/626
 started: 2026-12-13
-updated: 2026-12-13T14:27:27Z
-next: Watch the page; start a fix run when the UX team writes
+updated: 2026-12-13T15:44:26Z
+next: PR 893's full gate at about 19:30 UTC, after two sign-in PRs merge
 ---
 
 # UX Feedback auto-watch
