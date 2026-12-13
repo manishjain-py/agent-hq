@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 9d0de9
 repos: manishjain-py/agent-hq@main
-last_commit: 3ff2412
+last_commit: a368364
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T09:51:47Z
-next: Verify deployment and close the cross-repo review.
+updated: 2026-12-13T09:54:36Z
+next: Confirm the post-merge checks and leave cloud permissions visible under Needs input.
 ---
 
 # Reporting across eleven repositories
@@ -20,7 +20,7 @@ Carry the shared reporting rules into new sessions without a manual reminder.
 
 ## Where it stands
 
-A lab review showed that a Telegram probe alone could miss a missing curl or unusable shell sender. HQ section 7 now requires the local check first. All nineteen tests passed, including negative fixtures. The lab, app and Classroom sender scripts passed.
+Lab PR 80 merged at 353a9dcb and the clean mac36 lab checkout is current. Its two Telegram routes passed a non-sending check. All eleven remote guide checks passed. The rollout notes record installation evidence and rollback.
 
 ## Done
 
@@ -41,10 +41,11 @@ A lab review showed that a Telegram probe alone could miss a missing curl or unu
 - Matched Telegram proxy handling to existing project senders
 - Merged the app reporting changes and scheduled startup protection
 - Required the actual sender to work before checking network access
+- All eleven repositories now carry reporting guidance on their default branches
 
 ## Next steps
 
-Verify deployment and close the cross-repo review.
+Confirm the post-merge checks and leave cloud permissions visible under Needs input.
 
 ## Blockers and questions for Manish
 
