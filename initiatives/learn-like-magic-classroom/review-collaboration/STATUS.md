@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow review interview
 goal: Agree how people and AI will review proposals together and remember decisions on each workflow
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: ce98ca2
+last_commit: 27adb56
 pr: none
 started: 2026-12-13
-updated: 2026-12-13T13:13:39Z
-next: Record the answer and continue the interview
+updated: 2026-12-13T13:14:07Z
+next: Wait for the answer to question 11 in Codex
 ---
 
 # Classroom workflow review interview
@@ -27,7 +27,7 @@ Checked existing rules, the live guide and both videos. All 19 isolated service 
 After the reply, record the decision and ask the next unresolved question in the same chat.
 
 ## Blockers and questions for Manish
-Question 10. When a change affects other workflows, should AI wait for a request before preparing previews for those rows?
+Question 11. Can reviewers talk to AI on a workflow before it has a review guide?
 
 ## Links
 Related initiative is learn-like-magic-classroom/master-list. The interview record is in the private Classroom repo under docs/definition.
