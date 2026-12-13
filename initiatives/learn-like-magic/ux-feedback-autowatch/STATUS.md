@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic@main
 last_commit: dd8c098
 pr: https://github.com/manishjain-py/learnlikemagic/pull/626
 started: 2026-12-13
-updated: 2026-12-13T13:48:08Z
+updated: 2026-12-13T13:50:03Z
 next: Watch the page; start a fix run when the UX team writes
 ---
 
@@ -41,7 +41,7 @@ product repo; this file holds only a public summary.
 
 ## Blockers and questions for Manish
 
-- None open.
+- Open since 13:50 UTC on 2026-12-13: may each new UX controller take over this entry by itself after the hand-off? (questions/2026-12-13T135003Z--code-unknown-mac36--c06cbf.md)
 
 ## Links
 
