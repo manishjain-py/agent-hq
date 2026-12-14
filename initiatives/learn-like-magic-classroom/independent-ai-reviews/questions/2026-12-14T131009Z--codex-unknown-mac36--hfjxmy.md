@@ -1,0 +1,13 @@
+---
+question: What should AI produce when asked to weigh several reviews and use the best ideas?
+status: open
+asked: 2026-12-14T13:10:09Z
+agent: codex-unknown-mac36
+session: hfjxmy
+where: Codex on mac36, account unknown, Classroom independent AI review interview
+link: none
+answered:
+answer:
+---
+I recommend a short explanation and a quick preview when a change is worthwhile. Other choices are recommendations only or a full revised guide.
+This determines what the follow-up request creates while leaving the current selection in place.
