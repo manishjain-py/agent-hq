@@ -1,15 +1,15 @@
 ---
 title: Classroom review narration
 goal: Restore the earlier voice for walkthroughs with a calm and lightly cheerful delivery
-state: active
+state: done
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 3ab4ca0
+last_commit: de7bdf5
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T03:15:17Z
-next: Record approval and verify all relevant changes are on main.
+updated: 2026-12-14T03:16:26Z
+next: Use the saved profile for future narration. No open work.
 ---
 
 # Classroom review narration
