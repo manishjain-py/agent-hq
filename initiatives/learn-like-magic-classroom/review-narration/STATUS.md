@@ -1,15 +1,15 @@
 ---
 title: Classroom review narration
 goal: Restore the earlier voice for walkthroughs with a calm and lightly cheerful delivery
-state: active
+state: done
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 3ab4ca0
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T03:11:54Z
-next: Final read-only service check
+updated: 2026-12-14T03:12:05Z
+next: No remaining release work. The watcher is enabled.
 ---
 
 # Classroom review narration
@@ -18,13 +18,13 @@ next: Final read-only service check
 Restore the requested delivery for Classroom walkthroughs.
 
 ## Where it stands
-Follow-up to the review release, starting the existing voice check.
+Both guides and the active Mac controller use the updated voice. No open work.
 
 ## Done
-Confirmed reporting access and the request.
+Rebuilt both guides, passed 45 tests and verified the release in browsers and independently.
 
 ## Next steps
-Verify the earlier voice and update the relevant media.
+Use the private handoff for any future voice changes.
 
 ## Blockers and questions for Manish
 None known yet.
