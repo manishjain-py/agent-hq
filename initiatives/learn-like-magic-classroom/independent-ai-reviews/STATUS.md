@@ -1,15 +1,15 @@
 ---
 title: Independent AI review interview
 goal: Agree how another AI can review a workflow, explain its evidence and contribute improvements
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: ee8d986
+last_commit: a1e89ce
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T13:21:42Z
-next: Record the answer and continue the interview
+updated: 2026-12-14T13:22:08Z
+next: Wait for the answer to question 11 in Codex
 ---
 
 # Independent AI review interview
@@ -27,7 +27,7 @@ Verified the current approach and saved an interview outline on main.
 Record the next answer and continue one choice at a time.
 
 ## Blockers and questions for Manish
-Question 10. When may AI propose revisiting an earlier team design choice in a new draft?
+Question 11. Which older suggestions should AI consider when combining reviews for a new version?
 
 ## Links
 Private Classroom repository.
