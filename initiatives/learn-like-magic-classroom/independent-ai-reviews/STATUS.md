@@ -1,15 +1,15 @@
 ---
 title: Independent AI review interview
 goal: Agree how another AI can review a workflow, explain its evidence and contribute improvements
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 58c3370
+last_commit: 5778259
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T05:11:43Z
-next: Trace the current process and interview Manish one point at a time
+updated: 2026-12-14T05:14:09Z
+next: Wait for the first answer in the Codex interview
 ---
 
 # Independent AI review interview
@@ -21,13 +21,13 @@ Agree how AI reviewers can contribute alongside human reviewers.
 Discovery. No changes to the live experience.
 
 ## Done
-Verified access.
+Verified the current approach and saved an interview outline on main.
 
 ## Next steps
-Check the decision boundaries and begin the interview.
+Record the first answer and continue one choice at a time.
 
 ## Blockers and questions for Manish
-None yet.
+Question 1. When should a reviewer see earlier AI findings?
 
 ## Links
 Private Classroom repository.
