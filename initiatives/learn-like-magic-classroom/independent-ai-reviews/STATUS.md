@@ -1,33 +1,33 @@
 ---
 title: Independent AI workflow reviews
 goal: Implement independent AI review and requested revisions on the Classroom dashboard
-state: active
+state: done
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 0daa70d
+last_commit: 076c3d5
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T17:10:40Z
-next: Verify the release, public projections and controller.
+updated: 2026-12-14T17:16:41Z
+next: Reviews remain on demand. No release work is pending.
 ---
 
-# Independent AI review interview
+# Independent AI workflow reviews
 
 ## Goal
-Agree how AI reviewers can contribute alongside human reviewers.
+Support independent review and human selection of proposed improvements.
 
 ## Where it stands
-All 14 decisions are recorded. The interview made no changes to the running service. Implementation has now been requested.
+The shared site and review service are live. The original workflow is intact and a new option is available for review. The normal Mac watcher is online. No temporary workers remain.
 
 ## Done
-Checked the current process, tested one example in isolation and verified the consolidated brief against the answers.
+Shipped the skill and the optional dashboard view. Completed two independent Codex reviews, one full revision and 78 automated tests. Verified the live list, files, prior decisions and direct founder delivery. Cross-provider execution was not verified.
 
 ## Next steps
-The brief includes examples and suggested tests for a future implementation.
+Use the portable instructions for any further reviews.
 
 ## Blockers and questions for Manish
 None.
 
 ## Links
-Private Classroom repo under docs/definition.
+The operating guide and release record are in the private Classroom repo.
