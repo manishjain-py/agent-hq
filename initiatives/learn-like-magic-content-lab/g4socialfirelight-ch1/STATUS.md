@@ -1,24 +1,24 @@
 ---
 title: Grade 4 Social Firelight chapter 1
 goal: Ship chapter 1 without Hindi or talking tutor
-state: active
+state: paused
 owner: codex-unknown-mac48
 owner_session: e7vdtq
 repos: manishjain-py/learnlikemagic-content-lab@main
 last_commit: 09761d93
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T13:35:50Z
-next: Original chapter chat tracks runner updates and records the final verification or any stop. Never launch a duplicate.
+updated: 2026-12-14T17:10:47Z
+next: Record the choice and confirm that no retry starts.
 ---
 ## Goal
 Ship the requested chapter without Hindi or talking tutor.
 ## Where it stands
-All 67 pictures were copied and verified. The retry passed preflight. Chapter codex-ship-g4socialfirelight-ch1-2026-12-14-a is open with the lesson plan running. English lesson, practice, visuals and flashcards follow. Hindi and talking tutor remain off. The detached runner owns sequencing and reports back here.
+The runner stopped at lesson audio. The lesson and check-ins are live. Manish selected option 2 to leave it stopped.
 ## Done
-Verified live launch and both kickoff deliveries
+Resumed to record the decision to leave the chapter stopped
 ## Next steps
-Original chapter chat tracks runner updates and records the final verification or any stop. Never launch a duplicate.
+Record the choice and confirm that no retry starts.
 ## Blockers and questions for Manish
 None.
 ## Links
