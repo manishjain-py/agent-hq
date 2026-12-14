@@ -1,15 +1,15 @@
 ---
 title: Independent AI review interview
 goal: Agree how another AI can review a workflow, explain its evidence and contribute improvements
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 5cbd0dd
+last_commit: 7c82f30
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T13:01:04Z
-next: Record the answer and continue the interview
+updated: 2026-12-14T13:01:45Z
+next: Wait for the answer to question 7 in Codex
 ---
 
 # Independent AI review interview
@@ -27,7 +27,7 @@ Verified the current approach and saved an interview outline on main.
 Record the next answer and continue one choice at a time.
 
 ## Blockers and questions for Manish
-Question 6. How much evidence should an AI reviewer need to call an issue a must-fix?
+Question 7. What should readers see first in the optional AI Reviews tab?
 
 ## Links
 Private Classroom repository.
