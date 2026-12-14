@@ -8,17 +8,17 @@ repos: manishjain-py/learnlikemagic-content-lab@main
 last_commit: 09761d93
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T13:31:50Z
-next: Recheck the live chapter, model, audio and visuals before launch.
+updated: 2026-12-14T13:35:50Z
+next: Original chapter chat tracks runner updates and records the final verification or any stop. Never launch a duplicate.
 ---
 ## Goal
 Ship the requested chapter without Hindi or talking tutor.
 ## Where it stands
-All 67 copied objects match their expected hashes. All 641 required pictures are present. Existing objects are unchanged. The original chapter retry is in preflight.
+All 67 pictures were copied and verified. The retry passed preflight. Chapter codex-ship-g4socialfirelight-ch1-2026-12-14-a is open with the lesson plan running. English lesson, practice, visuals and flashcards follow. Hindi and talking tutor remain off. The detached runner owns sequencing and reports back here.
 ## Done
-Copied and verified 67 missing pictures
+Verified live launch and both kickoff deliveries
 ## Next steps
-Recheck the live chapter, model, audio and visuals before launch.
+Original chapter chat tracks runner updates and records the final verification or any stop. Never launch a duplicate.
 ## Blockers and questions for Manish
 None.
 ## Links
