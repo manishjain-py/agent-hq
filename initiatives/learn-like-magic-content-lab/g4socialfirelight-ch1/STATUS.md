@@ -8,17 +8,17 @@ repos: manishjain-py/learnlikemagic-content-lab@main
 last_commit: 09761d93
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T13:30:50Z
-next: Copy and verify the 67 pictures, then repeat preflight with both exclusions.
+updated: 2026-12-14T13:31:50Z
+next: Recheck the live chapter, model, audio and visuals before launch.
 ---
 ## Goal
 Ship the requested chapter without Hindi or talking tutor.
 ## Where it stands
-Manish approved copying the 67 missing pictures and retrying the same chapter. Existing target files and the production store must stay unchanged.
+All 67 copied objects match their expected hashes. All 641 required pictures are present. Existing objects are unchanged. The original chapter retry is in preflight.
 ## Done
-Resumed with approval for the 67 missing pictures
+Copied and verified 67 missing pictures
 ## Next steps
-Copy and verify the 67 pictures, then repeat preflight with both exclusions.
+Recheck the live chapter, model, audio and visuals before launch.
 ## Blockers and questions for Manish
 None.
 ## Links
