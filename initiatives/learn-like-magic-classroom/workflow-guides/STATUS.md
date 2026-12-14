@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 205c45a
+last_commit: 9a44c11
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T04:00:17Z
-next: Build the paired guide and verify opening and downloading it
+updated: 2026-12-14T04:13:58Z
+next: Finish checking the tutorial, then publish verified materials
 ---
 
 # Classroom screenshot guides and dashboard demo
