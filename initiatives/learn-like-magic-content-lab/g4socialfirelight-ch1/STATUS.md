@@ -20,6 +20,6 @@ Stopped with no active or pending run
 ## Next steps
 Wait for the decision in the original chapter chat, then verify the store and repeat preflight with both exclusions.
 ## Blockers and questions for Manish
-None.
+May I copy the 67 missing pictures into the Codex test store and retry the chapter?
 ## Links
 Original Codex chapter chat on mac48.
