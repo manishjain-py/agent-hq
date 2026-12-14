@@ -1,15 +1,15 @@
 ---
 title: Independent AI review interview
 goal: Agree how another AI can review a workflow, explain its evidence and contribute improvements
-state: active
+state: paused
 owner: codex-unknown-mac36
 owner_session: hfjxmy
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: b85342e
+last_commit: bf01632
 pr: none
 started: 2026-12-14
-updated: 2026-12-14T11:17:49Z
-next: Record the answer and continue the interview
+updated: 2026-12-14T11:18:14Z
+next: Wait for the answer to question 5 in Codex
 ---
 
 # Independent AI review interview
@@ -27,7 +27,7 @@ Verified the current approach and saved an interview outline on main.
 Record the next answer and continue one choice at a time.
 
 ## Blockers and questions for Manish
-Question 4. Which version should AI review when a request names only a workflow?
+Question 5. How much fresh research should each independent AI reviewer do?
 
 ## Links
 Private Classroom repository.
