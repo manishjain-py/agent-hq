@@ -1,15 +1,15 @@
 ---
 title: Easy practice, round two (practice visuals)
 goal: Every new chapter run makes Easy practice without pictures, on all three apps, in Hindi and Telugu; then the round is closed out
-state: paused
+state: active
 owner: code-unknown-mac48
 owner_session: mxanqi
 repos: manishjain-py/learnlikemagic@feat/practice-visuals-closeout, manishjain-py/learnlikemagic-content-lab@feat/practice-visuals-closeout-lab
 last_commit: 29b8bf333
 pr: https://github.com/manishjain-py/learnlikemagic/pull/895
 started: 2026-12-11
-updated: 2026-12-15T14:47:04Z
-next: Nothing until the exam pilot's controller sends "pair free"; then judge two new chapter runs (step H)
+updated: 2026-12-15T15:26:17Z
+next: Package I (prompt fixes) built and proven; then the failed lines judged again on the next new chapter (a Maths one)
 ---
 
 # Easy practice, round two (practice visuals)
@@ -23,13 +23,15 @@ The full tracker is the app repo's docs/feature-development/practice-visuals/STA
 
 ## Where it stands
 
-PAUSED at Manish's word at 12:33 UTC on 2026-12-14 for the exam pilot
-(learn-like-magic-content-lab/exam-pilot), which holds the Codex pair, the lab folder and the runner until its
-controller sends "pair free". Nothing of this round runs. Every package is merged and live; all four copy proofs
-passed. Two close-out PRs wait as drafts: app PR 895 (head 29b8bf333; local full gate passed on an earlier head,
-three review rounds folded; needs main merged in and one more gate) and lab PR 83 (head 7b1a6381; two rounds
-folded; merges only with no lab run live). The controller is practice-visuals-controller-19 on mac48 (this
-session), from controller-18's hand-off of 2026-12-15, recorded in HQ late: no initiative existed for this round.
+Resumed at 14:55 UTC on 2026-12-15, when the exam pilot handed back the Codex pair (its Science chapters are paused).
+Step H judged the first two new chapters made after the round's changes (the pilot's two Social chapters): no wrong
+answer key, but both fall short of the content bar (one check-in with two right answers, one check-in that gives the
+next away, one recall-only check-in, one mis-voiced Telugu clip, too many small wording flaws, one Easy bank three
+short by a selection fault). The pilot repairs its four live faults tonight. Package I, the prompt fixes, started in
+its own lab branch (feat/practice-visuals-h-fixes, worker practice-visuals-i-1); the failed lines are judged again on
+the next new chapter, which must also be a Maths one. The close-out PR (app PR 895) has main merged in locally and its
+full gate running; the Student QA walks (website, Android, iPhone) follow the gate. The controller is
+practice-visuals-controller-19 on mac48. Full tracker: the app repo's docs/feature-development/practice-visuals/STATE.md.
 
 ## Done
 
