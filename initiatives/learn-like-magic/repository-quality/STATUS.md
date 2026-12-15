@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 3005371
+last_commit: 409e47e
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T18:47:02Z
-next: Record one logical improvement per approval.
+updated: 2026-12-15T18:47:35Z
+next: Wait for Manish to answer interview question 16 in Codex.
 ---
 
 # Learn Like Magic repository quality
@@ -24,15 +24,15 @@ The founder interview is in progress. The private quality repository holds the b
 
 ## Done
 
-Fourteen decisions are saved. A separate follow-up skill will coordinate approved fixes through the core workflow.
+Fifteen decisions are saved. Follow-up proceeds one approved logical improvement at a time.
 
 ## Next steps
 
-Record decision 15.
+Decide what should trigger full evaluations.
 
 ## Blockers and questions for Manish
 
-None pending.
+How should full evaluations be triggered?
 
 ## Links
 
