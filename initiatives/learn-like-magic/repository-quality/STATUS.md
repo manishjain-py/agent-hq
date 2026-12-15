@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 44d0c12
+last_commit: f9f8612
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T18:31:28Z
-next: Record automatic publication of approved standards.
+updated: 2026-12-15T18:32:00Z
+next: Wait for Manish to answer interview question 9 in Codex.
 ---
 
 # Learn Like Magic repository quality
@@ -24,15 +24,15 @@ The founder interview is in progress. The private quality repository holds the b
 
 ## Done
 
-The founder chose a new repository, full core coverage and expert research. Independent proposals for quality dimensions come before detailed standards. At both levels, each model drafts independently before it compares with existing rules. The consolidator decides how to resolve disagreements. Manish approves standards by dimension.
+The founder has made eight decisions. The latest calls for automatic publication of approved standards to the core repository. See the decision log for previous choices.
 
 ## Next steps
 
-Record the approval for generated local copies.
+Agree on when a new quality standard may block a merge.
 
 ## Blockers and questions for Manish
 
-None pending.
+When should new quality standards block a pull request?
 
 ## Links
 
