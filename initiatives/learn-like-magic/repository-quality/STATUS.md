@@ -1,15 +1,15 @@
 ---
 title: Learn Like Magic repository quality
 goal: Agree how to define and evaluate quality for the core repository.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
 last_commit: 3005371
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T18:46:05Z
-next: Wait for Manish to answer interview question 15 in Codex.
+updated: 2026-12-15T18:47:02Z
+next: Record one logical improvement per approval.
 ---
 
 # Learn Like Magic repository quality
@@ -28,11 +28,11 @@ Fourteen decisions are saved. A separate follow-up skill will coordinate approve
 
 ## Next steps
 
-Agree on how to group proposed fixes for approval.
+Record decision 15.
 
 ## Blockers and questions for Manish
 
-How should verified fixes be grouped for approval?
+None pending.
 
 ## Links
 
