@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic-quality@main
 last_commit: 372ffee
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T05:07:15Z
-next: Agree when researchers should read existing quality standards.
+updated: 2026-12-15T05:07:29Z
+next: Wait for Manish to answer interview question 5 in Codex.
 ---
 
 # Learn Like Magic repository quality
@@ -32,7 +32,7 @@ Continue with the timing of the existing standards review.
 
 ## Blockers and questions for Manish
 
-None pending.
+Should each researcher draft a proposal before seeing the current quality rules, or read them from the start?
 
 ## Links
 
