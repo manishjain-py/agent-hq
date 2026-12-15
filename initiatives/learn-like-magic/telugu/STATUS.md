@@ -5,11 +5,11 @@ state: active
 owner: code-manishjainpy-mac48
 owner_session: vcosu5
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic@feat/telugu-wp11e-undo-alignment, manishjain-py/learnlikemagic-content-lab@(Lab PR 84 branch)
-last_commit: c90dec0b7
+last_commit: af165e056
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/84
 started: 2026-11-04
-updated: 2026-12-15T17:12:18Z
-next: Restart the Telugu workers from their hand-offs: Lab PR 84 pushed and merged, WP11e's PR, B4's re-takes, Android 1.6.2's publication
+updated: 2026-12-15T18:47:51Z
+next: Lab PR 84's fold push and merge; WP11e's draft PR; B4's window W2 after practice-visuals' test legs (about 21:00 to 22:00 UTC)
 ---
 
 # Telugu learning language
@@ -27,13 +27,15 @@ RESUMED at Manish's word at 17:10 UTC on 2026-12-15 ("resume Telugu - you do wha
 to Lab PR 84's three recipe-file changes ("Yes to all"). codex-factories-controller-109 (Claude Code, Terminal
 window 11023 on mac48) took over from codex-factories-controller-108 (session 4wg2uu), which handed off at 05:56
 UTC. The five old worker windows were closed at his word to free memory (14:51 to 14:54 UTC); each had written a
-hand-off in the app repo, and its successor starts from it:
-- Lab PR 84 (B2): its round-2 fold is committed locally, not pushed; next the push, then the merge.
-- WP11e (the undo fix for a failed alignment): branch at 10fa23c26, pushed, no PR yet; next main merged in and
-  a draft PR.
-- B4 (re-takes of slipped Telugu clips): window 1 ran and was undone; window 2 waits for a ruling on one clip per
-  unit and practice-visuals' clearance.
-- Android 1.6.2: in Google's review; its watch restarts with its successor.
+hand-off in the app repo; their successors run since 17:15 UTC (Terminal windows 11049 to 11052 on mac48):
+- Lab PR 84 (B2): pushed at 17:17 UTC with Manish's answer quoted; round 3 found one real regression, being fixed
+  (one fold push), then the merge once practice-visuals clears it.
+- WP11e (the undo fix for a failed alignment): main merged in, focused tests green; its draft PR opens after Lab PR
+  84's fold push has its review (one shared review slot an hour).
+- B4 (re-takes of slipped Telugu clips): ruled one clip per unit; the shared runner moved to main at 18:11 UTC;
+  window W2 approved, waiting for practice-visuals' test legs on the same chapter (about 21:00 to 22:00 UTC), run by
+  a fresh worker from the hand-off on main.
+- Android 1.6.2: still in Google's review; a listing watch every 15 minutes.
 The app's STATE.md (its top paragraph and the running record's end) is the full tracker.
 
 ## Done
