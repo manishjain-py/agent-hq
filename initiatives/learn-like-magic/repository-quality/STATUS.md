@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 706df75
+last_commit: 372ffee
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T05:06:39Z
-next: Record the founder's latest decision on discovering quality dimensions.
+updated: 2026-12-15T05:07:15Z
+next: Agree when researchers should read existing quality standards.
 ---
 
 # Learn Like Magic repository quality
@@ -24,11 +24,11 @@ The founder interview is in progress. The private quality repository holds the b
 
 ## Done
 
-A fresh repository, coverage of the whole core repository, and research with expert judgment were agreed.
+The founder chose a new repository, full core coverage and expert research. Independent proposals for quality dimensions come before detailed standards.
 
 ## Next steps
 
-Record the fourth decision and continue the interview one question at a time.
+Continue with the timing of the existing standards review.
 
 ## Blockers and questions for Manish
 
