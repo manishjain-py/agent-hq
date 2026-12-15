@@ -1,15 +1,15 @@
 ---
 title: Learn Like Magic repository quality
 goal: Agree how to define and evaluate quality for the core repository.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
 last_commit: 8a7e465
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T18:41:34Z
-next: Wait for Manish to answer interview question 13 in Codex.
+updated: 2026-12-15T18:42:55Z
+next: Record evaluator discretion.
 ---
 
 # Learn Like Magic repository quality
@@ -28,11 +28,11 @@ Twelve decisions are saved. Material scoring changes start a new baseline. Earli
 
 ## Next steps
 
-Agree on independent review during routine full evaluations.
+Record decision 13.
 
 ## Blockers and questions for Manish
 
-How much independent review should a full evaluation include?
+None pending.
 
 ## Links
 
