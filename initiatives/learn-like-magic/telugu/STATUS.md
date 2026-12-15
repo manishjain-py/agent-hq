@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic@feat/telu
 last_commit: c90dec0b7
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/84
 started: 2026-11-04
-updated: 2026-12-15T02:56:42Z
+updated: 2026-12-15T05:56:19Z
 next: Nothing for an agent to do until Manish says to resume Telugu (paused for the exam pilot on 2026-12-14)
 ---
 
@@ -32,7 +32,7 @@ PAUSED at Manish's word at 12:33 UTC on 2026-12-14 ("pause all the other ongoing
   Manish's yes (the open question below).
 - Android 1.6.2: in Google's review; its watch is stopped.
 The controller is codex-factories-controller-108 on mac48 (this session, recorded in HQ late: this rule was
-first read on 2026-12-15). Before resuming, read the app's STATE.md as above.
+first read on 2026-12-15). Before resuming, read the app's STATE.md as above. Hand-off for a successor (2026-12-15): docs/feature-development/telugu/HANDOFF-2026-12-15-codex-factories-controller-109.md in the app repo.
 
 ## Done
 
