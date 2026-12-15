@@ -1,15 +1,15 @@
 ---
 title: Learn Like Magic repository quality
 goal: Agree how to define and evaluate quality for the core repository.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
 last_commit: 7addf8f
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T18:37:50Z
-next: Wait for Manish to answer interview question 11 in Codex.
+updated: 2026-12-15T18:38:54Z
+next: Record the hybrid scoring decision.
 ---
 
 # Learn Like Magic repository quality
@@ -28,11 +28,11 @@ Ten decisions are saved. Only full evaluations update overall scores. Focused ch
 
 ## Next steps
 
-Agree on the role of AI judgment in scoring.
+Record decision 11.
 
 ## Blockers and questions for Manish
 
-How should measurements and AI judgment contribute to scores?
+None pending.
 
 ## Links
 
