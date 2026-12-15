@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: d7b3484
+last_commit: 8a7e465
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T18:40:44Z
-next: Record the new baseline rule.
+updated: 2026-12-15T18:41:22Z
+next: Wait for Manish to answer interview question 13 in Codex.
 ---
 
 # Learn Like Magic repository quality
@@ -24,15 +24,15 @@ The founder interview is in progress. The private quality repository holds the b
 
 ## Done
 
-Eleven decisions are saved. Scoring will combine automated measurements and evidence-backed AI assessments.
+Twelve decisions are saved. Material scoring changes start a new baseline. Earlier revisions can be evaluated again on request.
 
 ## Next steps
 
-Record decision 12.
+Agree on independent review during routine full evaluations.
 
 ## Blockers and questions for Manish
 
-None pending.
+How much independent review should a full evaluation include?
 
 ## Links
 
