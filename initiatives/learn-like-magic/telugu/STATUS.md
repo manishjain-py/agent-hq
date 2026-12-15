@@ -1,15 +1,15 @@
 ---
 title: Telugu learning language
 goal: Students can learn every chapter in Telugu, built, checked and repaired by the content factories
-state: paused
-owner: code-unknown-mac48
-owner_session: 4wg2uu
+state: active
+owner: code-manishjainpy-mac48
+owner_session: vcosu5
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic@feat/telugu-wp11e-undo-alignment, manishjain-py/learnlikemagic-content-lab@(Lab PR 84 branch)
 last_commit: c90dec0b7
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/84
 started: 2026-11-04
-updated: 2026-12-15T05:56:19Z
-next: Nothing for an agent to do until Manish says to resume Telugu (paused for the exam pilot on 2026-12-14)
+updated: 2026-12-15T17:12:18Z
+next: Restart the Telugu workers from their hand-offs: Lab PR 84 pushed and merged, WP11e's PR, B4's re-takes, Android 1.6.2's publication
 ---
 
 # Telugu learning language
@@ -23,16 +23,18 @@ running record's end).
 
 ## Where it stands
 
-PAUSED at Manish's word at 12:33 UTC on 2026-12-14 ("pause all the other ongoing work") for the exam pilot
-(learn-like-magic-content-lab/exam-pilot). Nothing of Telugu runs. Every Telugu session (on mac48) is idle:
-- WP11e (the undo fix for a failed alignment): branch at 10fa23c26, pushed, no PR yet; next a draft PR.
-- B4 (re-takes of slipped Telugu clips): window 1 ran and was undone (the originals proven live); window 2 waits
-  for a ruling on one clip per unit.
-- Lab PR 84 (B2, the recipe-file changes that finish the voice check): committed locally, not pushed; waits for
-  Manish's yes (the open question below).
-- Android 1.6.2: in Google's review; its watch is stopped.
-The controller is codex-factories-controller-108 on mac48 (this session, recorded in HQ late: this rule was
-first read on 2026-12-15). Before resuming, read the app's STATE.md as above. Hand-off for a successor (2026-12-15): docs/feature-development/telugu/HANDOFF-2026-12-15-codex-factories-controller-109.md in the app repo.
+RESUMED at Manish's word at 17:10 UTC on 2026-12-15 ("resume Telugu - you do whatever is needed"), with his yes
+to Lab PR 84's three recipe-file changes ("Yes to all"). codex-factories-controller-109 (Claude Code, Terminal
+window 11023 on mac48) took over from codex-factories-controller-108 (session 4wg2uu), which handed off at 05:56
+UTC. The five old worker windows were closed at his word to free memory (14:51 to 14:54 UTC); each had written a
+hand-off in the app repo, and its successor starts from it:
+- Lab PR 84 (B2): its round-2 fold is committed locally, not pushed; next the push, then the merge.
+- WP11e (the undo fix for a failed alignment): branch at 10fa23c26, pushed, no PR yet; next main merged in and
+  a draft PR.
+- B4 (re-takes of slipped Telugu clips): window 1 ran and was undone; window 2 waits for a ruling on one clip per
+  unit and practice-visuals' clearance.
+- Android 1.6.2: in Google's review; its watch restarts with its successor.
+The app's STATE.md (its top paragraph and the running record's end) is the full tracker.
 
 ## Done
 
@@ -41,12 +43,15 @@ first read on 2026-12-15). Before resuming, read the app's STATE.md as above. Ha
 
 ## Next steps
 
-1. On Manish's word: resume WP11e's draft PR, its review and gate, then its merge.
-2. B4's phase 1 window 2 and phase 2 (after WP11e), then the Hindi plan, then WP10 (the close-out).
+1. Start the workers' successors from their hand-offs (telugu-wp11lab-3, telugu-wp11e-3, telugu-wp11b4-3,
+   telugu-stores-12).
+2. Lab PR 84: push, its review, the merge (practice-visuals clears it), then Manish's lab folder moved.
+3. WP11e: main merged in, draft PR, review, gate, merge; then B4's window 2 and phase 2.
+4. The Hindi plan (a read-only count, then one question to Manish), then WP10 (the close-out).
 
 ## Blockers and questions for Manish
 
-- The recipe-file question (questions/ below), asked 2026-12-14.
+- None open. The recipe-file question was answered yes at 17:10 UTC on 2026-12-15.
 
 ## Links
 
