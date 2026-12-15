@@ -1,14 +1,14 @@
 ---
 title: Learn Like Magic repository quality
 goal: Agree how to define and evaluate quality for the core repository.
-state: active
+state: paused
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
 last_commit: 306167d
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T18:43:31Z
+updated: 2026-12-15T18:43:43Z
 next: Wait for Manish to answer interview question 14 in Codex.
 ---
 
