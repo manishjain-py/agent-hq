@@ -1,15 +1,15 @@
 ---
 title: Learn Like Magic repository quality
 goal: Agree how to define and evaluate quality for the core repository.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
 last_commit: c9a0d05
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T18:27:10Z
-next: Wait for Manish to answer interview question 7 in Codex.
+updated: 2026-12-15T18:28:29Z
+next: Record approval by dimension for adoption and revisions.
 ---
 
 # Learn Like Magic repository quality
@@ -28,11 +28,11 @@ The founder chose a new repository, full core coverage and expert research. Inde
 
 ## Next steps
 
-Confirm the review process for each dimension.
+Record how standards are approved.
 
 ## Blockers and questions for Manish
 
-How should Manish approve principles for each dimension?
+None pending.
 
 ## Links
 
