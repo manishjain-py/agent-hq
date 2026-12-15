@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 7859116
+last_commit: 7addf8f
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T18:37:06Z
-next: Record the two evaluation modes.
+updated: 2026-12-15T18:37:38Z
+next: Wait for Manish to answer interview question 11 in Codex.
 ---
 
 # Learn Like Magic repository quality
@@ -24,15 +24,15 @@ The founder interview is in progress. The private quality repository holds the b
 
 ## Done
 
-Nine decisions are saved. The latest keeps all new quality standards advisory. Existing gates remain unchanged.
+Ten decisions are saved. Only full evaluations update overall scores. Focused checks can verify fixes independently.
 
 ## Next steps
 
-Record decision 10.
+Agree on the role of AI judgment in scoring.
 
 ## Blockers and questions for Manish
 
-None pending.
+How should measurements and AI judgment contribute to scores?
 
 ## Links
 
