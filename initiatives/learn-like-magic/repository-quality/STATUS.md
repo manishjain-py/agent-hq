@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 7addf8f
+last_commit: d7b3484
 pr: none
 started: 2026-12-15
-updated: 2026-12-15T18:38:54Z
-next: Record the hybrid scoring decision.
+updated: 2026-12-15T18:39:25Z
+next: Wait for Manish to answer interview question 12 in Codex.
 ---
 
 # Learn Like Magic repository quality
@@ -24,15 +24,15 @@ The founder interview is in progress. The private quality repository holds the b
 
 ## Done
 
-Ten decisions are saved. Only full evaluations update overall scores. Focused checks can verify fixes independently.
+Eleven decisions are saved. Scoring will combine automated measurements and evidence-backed AI assessments.
 
 ## Next steps
 
-Record decision 11.
+Decide when to repeat a prior evaluation after the scoring method changes.
 
 ## Blockers and questions for Manish
 
-None pending.
+When should the previous revision be rescored under a changed method?
 
 ## Links
 
