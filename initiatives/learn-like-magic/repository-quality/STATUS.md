@@ -1,15 +1,15 @@
 ---
 title: Learn Like Magic repository quality
 goal: Agree how to define and evaluate quality for the core repository.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
 last_commit: b4c0052
 pr: none
 started: 2026-12-15
-updated: 2026-12-16T03:52:25Z
-next: Use the first milestone plan when implementation starts. Keep real research launches manual.
+updated: 2026-12-16T03:56:25Z
+next: Start the approved implementation in a separate chat and verify the sample workflow.
 ---
 
 # Learn Like Magic repository quality
@@ -20,11 +20,11 @@ Agree on a repeatable way to define standards and check repository quality.
 
 ## Where it stands
 
-The interview is complete. Read the private quality repository README for the brief, decision log, offline summary and proposed milestone checks.
+Milestone one is approved. Prepare an isolated two-stage research workflow, consolidation and reporting using sample inputs only.
 
 ## Done
 
-All 22 decisions are recorded. The offline recap passed phone and desktop checks. No live research, evaluations, schedules or implementation are running.
+The interview is complete. All 22 decisions, the sample acceptance plan and the offline recap are on main.
 
 ## Next steps
 
