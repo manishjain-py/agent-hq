@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 2a7bd0a
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T15:48:54Z
+updated: 2026-12-16T15:49:28Z
 next: Record answer 9 and continue the interview
 ---
 
@@ -20,19 +20,19 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-Answer 8 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
+Answer 9 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
 
 ## Done
 
-Any reviewer can confirm proposed extra work on the dashboard, whoever started the experiment. This clarifies D83. Only the approved additions enter the experiment. Choosing a design for the team remains a separate decision.
+When any reviewer rejects a version, mark that version rejected for the whole team immediately. Keep its reason, link and history in the timeline. Reviewers can restore or extend it. Other versions and the team’s current choice stay unchanged.
 
 ## Next steps
 
-Wait for answer 9 in Classroom Review Controller.
+Clarify the next open design choice.
 
 ## Blockers and questions for Manish
 
-What should happen for the rest of the team when a reviewer rejects a version?
+None pending.
 
 ## Links
 
