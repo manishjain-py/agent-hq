@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: a7d3f89
+last_commit: 502ad32
 pr: none
 started: 2026-12-15
-updated: 2026-12-16T03:21:59Z
-next: Record the retrospective cadence.
+updated: 2026-12-16T03:22:36Z
+next: Wait for Manish to answer interview question 18 in Codex.
 ---
 
 # Learn Like Magic repository quality
@@ -24,15 +24,15 @@ The founder interview is in progress. The private quality repository holds the b
 
 ## Done
 
-Sixteen decisions are saved. Retrospectives recommend full evaluations. Manish decides which to run.
+Seventeen decisions are saved. Weekly checks will trigger a deeper retrospective only when warranted. No automation is running.
 
 ## Next steps
 
-Record decision 17.
+Agree on how to retain and retrieve old reports.
 
 ## Blockers and questions for Manish
 
-None pending.
+Where should older detailed reports and evidence live?
 
 ## Links
 
