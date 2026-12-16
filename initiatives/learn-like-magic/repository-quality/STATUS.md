@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: a77e2ff
-pr: https://github.com/manishjain-py/learnlikemagic-quality/pull/4
+last_commit: cd729a5
+pr: https://github.com/manishjain-py/learnlikemagic-quality/pull/5
 started: 2026-12-15
-updated: 2026-12-16T04:55:46Z
-next: Verify the navigation standards and method, then run task checks on the frozen snapshot.
+updated: 2026-12-16T05:05:37Z
+next: Finish the ten task checks, two recovery checks and the independent evidence review on the same revision.
 ---
 
 # Learn Like Magic repository quality
@@ -20,15 +20,15 @@ Agree on a repeatable way to define standards and check repository quality.
 
 ## Where it stands
 
-The live framework and advisory publication helper have merged. All three first-stage and second-stage submissions for navigation are preserved in the quality repository. Evaluation tooling is in review.
+The eight-area framework, advisory publisher, evaluation tools and agent navigation study are merged. This is a real, read-only run. The first ten tasks and their judging method are frozen. A weekly review check is active on the originating device.
 
 ## Done
 
-The interview and 22 decisions are saved. Merged the eight-dimension framework and collected navigation research.
+The interview and 22 decisions are saved. Merged the first adopted principles and started the live navigation assessment.
 
 ## Next steps
 
-Verify the navigation standards and method, then run task checks on the frozen snapshot.
+Finish the ten task checks, two recovery checks and the independent evidence review on the same revision.
 
 ## Blockers and questions for Manish
 
