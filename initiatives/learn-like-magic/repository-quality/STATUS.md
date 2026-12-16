@@ -1,15 +1,15 @@
 ---
 title: Learn Like Magic repository quality
 goal: Agree how to define and evaluate quality for the core repository.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
 last_commit: 638fb15
 pr: none
 started: 2026-12-15
-updated: 2026-12-16T03:41:34Z
-next: Wait for Manish to answer interview question 21 in Codex.
+updated: 2026-12-16T03:45:51Z
+next: Record the dimension-first layout and compare decisions with the brief.
 ---
 
 # Learn Like Magic repository quality
@@ -28,11 +28,11 @@ Twenty decisions are saved. Interactive HTML reports and structured evidence wil
 
 ## Next steps
 
-Agree on the primary folder structure.
+Record decision 21.
 
 ## Blockers and questions for Manish
 
-Should the repository be organized by dimension or by activity?
+None pending.
 
 ## Links
 
