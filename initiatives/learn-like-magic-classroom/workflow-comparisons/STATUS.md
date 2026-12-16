@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow comparisons
 goal: Agree how to compare current practice with alternative Classroom designs while retaining earlier work
-state: active
+state: paused
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 3e23788
+last_commit: 93f346f
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T16:12:53Z
-next: Record answer 13 and continue the interview
+updated: 2026-12-16T16:14:57Z
+next: Record answer 14 and continue the interview
 ---
 
 # Classroom workflow comparisons
@@ -28,11 +28,11 @@ Pilot the new format on assigning work to a saved group. Research and produce th
 
 ## Next steps
 
-Clarify the next open design choice.
+Wait for answer 14 in Classroom Review Controller.
 
 ## Blockers and questions for Manish
 
-None pending.
+When comparing two walkthroughs on a phone, should reviewers be able to jump to the same task in the other video?
 
 ## Links
 
