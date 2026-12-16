@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow comparisons
 goal: Agree how to compare current practice with alternative Classroom designs while retaining earlier work
-state: active
+state: paused
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 936f7d8
+last_commit: f40afcc
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T13:59:31Z
-next: Record answer 2 and continue the interview
+updated: 2026-12-16T14:00:28Z
+next: Record answer 3 and continue the interview
 ---
 
 # Classroom workflow comparisons
@@ -28,11 +28,11 @@ End the reference video at the last common step. Explain the difference in a sho
 
 ## Next steps
 
-Clarify the next open design choice.
+Wait for answer 3 in Classroom Review Controller.
 
 ## Blockers and questions for Manish
 
-None pending.
+When the team tries D1, D2 and D3 for the same workflow, should they all use the same current-practice video?
 
 ## Links
 
