@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow comparisons
 goal: Agree how to compare current practice with alternative Classroom designs while retaining earlier work
-state: active
+state: paused
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 0dd826d
+last_commit: 2a7bd0a
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T14:42:18Z
-next: Record answer 8 and continue the interview
+updated: 2026-12-16T14:42:48Z
+next: Record answer 9 and continue the interview
 ---
 
 # Classroom workflow comparisons
@@ -28,11 +28,11 @@ Any reviewer can confirm proposed extra work on the dashboard, whoever started t
 
 ## Next steps
 
-Clarify the next open design choice.
+Wait for answer 9 in Classroom Review Controller.
 
 ## Blockers and questions for Manish
 
-None pending.
+What should happen for the rest of the team when a reviewer rejects a version?
 
 ## Links
 
