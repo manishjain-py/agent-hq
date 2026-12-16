@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 0b069ed
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T17:25:08Z
-next: Record the example locally, check the finished film independently and send privately.
+updated: 2026-12-16T17:31:50Z
+next: Review the captured sequence and finish the independent sound and picture checks before private delivery.
 ---
 
 # Classroom dashboard walkthrough
@@ -20,16 +20,16 @@ Make the review process easy for someone seeing the dashboard for the first time
 
 ## Where it stands
 
-Took over from codex-unknown-unknown / g1yhqg by explicit request. Classroom main matches the recorded commit and there are no open questions. Both messaging routes passed their checks.
-The reviewed plan is ready. No video has been sent.
+Two isolated rehearsals verified the comments, versions, comparison, simulated choice and a single guide request. A language review corrected a principle highlight and clarified which actions affect the team.
+The phone recording and approved narration are in progress. The shared dashboard is unchanged.
 
 ## Done
 
-Take over the reviewed walkthrough for production.
+Check the example and begin recording.
 
 ## Next steps
 
-Record the example locally, check the finished film independently and send privately.
+Review the captured sequence and finish the independent sound and picture checks before private delivery.
 
 ## Blockers and questions for Manish
 
