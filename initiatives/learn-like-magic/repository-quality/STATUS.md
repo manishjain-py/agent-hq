@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 2c89f62
-pr: https://github.com/manishjain-py/learnlikemagic-quality/pull/14
+last_commit: b7121b0
+pr: https://github.com/manishjain-py/learnlikemagic-quality/pull/15
 started: 2026-12-15
-updated: 2026-12-16T06:56:02Z
-next: Finish the independent supplementary comparisons, retain original decisions, and continue the pending core release checks.
+updated: 2026-12-16T07:22:03Z
+next: Complete remaining research and bounded tests, verify the reviewed core release and keep the original score intact.
 ---
 
 # Learn Like Magic repository quality
@@ -20,15 +20,15 @@ Agree on a repeatable way to define standards and check repository quality.
 
 ## Where it stands
 
-Five areas have approved guidance and working evaluation entry points. The next run inspects defensive governance evidence only. Separate frontier comparisons remain active.
+Six areas now have guidance and evidence. Delivery and resource studies and the frontier-model supplements continue. The first core PR is undergoing its final checks after review feedback.
 
 ## Done
 
-The interview and 22 decisions are saved. Merged the software behavior evaluator with an explicit evidence caveat.
+The interview and 22 decisions are saved. Merged the sixth evaluator and recovered a comparison in Antigravity.
 
 ## Next steps
 
-Finish the independent supplementary comparisons, retain original decisions, and continue the pending core release checks.
+Complete remaining research and bounded tests, verify the reviewed core release and keep the original score intact.
 
 ## Blockers and questions for Manish
 
