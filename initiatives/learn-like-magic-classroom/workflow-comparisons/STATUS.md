@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow comparisons
 goal: Agree how to compare current practice with alternative Classroom designs while retaining earlier work
-state: active
+state: paused
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: bd05242
+last_commit: bcc7ff7
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T14:14:37Z
-next: Record the additional requirement and keep question six open
+updated: 2026-12-16T14:15:37Z
+next: Record answer 6 and continue the interview
 ---
 
 # Classroom workflow comparisons
@@ -23,6 +23,8 @@ Help people understand how a task works today and try several possible designs.
 Answer 5 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
 
 ## Done
+
+Recorded the read-only shared principles view as an additional requirement.
 
 List all Learn Like Magic versions in one timeline, newest first. Keep a permanent ID, name and direct link for each version, and show which version it came from. Keep the shared reference easy to reach separately.
 
