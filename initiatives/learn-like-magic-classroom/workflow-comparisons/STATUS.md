@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: d2ef413
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T13:55:44Z
+updated: 2026-12-16T13:56:12Z
 next: Record the first answer and continue the interview
 ---
 
@@ -20,7 +20,7 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-The first question is open in Classroom Review Controller. The dashboard and existing guides have not changed.
+The first answer is recorded. Other approaches go in notes beside the video. The dashboard and existing guides have not changed.
 
 ## Done
 
@@ -28,11 +28,11 @@ Checked the current tools and recorded the two types of walkthroughs and the nee
 
 ## Next steps
 
-Resume the interview one question at a time when Manish replies.
+Clarify how to handle a step beyond the shared journey.
 
 ## Blockers and questions for Manish
 
-When the products we study handle a key step differently, how much of that difference should the first video show?
+None pending.
 
 ## Links
 
