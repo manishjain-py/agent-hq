@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow comparisons
 goal: Agree how to compare current practice with alternative Classroom designs while retaining earlier work
-state: active
+state: paused
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: d2ef413
+last_commit: 936f7d8
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T13:56:12Z
-next: Record the first answer and continue the interview
+updated: 2026-12-16T13:57:04Z
+next: Record the second answer and continue the interview
 ---
 
 # Classroom workflow comparisons
@@ -20,7 +20,7 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-The first answer is recorded. Other approaches go in notes beside the video. The dashboard and existing guides have not changed.
+The first answer is recorded. The second question is open. Other approaches go in notes beside the video. The dashboard and existing guides have not changed.
 
 ## Done
 
@@ -32,7 +32,7 @@ Clarify how to handle a step beyond the shared journey.
 
 ## Blockers and questions for Manish
 
-None pending.
+How far should the first video go when a step in our proposal is uncommon in the products we study?
 
 ## Links
 
