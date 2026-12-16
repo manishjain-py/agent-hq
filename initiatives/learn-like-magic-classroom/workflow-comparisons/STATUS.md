@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 64a36c4
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T14:39:49Z
+updated: 2026-12-16T14:40:15Z
 next: Record answer 7 and continue the interview
 ---
 
@@ -20,19 +20,19 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-Answer 6 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
+Answer 7 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
 
 ## Done
 
-Use the starting version when the reviewer’s message clearly identifies it. If it is unclear, ask which version to use before starting the experiment. The open screen or latest version alone is insufficient.
+Show the benefit and affected places on the dashboard. Get confirmation before including any additional work. If declined, keep to the original request. The existing selection stays intact.
 
 ## Next steps
 
-Wait for answer 7 in Classroom Review Controller.
+Clarify the next open design choice.
 
 ## Blockers and questions for Manish
 
-When testing one design idea, how much else should the AI change in that workflow?
+None pending.
 
 ## Links
 
