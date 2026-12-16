@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 4573737
+last_commit: 638fb15
 pr: none
 started: 2026-12-15
-updated: 2026-12-16T03:40:50Z
-next: Record the report format.
+updated: 2026-12-16T03:41:22Z
+next: Wait for Manish to answer interview question 21 in Codex.
 ---
 
 # Learn Like Magic repository quality
@@ -24,15 +24,15 @@ The founder interview is in progress. The private quality repository holds the b
 
 ## Done
 
-Nineteen decisions are saved. Manish will start research sessions manually and invoke consolidation when ready.
+Twenty decisions are saved. Interactive HTML reports and structured evidence will use the same data.
 
 ## Next steps
 
-Record decision 20.
+Agree on the primary folder structure.
 
 ## Blockers and questions for Manish
 
-None pending.
+Should the repository be organized by dimension or by activity?
 
 ## Links
 
