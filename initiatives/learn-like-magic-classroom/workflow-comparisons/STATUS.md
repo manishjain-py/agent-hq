@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow comparisons
 goal: Agree how to compare current practice with alternative Classroom designs while retaining earlier work
-state: active
+state: paused
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: f40afcc
+last_commit: 1c8a580
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T14:02:16Z
-next: Record answer 3 and continue the interview
+updated: 2026-12-16T14:05:15Z
+next: Record answer 4 and continue the interview
 ---
 
 # Classroom workflow comparisons
@@ -28,11 +28,11 @@ Keep one shared current-practice video per workflow. Each direction can use fres
 
 ## Next steps
 
-Clarify the next open design choice.
+Wait for answer 4 in Classroom Review Controller.
 
 ## Blockers and questions for Manish
 
-None pending.
+When you reopen a workflow from the list, which design should you see first?
 
 ## Links
 
