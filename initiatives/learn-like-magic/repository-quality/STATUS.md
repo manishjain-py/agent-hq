@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@research/framework-dec16
-last_commit: 78ea08e
-pr: none
+last_commit: c129c0c
+pr: https://github.com/manishjain-py/learnlikemagic-quality/pull/4
 started: 2026-12-15
-updated: 2026-12-16T04:40:55Z
-next: Complete remaining contributor verification, then consolidate and review the proposed scope.
+updated: 2026-12-16T04:52:40Z
+next: Verify and merge the first research record, then apply and assess the first standards set.
 ---
 
 # Learn Like Magic repository quality
@@ -20,15 +20,15 @@ Agree on a repeatable way to define standards and check repository quality.
 
 ## Where it stands
 
-The first live framework research is underway. Two independent comparisons are archived. The evaluation and publication tools are progressing in separate scoped worktrees.
+The controller selected eight independent engineering quality areas. Agent navigation is the first research and evaluation target. The advisory publication workflow has merged and the evaluation tooling is in review.
 
 ## Done
 
-The interview and 22 decisions are saved. Preserved independent live research inputs and the first comparison reports.
+The interview and 22 decisions are saved. Completed all three framework comparisons and their consolidation.
 
 ## Next steps
 
-Complete remaining contributor verification, then consolidate and review the proposed scope.
+Verify and merge the first research record, then apply and assess the first standards set.
 
 ## Blockers and questions for Manish
 
