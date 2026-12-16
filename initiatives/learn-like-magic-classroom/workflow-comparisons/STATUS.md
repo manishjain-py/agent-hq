@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: d2ef413
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T13:53:34Z
-next: Wait for the first answer in Classroom Review Controller
+updated: 2026-12-16T13:53:44Z
+next: Record the answer and ask the next unresolved question in the same chat
 ---
 
 # Classroom workflow comparisons
