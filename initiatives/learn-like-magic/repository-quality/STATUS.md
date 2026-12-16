@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 74a6b6a
-pr: https://github.com/manishjain-py/learnlikemagic-quality/pull/17
+last_commit: c9d0aaf
+pr: https://github.com/manishjain-py/learnlikemagic-quality/pull/18
 started: 2026-12-15
-updated: 2026-12-16T08:08:04Z
-next: Verify the remaining evaluator and the core copies.
+updated: 2026-12-16T08:15:57Z
+next: Complete the last bounded assessment and post-merge checks.
 ---
 
 # Learn Like Magic repository quality
@@ -20,15 +20,15 @@ Agree on a repeatable way to define standards and check repository quality.
 
 ## Where it stands
 
-Model review is complete. The final dimension and publication checks are underway.
+The original studies and the frontier follow-ups are verified. Final evaluator evidence and reviewed publication are next.
 
 ## Done
 
-The interview and 22 decisions are saved. Frontier model comparisons reviewed and preserved
+The interview and 22 decisions are saved. Fresh clones preserve quality records across line endings
 
 ## Next steps
 
-Verify the remaining evaluator and the core copies.
+Complete the last bounded assessment and post-merge checks.
 
 ## Blockers and questions for Manish
 
