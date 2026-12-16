@@ -4,12 +4,12 @@ goal: Agree how to define and evaluate quality for the core repository.
 state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
-repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 83f0d3a
-pr: https://github.com/manishjain-py/learnlikemagic/pull/902
+repos: manishjain-py/learnlikemagic-quality@research/documentation-accuracy
+last_commit: 0b6557d
+pr: none
 started: 2026-12-15
-updated: 2026-12-16T05:55:39Z
-next: Close the reviewed standards publication and select the next frozen documentation study inputs.
+updated: 2026-12-16T06:04:42Z
+next: Consolidate and check the documentation standards, then exercise the evaluator on a bounded set of source-backed cases.
 ---
 
 # Learn Like Magic repository quality
@@ -20,15 +20,15 @@ Agree on a repeatable way to define standards and check repository quality.
 
 ## Where it stands
 
-Navigation baseline and a separate issue confirmation are preserved. The new evaluator proof path keeps expected verdicts hidden until acceptance. The first retrospective and no-change replay are complete.
+The next dimension uses a snapshot of the latest merged core before its pending guide update. Its three first drafts and three comparisons are saved. The core publication passed CI and is under automatic review.
 
 ## Done
 
-The interview and 22 decisions are saved. Verified the first retrospective and added a separate unscored proof mode.
+The interview and 22 decisions are saved. Preserved the three documentation studies and their comparison inputs.
 
 ## Next steps
 
-Close the reviewed standards publication and select the next frozen documentation study inputs.
+Consolidate and check the documentation standards, then exercise the evaluator on a bounded set of source-backed cases.
 
 ## Blockers and questions for Manish
 
