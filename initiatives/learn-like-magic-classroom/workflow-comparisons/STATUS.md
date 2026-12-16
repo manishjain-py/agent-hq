@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 93f346f
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T16:21:10Z
+updated: 2026-12-16T16:21:32Z
 next: Record answer 14 and continue the interview
 ---
 
@@ -20,19 +20,19 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-Answer 13 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
+Answer 14 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
 
 ## Done
 
-Pilot the new format on assigning work to a saved group. Research and produce the shared current-practice video and PDF alongside the existing V3 proposal. Preserve V4 as a separate preview, keep earlier versions and leave the team choice unchanged.
+Keep playback independent for each video. Reviewers switch between the reference and proposals or between experiments and find the relevant moment themselves. Resume each video at its own saved position. Do not jump automatically or add a matching-step control.
 
 ## Next steps
 
-Wait for answer 14 in Classroom Review Controller.
+Clarify the next open design choice.
 
 ## Blockers and questions for Manish
 
-When comparing two walkthroughs on a phone, should reviewers be able to jump to the same task in the other video?
+None pending.
 
 ## Links
 
