@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow comparisons
 goal: Agree how to compare current practice with alternative Classroom designs while retaining earlier work
-state: active
+state: paused
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: bd0bff9
+last_commit: d2ef413
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T13:51:00Z
-next: Check the existing review tools and ask the first design question
+updated: 2026-12-16T13:53:34Z
+next: Wait for the first answer in Classroom Review Controller
 ---
 
 # Classroom workflow comparisons
@@ -20,19 +20,19 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-The interview is starting. The live service is unchanged.
+The first question is open in Classroom Review Controller. The dashboard and existing guides have not changed.
 
 ## Done
 
-Confirmed reporting access and resumed the controller conversation.
+Checked the current tools and recorded the two types of walkthroughs and the need for named experiments in the private project.
 
 ## Next steps
 
-Check which decisions the current design already covers.
+Resume the interview one question at a time when Manish replies.
 
 ## Blockers and questions for Manish
 
-None yet.
+When the products we study handle a key step differently, how much of that difference should the first video show?
 
 ## Links
 
