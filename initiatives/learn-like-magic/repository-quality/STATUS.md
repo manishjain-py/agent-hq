@@ -1,15 +1,15 @@
 ---
 title: Learn Like Magic repository quality
 goal: Agree how to define and evaluate quality for the core repository.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
 last_commit: a7d3f89
 pr: none
 started: 2026-12-15
-updated: 2026-12-16T03:21:04Z
-next: Wait for Manish to answer interview question 17 in Codex.
+updated: 2026-12-16T03:21:59Z
+next: Record the retrospective cadence.
 ---
 
 # Learn Like Magic repository quality
@@ -28,11 +28,11 @@ Sixteen decisions are saved. Retrospectives recommend full evaluations. Manish d
 
 ## Next steps
 
-Decide when to hold retrospectives.
+Record decision 17.
 
 ## Blockers and questions for Manish
 
-How often should retrospectives run?
+None pending.
 
 ## Links
 
