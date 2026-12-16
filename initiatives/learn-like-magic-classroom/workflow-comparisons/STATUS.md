@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 1c8a580
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T14:07:43Z
+updated: 2026-12-16T14:08:03Z
 next: Record answer 4 and continue the interview
 ---
 
@@ -20,19 +20,19 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-Answer 3 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
+Answer 4 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
 
 ## Done
 
-Keep one shared current-practice video per workflow. Each direction can use fresh research and gets its own proposed experience. Update the reference separately when practices change or someone requests it. Make the reference and a specific version easy to find and share.
+From the workflow list, resume the last version and playback position on that device. Highlight new work. On a first visit, open the team’s choice or, if none exists, the original full proposal. A shared link opens the exact version or moment it names.
 
 ## Next steps
 
-Wait for answer 4 in Classroom Review Controller.
+Clarify the next open design choice.
 
 ## Blockers and questions for Manish
 
-When you reopen a workflow from the list, which design should you see first?
+None pending.
 
 ## Links
 
