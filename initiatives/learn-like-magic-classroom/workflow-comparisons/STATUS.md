@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow comparisons
 goal: Agree how to compare current practice with alternative Classroom designs while retaining earlier work
-state: active
+state: paused
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: f4e3b21
+last_commit: bd8c7fe
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T15:58:04Z
-next: Record answer 11 and continue the interview
+updated: 2026-12-16T15:58:34Z
+next: Record answer 12 and continue the interview
 ---
 
 # Classroom workflow comparisons
@@ -28,11 +28,11 @@ If a direction stays blocked after retries, hold the set and explain the problem
 
 ## Next steps
 
-Clarify the next open design choice.
+Wait for answer 12 in Classroom Review Controller.
 
 ## Blockers and questions for Manish
 
-None pending.
+How should we show which parts of the current-practice video are based on research and which details are illustrative?
 
 ## Links
 
