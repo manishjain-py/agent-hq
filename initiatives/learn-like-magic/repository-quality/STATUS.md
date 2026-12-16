@@ -4,12 +4,12 @@ goal: Agree how to define and evaluate quality for the core repository.
 state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
-repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 8db302a
+repos: manishjain-py/learnlikemagic-quality@research/framework-dec16
+last_commit: 78ea08e
 pr: none
 started: 2026-12-15
-updated: 2026-12-16T04:31:28Z
-next: Verify research access, freeze inputs, coordinate the independent research and deliver the working system.
+updated: 2026-12-16T04:40:55Z
+next: Complete remaining contributor verification, then consolidate and review the proposed scope.
 ---
 
 # Learn Like Magic repository quality
@@ -20,15 +20,15 @@ Agree on a repeatable way to define standards and check repository quality.
 
 ## Where it stands
 
-The founder delegated the remaining setup, reviews and launch. Milestone one is merged. Checking available research hosts and the next bounded stage.
+The first live framework research is underway. Two independent comparisons are archived. The evaluation and publication tools are progressing in separate scoped worktrees.
 
 ## Done
 
-The interview and 22 decisions are saved. Resumed for autonomous setup, independent review and the first run.
+The interview and 22 decisions are saved. Preserved independent live research inputs and the first comparison reports.
 
 ## Next steps
 
-Verify research access, freeze inputs, coordinate the independent research and deliver the working system.
+Complete remaining contributor verification, then consolidate and review the proposed scope.
 
 ## Blockers and questions for Manish
 
