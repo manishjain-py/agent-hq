@@ -1,14 +1,14 @@
 ---
 title: Classroom workflow comparisons
 goal: Agree how to compare current practice with alternative Classroom designs while retaining earlier work
-state: paused
+state: active
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: f40afcc
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T14:00:28Z
+updated: 2026-12-16T14:02:05Z
 next: Record answer 3 and continue the interview
 ---
 
