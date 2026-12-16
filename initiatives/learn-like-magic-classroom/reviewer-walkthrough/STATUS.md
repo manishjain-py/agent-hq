@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 34328e9
+last_commit: 0b069ed
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T17:21:34Z
-next: Save the reviewed plan and verify the designated successor
+updated: 2026-12-16T17:24:00Z
+next: The requested successor takes over the production, verification and delivery of this guide
 ---
 
 # Classroom dashboard walkthrough
@@ -20,16 +20,16 @@ Make the review process easy for someone seeing the dashboard for the first time
 
 ## Where it stands
 
-The independent reader checked the storyboard. The first session is preparing the requested handoff at the current milestone.
-The new video has not yet been recorded or sent.
+The founder directs a fresh session to take ownership when the context threshold is reached. The reviewed story, corrected steps and exact next actions are pushed to the private project.
+The new session must record and independently verify the film before private delivery. No recording or delivery is in progress. The separate background service stays running.
 
 ## Done
 
-Resume after the desktop update.
+Transfer reviewer walkthrough production after independent plan review.
 
 ## Next steps
 
-Save the reviewed plan and verify the designated successor
+The requested successor takes over the production, verification and delivery of this guide
 
 ## Blockers and questions for Manish
 
