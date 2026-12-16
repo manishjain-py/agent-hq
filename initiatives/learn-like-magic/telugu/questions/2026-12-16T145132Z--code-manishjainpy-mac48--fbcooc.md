@@ -4,7 +4,7 @@ status: open
 asked: 2026-12-16T14:51:32Z
 agent: code-manishjainpy-mac48
 session: fbcooc
-where: Claude Code on mac48, the live Telugu controller's window (codex-factories-controller-113, Terminal window 11671, tonight; after the switch its successor codex-factories-controller-114); also asked on the Attention group
+where: Claude Code on mac48, the live Telugu controller's window (codex-factories-controller-114, Terminal window 11727); also asked on the Attention group
 link: none
 answered:
 answer:
