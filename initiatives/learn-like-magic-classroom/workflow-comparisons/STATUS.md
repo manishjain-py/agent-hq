@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 0dd826d
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T14:41:56Z
+updated: 2026-12-16T14:42:18Z
 next: Record answer 8 and continue the interview
 ---
 
@@ -20,19 +20,19 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-Answer 7 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
+Answer 8 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
 
 ## Done
 
-Show the benefit and affected places on the dashboard. Get confirmation before including any additional work. If declined, keep to the original request. The existing selection stays intact.
+Any reviewer can confirm proposed extra work on the dashboard, whoever started the experiment. This clarifies D83. Only the approved additions enter the experiment. Choosing a design for the team remains a separate decision.
 
 ## Next steps
 
-Wait for answer 8 in Classroom Review Controller.
+Clarify the next open design choice.
 
 ## Blockers and questions for Manish
 
-If another reviewer starts an experiment, who should confirm any extra work the AI discovers?
+None pending.
 
 ## Links
 
