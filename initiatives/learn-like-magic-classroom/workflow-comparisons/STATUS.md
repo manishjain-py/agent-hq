@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 3e23788
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T16:12:23Z
+updated: 2026-12-16T16:12:53Z
 next: Record answer 13 and continue the interview
 ---
 
@@ -20,19 +20,19 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-Answer 12 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
+Answer 13 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
 
 ## Done
 
-Put a short note beside the current-practice video explaining that it illustrates a common journey and exact screens may differ. Keep the narration focused on the task. In an expandable How we know section, list the products, dated sources, verified steps and details the AI inferred.
+Pilot the new format on assigning work to a saved group. Research and produce the shared current-practice video and PDF alongside the existing V3 proposal. Preserve V4 as a separate preview, keep earlier versions and leave the team choice unchanged.
 
 ## Next steps
 
-Wait for answer 13 in Classroom Review Controller.
+Clarify the next open design choice.
 
 ## Blockers and questions for Manish
 
-How should we introduce the two-video format for the saved-group workflow?
+None pending.
 
 ## Links
 
