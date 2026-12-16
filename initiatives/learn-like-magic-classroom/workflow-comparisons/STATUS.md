@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 6192136
+last_commit: b328f51
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T16:25:10Z
-next: Verify the comparison, reference and experiments in isolation before release
+updated: 2026-12-16T16:44:36Z
+next: Verify the recovered service, then publish and confirm the first reference
 ---
 
 # Classroom workflow comparisons
@@ -20,16 +20,16 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-Individual video positions are preserved by decision. The independent-playback decision and pilot requirements have been recorded.
-The first comparison will use the existing proposal and keep earlier versions.
+The comparison, named experiments, founder guidance and recording passed local tests. The first installation rolled back because one file was missing from the server checkout.
+Confirmed the previous service was active and corrected the installer and release checks.
 
 ## Done
 
-The interview is complete. Completed the 14-question interview.
+The interview is complete. Verified the pilot in isolation and added a deployment preflight.
 
 ## Next steps
 
-Verify the comparison, reference and experiments in isolation before release
+Verify the recovered service, then publish and confirm the first reference
 
 ## Blockers and questions for Manish
 
