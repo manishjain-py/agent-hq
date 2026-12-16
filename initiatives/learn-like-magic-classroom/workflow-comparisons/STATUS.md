@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: 936f7d8
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T13:59:08Z
+updated: 2026-12-16T13:59:31Z
 next: Record answer 2 and continue the interview
 ---
 
@@ -20,20 +20,20 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-The first answer is recorded. The second question is open. Other approaches go in notes beside the video. The dashboard and existing guides have not changed.
+Answer 2 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
 
 ## Done
 
-Checked the current tools and recorded the two types of walkthroughs and the need for named experiments in the private project.
+End the reference video at the last common step. Explain the difference in a short note beside it and show the extra steps in the Learn Like Magic video.
 
 ## Next steps
 
-Clarify how to handle a step beyond the shared journey.
+Clarify the next open design choice.
 
 ## Blockers and questions for Manish
 
-How far should the first video go when a step in our proposal is uncommon in the products we study?
+None pending.
 
 ## Links
 
-The interview record stays in the private project.
+The private project holds the full interview.
