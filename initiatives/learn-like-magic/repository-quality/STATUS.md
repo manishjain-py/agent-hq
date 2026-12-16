@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: b812e83
+last_commit: 4573737
 pr: none
 started: 2026-12-15
-updated: 2026-12-16T03:38:16Z
-next: Record the manual research workflow.
+updated: 2026-12-16T03:38:48Z
+next: Wait for Manish to answer interview question 20 in Codex.
 ---
 
 # Learn Like Magic repository quality
@@ -24,15 +24,15 @@ The founder interview is in progress. The private quality repository holds the b
 
 ## Done
 
-Eighteen decisions are saved. The quality repository will keep indexed archives with details available on demand.
+Nineteen decisions are saved. Manish will start research sessions manually and invoke consolidation when ready.
 
 ## Next steps
 
-Record decision 19.
+Choose the format for founder reports.
 
 ## Blockers and questions for Manish
 
-None pending.
+Which format should the founder use to read research and evaluation reports?
 
 ## Links
 
