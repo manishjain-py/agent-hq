@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: bcc7ff7
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T14:28:14Z
+updated: 2026-12-16T14:28:43Z
 next: Record answer 6 and continue the interview
 ---
 
@@ -20,21 +20,19 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-Answer 5 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
+Answer 6 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
 
 ## Done
 
-Recorded the read-only shared principles view as an additional requirement.
-
-List all Learn Like Magic versions in one timeline, newest first. Keep a permanent ID, name and direct link for each version, and show which version it came from. Keep the shared reference easy to reach separately.
+Use the starting version when the reviewer’s message clearly identifies it. If it is unclear, ask which version to use before starting the experiment. The open screen or latest version alone is insufficient.
 
 ## Next steps
 
-Wait for answer 6 in Classroom Review Controller.
+Clarify the next open design choice.
 
 ## Blockers and questions for Manish
 
-When a reviewer asks for new experiments without naming a starting version, which version should the AI use?
+None pending.
 
 ## Links
 
