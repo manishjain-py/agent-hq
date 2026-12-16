@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@evidence/navigation-baseline
-last_commit: fc96058
-pr: https://github.com/manishjain-py/learnlikemagic-quality/pull/6
+last_commit: cf447ab
+pr: https://github.com/manishjain-py/learnlikemagic/pull/902
 started: 2026-12-15
-updated: 2026-12-16T05:20:55Z
-next: Run final evidence intake and rendering from the merged measurement helper.
+updated: 2026-12-16T05:33:18Z
+next: Close the reviewed publication change, repeat the diagnostic on its merged revision and preserve the linked evidence.
 ---
 
 # Learn Like Magic repository quality
@@ -20,15 +20,15 @@ Agree on a repeatable way to define standards and check repository quality.
 
 ## Where it stands
 
-The baseline evidence branch holds all ten tasks and two recovery checks on the frozen core tree. The live score awaits merge of the measurement helper, final intake and acceptance.
+The independent task and recovery checks are recorded. A focused confirmation reproduced a portability problem. The strictly scoped core documentation update is in review alongside an offline report presentation change.
 
 ## Done
 
-The interview and 22 decisions are saved. Preserved the first evaluation observations and independent judgments.
+The interview and 22 decisions are saved. Accepted the first live task assessment and reproduced a scoped issue.
 
 ## Next steps
 
-Run final evidence intake and rendering from the merged measurement helper.
+Close the reviewed publication change, repeat the diagnostic on its merged revision and preserve the linked evidence.
 
 ## Blockers and questions for Manish
 
