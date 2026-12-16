@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic@feat/practice-visuals-closeout, manishjain-p
 last_commit: 29b8bf333
 pr: https://github.com/manishjain-py/learnlikemagic/pull/895
 started: 2026-12-11
-updated: 2026-12-16T17:18:16Z
-next: Watch the Maths chapter's Revise and Hindi legs; then the judgment's Hindi half, the walks, one repair, the close-out and the 1.6.3 store send
+updated: 2026-12-16T23:10:09Z
+next: After the login switch, practice-visuals-controller-22 runs the close-out (app PR 895, lab PR 83) and the iPhone 1.6.3 release records
 ---
 
 # Easy practice, round two (practice visuals)
@@ -23,19 +23,18 @@ The full tracker is the app repo's docs/feature-development/practice-visuals/STA
 
 ## Where it stands
 
-Taken over at 17:18 UTC on 2026-12-16 by practice-visuals-controller-21 (Claude Code on mac48, session 0zz748) from
-practice-visuals-controller-20 (session bdh87b), on its planned hand-off. The planned login switch of the Mac has
-not happened, so the work goes on with the same subscription.
+Owned since 17:18 UTC on 2026-12-16 by practice-visuals-controller-21 (Claude Code on mac48, session 0zz748), taken over
+from practice-visuals-controller-20 (session bdh87b). Paused for the night at 23:10 UTC with the Claude week at 86%:
+the hand-off for practice-visuals-controller-22 is on the app repo's main
+(docs/feature-development/practice-visuals/HANDOFF-2026-12-16-practice-visuals-controller-22.md), started after the
+Mac's login switch by the after-switch launcher.
 
-The Maths test chapter (a Cambridge Grade 2 Maths book's chapter 2, Hindi included, on the Claude engine, worker
-practice-visuals-h-math-2): its chapter, deck, practice and pictures legs passed; Revise runs since 17:15 UTC, then
-Hindi. The judgment's English half is done and Manish accepted the near-pass (2026-12-16): one recall-only check-in
-is repaired in the live chapter after the run and three unclear deck clips are re-taken; the round closes once the
-Hindi half passes (worker practice-visuals-h-judge-1, waiting for the Hindi leg's end).
-
-The close-out: app PR 895 and lab PR 83 (both drafts); their newer local heads are backed up on the branches
-wip/practice-visuals-closeout-local and wip/practice-visuals-closeout-lab-local, pushed to the PRs once the verdict
-is in. Then the 1.6.3 store send for both stores (Manish said yes to Easy in it).
+The Maths test chapter (a Cambridge Grade 2 book's chapter 2, Hindi included) is built and judged: the walks passed on
+the website, Android and the iPhone in English and Hindi; the content fell just short as Manish accepted, and its faults
+were repaired live tonight (one check-in rewritten, one clip re-taken, three small wording fixes). iPhone 1.6.3 with
+Easy is in Apple's review since 21:43 UTC and releases itself on approval; Android stays on 1.6.2, which already has
+Easy. Still running: the review watchers. Unfinished: the chapter's search words, one question to Manish (a clip),
+the close-out, the release records, the cleanup.
 
 ## Done
 
@@ -44,21 +43,23 @@ is in. Then the 1.6.3 store send for both stores (Manish said yes to Easy in it)
 3. Close-out drafts opened and reviewed: app PR 895, lab PR 83 (2026-12-13 to 2026-12-14).
 4. Step H judged the first two new chapters: walks passed on all three apps, content failed (2026-12-15).
 5. Package I's prompt fixes merged (lab PR 85, 2026-12-15); Manish said yes to the privacy line (2026-12-15).
-6. The Maths test chapter's first four legs passed and its English judgment was accepted by Manish; he also said yes
-   to the check-in principle's 12-word line and to Easy in the next store version (2026-12-16).
+6. The Maths test chapter built, walked in English and Hindi, judged and repaired; Manish accepted its near-pass and said
+   yes to the principle line and to Easy in the next store version (2026-12-16).
+7. iPhone 1.6.3 submitted to App Review (2026-12-16 21:43 UTC).
 
 ## Next steps
 
-1. Watch the Revise and Hindi legs; clear the Telugu build's shared steps one at a time meanwhile.
-2. The judgment's Hindi half (Hindi lines and clips, the legs' returns and counts).
-3. The walks on the website, Android and iPhone, one Hindi Easy set on each.
-4. Repair the one check-in and re-take the three deck clips.
-5. Close-out: main merged in, the full gate, one push each, both merges, the lab folder move.
-6. The 1.6.3 store send (both stores), then the cleanup and state: done.
+1. After the switch: practice-visuals-controller-22 reads its hand-off and takes over here.
+2. The chapter's search words (one command, if not run tonight).
+3. The close-out: main merged into PR 895 with the verdict, the full gate, one push each, both merges, the lab folder move.
+4. When Apple publishes 1.6.3: one post on the UX feedback PR, one records PR.
+5. The cleanup, then state: done.
 
 ## Blockers and questions for Manish
 
-- None: every question to Manish is answered.
+- Open: does he hear "CUBS" in card 143's clip (keep it) or not (re-take it, freezing that card's moving picture)?
+  Clips in the Attention group; answer in the practice-visuals controller's window. Nothing else waits on it.
+- The login switch question belongs to the Telugu build's controller.
 
 ## Links
 
