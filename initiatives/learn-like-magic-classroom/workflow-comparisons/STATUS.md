@@ -1,15 +1,15 @@
 ---
 title: Classroom workflow comparisons
 goal: Agree how to compare current practice with alternative Classroom designs while retaining earlier work
-state: active
+state: paused
 owner: codex-unknown-unknown
 owner_session: g1yhqg
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: bd8c7fe
+last_commit: 3e23788
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T16:03:38Z
-next: Record answer 12 and continue the interview
+updated: 2026-12-16T16:04:17Z
+next: Record answer 13 and continue the interview
 ---
 
 # Classroom workflow comparisons
@@ -28,11 +28,11 @@ Put a short note beside the current-practice video explaining that it illustrate
 
 ## Next steps
 
-Clarify the next open design choice.
+Wait for answer 13 in Classroom Review Controller.
 
 ## Blockers and questions for Manish
 
-None pending.
+How should we introduce the two-video format for the saved-group workflow?
 
 ## Links
 
