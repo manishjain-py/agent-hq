@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: bug4qv
 repos: manishjain-py/learnlikemagic-quality@main
-last_commit: 745f74a
-pr: https://github.com/manishjain-py/learnlikemagic-quality/pull/11
+last_commit: d6e6296
+pr: https://github.com/manishjain-py/learnlikemagic-quality/pull/12
 started: 2026-12-15
-updated: 2026-12-16T06:18:46Z
-next: Complete the verification quality research, method and bounded check. Keep the separate core publication review moving.
+updated: 2026-12-16T06:31:36Z
+next: Exercise maintainability after adopted method review. Continue processing the accepted core review corrections.
 ---
 
 # Learn Like Magic repository quality
@@ -20,15 +20,15 @@ Agree on a repeatable way to define standards and check repository quality.
 
 ## Where it stands
 
-Two quality dimensions now have approved guidance. The navigation baseline has its own score. The documentation skill was exercised against six blinded cases. The initial core release is in review and will contain navigation only.
+Agent navigation has a live baseline. Documentation and test quality have bounded evidence. Maintainability is in synthesis. The related core publication is being reviewed.
 
 ## Done
 
-The interview and 22 decisions are saved. Completed the first unscored documentation evaluator proof.
+The interview and 22 decisions are saved. Merged the verification quality evaluator and its blind test.
 
 ## Next steps
 
-Complete the verification quality research, method and bounded check. Keep the separate core publication review moving.
+Exercise maintainability after adopted method review. Continue processing the accepted core review corrections.
 
 ## Blockers and questions for Manish
 
