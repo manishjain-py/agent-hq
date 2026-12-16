@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic-classroom@main
 last_commit: cfe3dfa
 pr: none
 started: 2026-12-16
-updated: 2026-12-16T14:09:58Z
+updated: 2026-12-16T14:10:20Z
 next: Record answer 5 and continue the interview
 ---
 
@@ -20,19 +20,19 @@ Help people understand how a task works today and try several possible designs.
 
 ## Where it stands
 
-Answer 4 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
+Answer 5 received. The interview continues in Classroom Review Controller. The dashboard and existing guides are unchanged.
 
 ## Done
 
-From the workflow list, resume the last version and playback position on that device. Highlight new work. On a first visit, open the team’s choice or, if none exists, the original full proposal. A shared link opens the exact version or moment it names.
+List all Learn Like Magic versions in one timeline, newest first. Keep a permanent ID, name and direct link for each version, and show which version it came from. Keep the shared reference easy to reach separately.
 
 ## Next steps
 
-Wait for answer 5 in Classroom Review Controller.
+Clarify the next open design choice.
 
 ## Blockers and questions for Manish
 
-When a direction has several revisions, how should the dashboard list them?
+None pending.
 
 ## Links
 
