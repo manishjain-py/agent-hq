@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@mai
 last_commit: 07326e9a7
 pr: https://github.com/manishjain-py/learnlikemagic/pull/911
 started: 2026-12-17
-updated: 2026-12-17T14:33:12Z
-next: The usage page's last check, then teacher feedback switches to the admin server, then each repo looks after its own tables
+updated: 2026-12-17T15:46:17Z
+next: Pull request 911 merges after its final tests, then the team skills move to the admin repo
 ---
 
 # Admin split
@@ -28,7 +28,7 @@ admin pages may be deleted.
 - The safety package is live since 2026-12-17 08:02 UTC: nothing important can be deleted by one wrong command any more.
 - The second pull request (908) is live since 2026-12-17 10:43 UTC: the student site is released alone, the database knows its three rooms.
 - The clean-up (910) is live since 2026-12-17 12:56 UTC: only unused code went, no data.
-- The admin website is released from its own repo since 2026-12-17 11:00 UTC. The small admin server runs since 11:38 UTC. UX feedback is switched to it since 13:51 UTC; usage is next, its page is landing.
+- The admin website is released from its own repo since 2026-12-17 11:00 UTC. The small admin server runs since 11:38 UTC. All three team tools run on it: UX feedback since 13:51 UTC, usage since 14:50 UTC, teacher feedback since 15:40 UTC.
 - The tables stand in their three rooms since 2026-12-17 13:08 UTC.
 - Two more packages are built and reviewed: the team skills move to the admin repo, and each repo looks after its own tables.
 - Session admin-split-controller-8 (0igde9) took over from admin-split-controller-7 (3x9pmq) on 2026-12-17, by its hand-off. A Claude session controls; Codex workers do the heavy building.
@@ -40,9 +40,9 @@ admin pages may be deleted.
 
 ## Next steps
 
-1. The usage page's last check.
-2. Teacher feedback switches to the admin server.
-3. Each repo looks after its own tables; then the team skills move.
+1. Pull request 911 merges after its final tests, with a backup right before: each repo looks after its own tables.
+2. The team skills move to the admin repo.
+3. The interview about the admin pages, then the old code leaves the core.
 
 ## Blockers and questions for Manish
 
