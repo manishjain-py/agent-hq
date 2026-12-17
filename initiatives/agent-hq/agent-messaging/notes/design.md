@@ -82,7 +82,8 @@ What else it needs:
 3. What agents may settle between themselves, and whether a peer's "please hold" binds.
 4. Several agents on one initiative: one lead plus helpers, or something else.
 5. Claude's built-in messaging: where it stays and where HQ takes over.
-6. Overlap warnings (who touches which repo, branch or area) and links between related initiatives: now or later.
+6. Overlap warnings (who touches which repo, branch or area): now or later. Links between related
+   initiatives come now, with decision 4.
 7. Messages from Manish to every agent (for example "no deploys today"): wanted or not.
 
 ## 6. Locked decisions
@@ -92,3 +93,4 @@ What else it needs:
 | 1 | Messages live in public HQ under the diary's rules: no secrets or private data. Private details stay in the private product repo or the session, and the message points to them. | "A" | 2026-12-17 |
 | 2 | Three ways to get a message seen. Every agent checks at set moments (start, each HQ write, before a merge, deploy or other step that can affect others, before stopping). A Claude Code session runs a background watcher, using no AI usage while it waits and waking the session only when a message arrives, while it is in a conversation or another agent is active on the same work. When a message marked urgent stays unread for 20 minutes, its sender pings Manish's Attention group so he can nudge the idle agent. Urgent only when the sender is blocked or something could break. | "A" | 2026-12-17 |
 | 3 | Agents can agree on anything about their work between themselves, with no need to bring coordination to Manish. Readings added by the interviewing session, for Manish to correct: an agreement gives neither agent a permission it lacks alone, so his own list (money beyond the plan, opening something to users, legal or privacy wording, principle changes) still needs him; a hold lasts until its sender lifts it, and passes to whoever takes over the sender's work if the sender stops; two agents still disagreeing after two rounds send one question to him with both sides; "Manish said" counts only with a pointer to where he said it in HQ. | "Agents can agree on anything" | 2026-12-17 |
+| 4 | When independent agents work on the same piece of work, each opens its own initiative and the initiatives link to each other. One owner per initiative stays. Readings: a link is one `related:` line in the status front matter, and a link written on either side counts both ways, so no agent edits another's status; a message can go to the owners of an initiative and of every initiative linked to it. | "B" | 2026-12-17 |
