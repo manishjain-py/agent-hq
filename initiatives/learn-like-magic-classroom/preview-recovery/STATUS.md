@@ -1,28 +1,28 @@
 ---
 title: Recover a failed dashboard preview
 goal: Fix the review process so a saved preview request can finish reliably
-state: active
+state: done
 owner: codex-unknown-mac36
 owner_session: 77de18
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 98e11e1
+last_commit: d9f38c9
 pr: none
 started: 2026-12-17
-updated: 2026-12-17T14:44:51Z
-next: Finish the private render check then retry the original saved request once and verify the dashboard.
+updated: 2026-12-17T14:52:32Z
+next: Reviewers can use the new preview. No further retry or agent work is needed.
 ---
 ## Goal
 Recover saved preview work and prevent repeat failures.
 
 ## Where it stands
-An isolated browser retry recovered the same job and reached the approval step. Testing the next stage uncovered a second failure when the renderer rejected a draft and a retry reused it. The controller now rejects invalid fields early and redraws failed previews while keeping verified uploads.
-The updated service is running and the automated checks passed. No shared decisions changed.
+The original job finished exactly once with eight screens after a single live retry. Previous versions, history and the team choice are intact. The dashboard and private recovery record agree.
+All 136 automated checks passed. Phone and desktop verification passed. The service delivered one review notice and the founder received private confirmation. The single background service remains online with no pending or failed requests.
 
 ## Done
-Deploy corrected planning and preview retry handling.
+Verify recovery of the original preview request.
 
 ## Next steps
-Finish the private render check then retry the original saved request once and verify the dashboard.
+Reviewers can use the new preview. No further retry or agent work is needed.
 
 ## Blockers and questions for Manish
 None.
