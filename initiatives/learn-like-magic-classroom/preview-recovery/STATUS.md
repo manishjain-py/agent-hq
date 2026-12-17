@@ -5,24 +5,24 @@ state: active
 owner: codex-unknown-mac36
 owner_session: 77de18
 repos: manishjain-py/learnlikemagic-classroom@main
-last_commit: 52ef329
+last_commit: 98e11e1
 pr: none
 started: 2026-12-17
-updated: 2026-12-17T14:39:31Z
-next: Complete the rehearsal, deploy the controller fix and check the existing request on the shared service.
+updated: 2026-12-17T14:44:51Z
+next: Finish the private render check then retry the original saved request once and verify the dashboard.
 ---
 ## Goal
 Recover saved preview work and prevent repeat failures.
 
 ## Where it stands
-The saved job and its two retries reached the controller. A private replay reproduced the rejected plan type and identified missing numbered reference steps. The old logs identify the stage but do not retain individual replies.
-The fix separates form planning from conversation and preserves the chosen base. Controller tests passed. A browser rehearsal is running on a disposable copy.
+An isolated browser retry recovered the same job and reached the approval step. Testing the next stage uncovered a second failure when the renderer rejected a draft and a retry reused it. The controller now rejects invalid fields early and redraws failed previews while keeping verified uploads.
+The updated service is running and the automated checks passed. No shared decisions changed.
 
 ## Done
-Reproduce and fix a planning error on preview requests.
+Deploy corrected planning and preview retry handling.
 
 ## Next steps
-Complete the rehearsal, deploy the controller fix and check the existing request on the shared service.
+Finish the private render check then retry the original saved request once and verify the dashboard.
 
 ## Blockers and questions for Manish
 None.
