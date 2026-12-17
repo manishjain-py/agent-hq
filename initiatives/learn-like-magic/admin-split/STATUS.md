@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic@main
 last_commit: 7ce4aa1a3
 pr: none
 started: 2026-12-17
-updated: 2026-12-17T04:40:42Z
-next: Waiting for Manish: Admin split, question 3: should the admin side get its own small server?
+updated: 2026-12-17T04:41:14Z
+next: Waiting for Manish: Admin split, question 4: how should the database be separated?
 ---
 
 # Admin split
