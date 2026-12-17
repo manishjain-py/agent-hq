@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic@main
 last_commit: 7ce4aa1a3
 pr: none
 started: 2026-12-17
-updated: 2026-12-17T04:28:51Z
-next: Waiting for Manish: Admin split, question 1: what should leave the core repo?
+updated: 2026-12-17T04:39:57Z
+next: Waiting for Manish: Admin split, question 2: after this, do the backend, website and phone apps stay together in one core repo?
 ---
 
 # Admin split
