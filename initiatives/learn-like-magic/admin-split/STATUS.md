@@ -3,13 +3,13 @@ title: Admin split
 goal: The admin parts of Learn Like Magic live in their own repo, so the core repo holds only the student product
 state: active
 owner: code-manishsimplifyloop-mac36
-owner_session: 0igde9
+owner_session: dwqaap
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main
 last_commit: 34be7cc19
 pr: https://github.com/manishjain-py/learnlikemagic/pull/911
 started: 2026-12-17
-updated: 2026-12-17T17:59:55Z
-next: The watch over the UX team's page moves to the admin repo's copy of its skill, then the interview about the admin pages
+updated: 2026-12-17T18:01:37Z
+next: The last design (the content server moves to the Content Lab) and the plan to remove the old code; the UX watch stays paused until Manish resumes it
 ---
 
 # Admin split
@@ -31,7 +31,7 @@ admin pages may be deleted.
 - The admin website is released from its own repo since 2026-12-17 11:00 UTC. The small admin server runs since 11:38 UTC. All three team tools run on it: UX feedback since 13:51 UTC, usage since 14:50 UTC, teacher feedback since 15:40 UTC.
 - The tables stand in their three rooms since 2026-12-17 13:08 UTC.
 - Each repo looks after its own tables since 2026-12-17 17:25 UTC (pull request 911). The team skills stand in the admin repo since 17:52 UTC; no Mac uses them from there yet.
-- Session admin-split-controller-8 (0igde9) took over from admin-split-controller-7 (3x9pmq) on 2026-12-17, by its hand-off. A Claude session controls; Codex workers do the heavy building.
+- Session admin-split-controller-9 (dwqaap) took over from admin-split-controller-8 (0igde9) on 2026-12-17, by its hand-off. A Claude session controls; Codex workers do the heavy building.
 
 ## Done
 
@@ -40,7 +40,7 @@ admin pages may be deleted.
 
 ## Next steps
 
-1. The watch over the UX team's page runs from the admin repo's copy of its skill.
+1. The watch over the UX team's page is paused at Manish's word since 2026-12-14; when he resumes it, it starts from the admin repo's copy of its skill.
 2. The interview about the admin pages, then a ten-minute walk with Manish.
 3. From 2026-12-24, after a quiet week, the old code leaves the core.
 
