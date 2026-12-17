@@ -4,12 +4,12 @@ goal: The admin parts of Learn Like Magic live in their own repo, so the core re
 state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: 6rn7m0
-repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main, manishjain-py/learnlikemagic-content-lab@main
-last_commit: 76888697c
+repos: manishjain-py/learnlikemagic@feat/factory-folder-movable, manishjain-py/learnlikemagic-admin@feat/content-readers, manishjain-py/learnlikemagic-content-lab@feat/content-server-copy
+last_commit: 9658e0bf3
 pr: https://github.com/manishjain-py/learnlikemagic/pull/912
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-17T20:04:04Z
+updated: 2026-12-17T20:58:03Z
 next: App pull request 912 (the content server's folder becomes movable) is tested and merged, then the folder is copied into the Content Lab
 ---
 
@@ -45,7 +45,7 @@ admin pages may be deleted.
 1. The watch over the UX team's page is paused at Manish's word since 2026-12-14; when he resumes it, it starts from the admin repo's copy of its skill.
 2. The interview about the admin pages (ready: eleven short questions), then a ten-minute walk with Manish.
 3. From 2026-12-24, after a quiet week, the old code leaves the core.
-4. The content server moves to the Content Lab in seven small steps; the first is app pull request 912.
+4. The content server moves to the Content Lab in seven small steps; the first is app pull request 912, the second the lab's pull request 89 (an unused copy).
 
 ## Blockers and questions for Manish
 
