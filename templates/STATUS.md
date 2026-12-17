@@ -7,6 +7,7 @@ owner_session: abc123
 repos: owner/repo@branch
 last_commit: none
 pr: none
+related: none
 started: YYYY-MM-DD
 updated: YYYY-MM-DDTHH:MM:SSZ
 next: One line on the very next step

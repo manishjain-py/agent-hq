@@ -19,7 +19,7 @@ function fixture(t) {
 test('CLI reads stdin, produces a checkable entry and never changes the original status', t => {
   const dir = fixture(t);
   fs.mkdirSync(path.join(dir, 'scripts'));
-  for (const name of ['conversation.mjs', 'lib.mjs', 'check.mjs']) {
+  for (const name of ['conversation.mjs', 'lib.mjs', 'check.mjs', 'messages.mjs']) {
     fs.copyFileSync(new URL('../scripts/' + name, import.meta.url), path.join(dir, 'scripts', name));
   }
   const result = spawnSync(process.execPath, ['scripts/conversation.mjs', ...args], {

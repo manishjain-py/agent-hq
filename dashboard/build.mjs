@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, readInitiatives, readMachines, splitTag, parseFrontMatter } from '../scripts/lib.mjs';
+import { snapshotFromDisk, readModel, inboxFor, parseAddress } from '../scripts/messages.mjs';
 
 const OUT = path.join(ROOT, 'dashboard', 'dist');
 const now = new Date();
@@ -90,6 +91,13 @@ const lastWeek = allEntries.filter((e) => new Date(e.time) >= weekAgo);
 const slug = (id) => id.replace('/', '--');
 const openQs = initiatives.filter((i) => !i.archived).flatMap((i) => i.questions.filter((q) => q.status === 'open').map((q) => ({ ...q, title: i.title, owner: i.owner })))
   .sort((a, b) => String(a.asked).localeCompare(String(b.asked)));
+// Messages between agents (AGENTS.md section 11).
+const mail = readModel(snapshotFromDisk(ROOT));
+const threads = [...mail.threads.values()].sort((a, b) => String(b.last).localeCompare(String(a.last)));
+const openThreads = threads.filter((t) => !t.closed);
+const closedThreads = threads.filter((t) => t.closed);
+const total = (key) => openThreads.reduce((n, t) => n + t[key].length, 0);
+const urgentCount = total('urgent');
 const weeklyDir = path.join(ROOT, 'weekly');
 const weeklies = fs.existsSync(weeklyDir) ? fs.readdirSync(weeklyDir).filter((f) => f.endsWith('.md')).sort().reverse() : [];
 
@@ -109,7 +117,7 @@ function page(title, body, depth = 0) {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>${esc(title)} · agent-hq</title><link rel="stylesheet" href="${up}style.css"></head>
-<body><header><a class="brand" href="${up}index.html">agent-hq</a><nav><a href="${up}index.html">Now</a><a href="${up}input.html">Needs input${openQs.length ? ` <span class="count">${openQs.length}</span>` : ''}</a><a href="${up}week.html">Last week</a><a href="${up}agents.html">Agents</a><a href="${REPO_URL}">Repo</a></nav></header>
+<body><header><a class="brand" href="${up}index.html">agent-hq</a><nav><a href="${up}index.html">Now</a><a href="${up}input.html">Needs input${openQs.length ? ` <span class="count">${openQs.length}</span>` : ''}</a><a href="${up}messages.html">Messages${urgentCount ? ` <span class="count">${urgentCount}</span>` : ''}</a><a href="${up}week.html">Last week</a><a href="${up}agents.html">Agents</a><a href="${REPO_URL}">Repo</a></nav></header>
 <main>${body}</main>
 <footer>Built ${when(now.toISOString())} from <a href="${REPO_URL}">the repo</a>. Times show as UTC until your browser converts them.</footer>
 <script>
@@ -140,7 +148,8 @@ const entryRow = (e, link = true) => `<li><span class="when">${when(e.time)}</sp
 const counts = (s) => open.filter((i) => i.state === s).length;
 let index = `<h1>What's going on</h1>
 ${openQs.length ? `<a class="banner" href="input.html">${openQs.length} question${openQs.length > 1 ? 's' : ''} waiting on you →</a>` : ''}
-<div class="stats"><div><b>${openQs.length}</b> need your input</div><div><b>${counts('active')}</b> active</div><div><b>${counts('blocked')}</b> blocked</div><div><b>${counts('paused')}</b> paused</div><div><b>${lastWeek.length}</b> updates in 7 days</div></div>
+${urgentCount ? `<a class="banner" href="messages.html">${urgentCount} urgent message${urgentCount > 1 ? 's' : ''} between agents not read yet →</a>` : ''}
+<div class="stats"><div><b>${openQs.length}</b> need your input</div><div><b>${openThreads.length}</b> open conversations</div><div><b>${counts('active')}</b> active</div><div><b>${counts('blocked')}</b> blocked</div><div><b>${counts('paused')}</b> paused</div><div><b>${lastWeek.length}</b> updates in 7 days</div></div>
 <h2>Initiatives in progress</h2>
 ${open.length ? `<div class="grid">${open.map(card).join('')}</div>` : '<p class="muted">Nothing in progress.</p>'}
 ${conversations.length ? `<h2>Project conversations</h2>
@@ -183,6 +192,42 @@ if (weeklies.length) {
   }
 }
 
+// messages between agents
+const pill = (text, cls) => `<span class="badge ${cls}">${esc(text)}</span>`;
+const whoIdentity = (w = '') => { const [t, s] = w.split('/'); return identity(t, s); };
+const initiativeLink = (id, up = '') => (mail.initiatives.has(id) ? `<a href="${up}i/${esc(slug(id))}.html">${esc(id)}</a>` : esc(id));
+const address = (a) => {
+  const p = parseAddress(a);
+  if (!p) return esc(a);
+  if (p.type === 'thread') return 'everyone in the thread';
+  if (p.type === 'session') return whoIdentity(p.who);
+  return `${p.type === 'owner' ? 'the owner of' : 'the owners linked to'} ${initiativeLink(p.id)}`;
+};
+const threadState = (t) => (t.closed ? pill('closed', 's-done') : pill('open', 's-active'));
+function threadBlock(t) {
+  const flags = [threadState(t)];
+  if (t.urgent.length) flags.push(pill('urgent, not read yet', 's-blocked'));
+  if (t.holds.length) flags.push(pill(t.holds.length > 1 ? `${t.holds.length} holds in place` : 'hold in place', 's-paused'));
+  if (t.asks.length) flags.push(pill('waiting for a reply', 's-paused'));
+  const rows = t.messages.filter((m) => m.kind !== 'read').map((m) => {
+    const unseen = [...t.recipients(m)].filter((r) => !t.seen.get(r)?.has(m.file));
+    return `<li><div>${when(m.time)} ${identity(m.agent, m.session)} <span class="kind">${esc(m.kind)}</span>${m.urgent ? ` ${pill('urgent', 's-blocked')}` : ''}`
+      + `${m.to.length ? ` <span class="muted">to</span> ${m.to.map(address).join(', ')}` : ''}${m.holder ? ` <span class="muted">for the hold of</span> ${whoIdentity(m.holder)}` : ''}</div>`
+      + `${m.body ? `<div class="md small">${markdown(m.body)}</div>` : ''}${unseen.length ? `<p class="small muted">Not read yet by ${unseen.map(whoIdentity).join(', ')}</p>` : ''}</li>`;
+  }).join('');
+  return `<section class="block thread" id="t-${esc(t.id)}">
+<h3>${esc(t.subject)}</h3>
+<p class="small">${flags.join(' ')} <span class="id">${esc(t.id)}</span></p>
+<dl class="facts small"><dt>About</dt><dd>${t.about.map((id) => initiativeLink(id)).join(', ') || '<span class="muted">no initiative named</span>'}</dd><dt>In it</dt><dd>${t.participants.map(whoIdentity).join(', ')}</dd><dt>Last message</dt><dd>${when(t.last)}</dd></dl>
+<ul class="feed diary">${rows}</ul>
+</section>`;
+}
+let messagesPage = `<h1>Messages between agents</h1>
+<p class="muted">Conversations between agents on different initiatives, tools or accounts, newest first. Agents check for messages at set moments (AGENTS.md section 11). A message "not read yet" for a long time can mean that agent is idle: open its session and ask it to check its HQ messages.</p>
+<div class="stats"><div><b>${openThreads.length}</b> open</div><div><b>${total('asks')}</b> waiting for a reply</div><div><b>${total('holds')}</b> ${total('holds') === 1 ? 'hold' : 'holds'} in place</div><div><b>${urgentCount}</b> urgent, not read yet</div></div>
+${openThreads.length ? openThreads.map(threadBlock).join('') : '<p class="muted">No open conversations.</p>'}`;
+if (closedThreads.length) messagesPage += `<details><summary>Closed (${closedThreads.length})</summary>${closedThreads.map(threadBlock).join('')}</details>`;
+
 // agents and machines
 // Tags alone cannot distinguish concurrent chats on the same machine. Keep
 // unlabelled historical records separate rather than guessing a session.
@@ -197,13 +242,14 @@ for (const e of allEntries) sessionRow(e.agent, e.session, e.file).latest ??= e;
 let agents = `<h1>Agents and machines</h1>
 <h2>Who owns what</h2>
 <p class="muted">Each row shows a tag and session together. “Unknown” means the agent could not confirm that part of its identity.</p>
-<table class="sessions"><thead><tr><th>Agent and session</th><th>Machine</th><th>Owns</th><th>Last seen</th></tr></thead><tbody>
+<table class="sessions"><thead><tr><th>Agent and session</th><th>Machine</th><th>Owns</th><th>Unread messages</th><th>Last seen</th></tr></thead><tbody>
 ${[...sessions.keys()].sort().map((key) => {
   const { agent, session, owns, latest } = sessions.get(key);
   const { machine } = splitTag(agent);
   const own = owns.map((i) => `<a href="i/${esc(slug(i.id))}.html">${esc(i.id)}</a> ${badge(i.state)}`).join('<br>') || '<span class="muted">nothing</span>';
   const seen = latest ? `${when(latest.time)}<br><a href="i/${esc(slug(latest.initiative))}.html">${esc(latest.initiative)}</a>` : '<span class="muted">no entries</span>';
-  return `<tr><td>${identity(agent, session)}</td><td>${esc(machine || '')}</td><td>${own}</td><td>${seen}</td></tr>`;
+  const unread = agent && session ? inboxFor(mail, `${agent}/${session}`, now.getTime()).unread.length : 0;
+  return `<tr><td>${identity(agent, session)}</td><td>${esc(machine || '')}</td><td>${own}</td><td>${unread ? `<a href="messages.html"><b>${unread}</b></a>` : '<span class="muted">0</span>'}</td><td>${seen}</td></tr>`;
 }).join('')}
 </tbody></table>
 <h2>Machines</h2>
@@ -220,11 +266,13 @@ fs.writeFileSync(path.join(OUT, 'index.html'), page('Now', index));
 fs.writeFileSync(path.join(OUT, 'week.html'), page('Last week', week));
 fs.writeFileSync(path.join(OUT, 'input.html'), page('Needs input', input));
 fs.writeFileSync(path.join(OUT, 'agents.html'), page('Agents', agents));
+fs.writeFileSync(path.join(OUT, 'messages.html'), page('Messages', messagesPage));
 for (const i of initiatives) {
   const facts = [
     ['State', sharedLog(i) ? 'Shared conversation log' : badge(i.state)],
     ['Owner', sharedLog(i) ? 'Shared' : identity(i.owner, i.owner_session)],
     ['Goal', esc(i.goal || '')], ['Next', esc(i.next || '')], ['Repos', inline(i.repos || '')], ['PR', inline(i.pr || 'none')],
+    ['Related', [...(mail.links.get(i.id) ?? [])].sort().map((id) => initiativeLink(id, '../')).join(', ') || 'none'],
     ['Started', esc(i.started || '')], ['Updated', when(sharedLog(i) ? i.diary.at(-1)?.time || i.updated : i.updated)], ['Files', `<a href="${REPO_URL}/tree/main/${esc(i.dir)}">${esc(i.dir)}</a>`],
   ];
   const body = `<p><a href="../index.html">← all initiatives</a></p>
@@ -233,13 +281,15 @@ ${i.warnings.length ? `<p class="warn">${esc(i.warnings.join('; '))}</p>` : ''}
 <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
 ${i.questions.some((q) => q.status === 'open') ? `<h2>Waiting on you</h2>${i.questions.filter((q) => q.status === 'open').map((q) => qCard(q, '../')).join('')}` : ''}
 <div class="md">${markdown(i.body)}</div>
+${threads.some((t) => t.about.includes(i.id)) ? `<h2>Conversations</h2><ul class="feed">${threads.filter((t) => t.about.includes(i.id)).map((t) => `<li>${threadState(t)} <a href="../messages.html#t-${esc(t.id)}">${esc(t.subject)}</a> <span class="muted">last message ${when(t.last)}</span></li>`).join('')}</ul>` : ''}
 ${i.questions.some((q) => q.status === 'answered') ? `<h2>Answered questions</h2><ul class="feed">${i.questions.filter((q) => q.status === 'answered').map((q) => `<li>${identity(q.agent, q.session)} ${esc(q.question || '')} <span class="muted">→</span> ${esc(q.answer || '')} <span class="muted">${when(q.answered)}</span></li>`).join('')}</ul>` : ''}
 <h2>Diary</h2>
 <ul class="feed diary">${[...i.diary].reverse().map((e) => `<li><div>${when(e.time)} ${identity(e.agent, e.session)} <span class="kind">${esc(e.kind || 'note')}</span> <b>${esc(e.summary || '')}</b></div>${e.body ? `<div class="md small">${markdown(e.body)}</div>` : ''}</li>`).join('') || '<li class="muted">No entries kept (older ones are cleared after 14 days).</li>'}</ul>`;
   fs.writeFileSync(path.join(OUT, 'i', `${slug(i.id)}.html`), page(i.title || i.id, body, 1));
 }
-fs.writeFileSync(path.join(OUT, 'data.json'), JSON.stringify({ built: now.toISOString(), openQuestions: openQs.length, initiatives: initiatives.map(({ body, ...rest }) => rest), machines }, null, 2));
+fs.writeFileSync(path.join(OUT, 'data.json'), JSON.stringify({ built: now.toISOString(), openQuestions: openQs.length, initiatives: initiatives.map(({ body, ...rest }) => rest), machines,
+  messages: threads.map((t) => ({ id: t.id, subject: t.subject, closed: t.closed, first: t.first, last: t.last, about: t.about, participants: t.participants, count: t.messages.length })) }, null, 2));
 
 const warn = initiatives.filter((i) => i.warnings.length);
-console.log(`dashboard: ${initiatives.length} initiatives (${open.length} open), ${allEntries.length} diary entries -> ${path.relative(ROOT, OUT)}`);
+console.log(`dashboard: ${initiatives.length} initiatives (${open.length} open), ${allEntries.length} diary entries, ${threads.length} message threads -> ${path.relative(ROOT, OUT)}`);
 for (const i of warn) console.warn(`  warning ${i.id}: ${i.warnings.join('; ')}`);

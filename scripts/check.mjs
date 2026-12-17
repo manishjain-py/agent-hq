@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, readInitiatives, readMachines, fileTime, projectName } from './lib.mjs';
+import { readModel, snapshotFromDisk, checkMessages, list, ID } from './messages.mjs';
 
 const errors = [];
 const STATES = ['active', 'paused', 'blocked', 'done'];
@@ -51,6 +52,27 @@ for (const i of readInitiatives()) {
   }
 }
 for (const m of readMachines()) if (!/^[a-z0-9]+$/.test(m.name)) errors.push(`machines/${m.name}.md: name should be letters and digits only`);
+
+// Messages between agents (AGENTS.md section 11) and links between initiatives.
+const ids = new Set(readInitiatives().map((i) => i.id));
+for (const i of readInitiatives()) {
+  for (const r of list(i.related)) {
+    if (!ID.test(r) || !ids.has(r)) errors.push(`${i.dir}/STATUS.md: related names "${r}", which is not an initiative`);
+    else if (r === i.id) errors.push(`${i.dir}/STATUS.md: related names the initiative itself`);
+  }
+}
+const messagesDir = path.join(ROOT, 'messages');
+if (fs.existsSync(messagesDir)) {
+  for (const t of fs.readdirSync(messagesDir)) {
+    const tp = path.join(messagesDir, t);
+    if (t.startsWith('.')) continue;
+    if (!fs.lstatSync(tp).isDirectory()) { errors.push(`messages/${t}: put each message in a thread folder`); continue; }
+    for (const f of fs.readdirSync(tp)) {
+      if (!f.endsWith('.md') || !fs.lstatSync(path.join(tp, f)).isFile()) errors.push(`messages/${t}/${f}: only message files (.md) belong in a thread folder`);
+    }
+  }
+}
+errors.push(...checkMessages(readModel(snapshotFromDisk(ROOT))));
 
 // A rough scan for secrets and email addresses in everything tracked as text.
 function walk(dir) {

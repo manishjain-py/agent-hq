@@ -4,9 +4,11 @@
 // 2. Moves initiatives with state: done into archive/.
 // 3. Deletes diary entries older than 14 days.
 // 4. Deletes answered questions older than 14 days (open ones stay).
+// 5. Deletes conversations in messages/ closed more than 14 days ago (open ones stay).
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, readInitiatives, isoWeek, weekStart, splitTag } from './lib.mjs';
+import { readModel, snapshotFromDisk } from './messages.mjs';
 
 const args = process.argv.slice(2);
 const dry = args.includes('--dry-run');
@@ -66,6 +68,15 @@ for (const a of agents) {
 }
 lines.push('');
 
+lines.push('## Conversations between agents', '');
+const weekThreads = [...readModel(snapshotFromDisk(ROOT)).threads.values()]
+  .map((t) => ({ t, n: t.messages.filter((m) => m.kind !== 'read' && inWeek(m.time)).length })).filter((x) => x.n);
+if (!weekThreads.length) lines.push('- None.');
+for (const { t, n } of weekThreads) {
+  lines.push(`- ${t.id}: ${t.subject} (${n} message${n > 1 ? 's' : ''} this week, ${t.closed ? 'closed' : 'open'}, ${t.participants.length} sessions)`);
+}
+lines.push('');
+
 const weeklyFile = path.join(ROOT, 'weekly', `${label}.md`);
 log('write', path.relative(ROOT, weeklyFile));
 if (!dry) {
@@ -108,5 +119,15 @@ for (const i of readInitiatives()) {
     log('delete', q.file);
     if (!dry) fs.unlinkSync(path.join(ROOT, q.file));
   }
+}
+
+// ---------- 5. delete conversations closed more than 14 days ago ----------
+for (const t of readModel(snapshotFromDisk(ROOT)).threads.values()) {
+  const last = new Date(t.last);
+  if (!t.closed || Number.isNaN(last.getTime()) || last >= cutoff) continue;
+  const dir = path.join(ROOT, 'messages', t.id);
+  if (!fs.lstatSync(dir).isDirectory()) continue;
+  log('delete', path.relative(ROOT, dir));
+  if (!dry) fs.rmSync(dir, { recursive: true, force: true });
 }
 log('done');

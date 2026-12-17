@@ -67,3 +67,6 @@ blockquote { border-left: 3px solid var(--line); margin: 0; padding-left: 1rem; 
   .sessions th, .sessions td { padding: .4rem .25rem; }
   .sessions .session { white-space: normal; }
 }
+.thread h3 { margin: .6rem 0 .2rem; }
+.thread .facts { margin: .4rem 0 .6rem; }
+p.small { font-size: .85rem; margin: .2rem 0; }

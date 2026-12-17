@@ -13,7 +13,7 @@ const stamp = time.replaceAll(':', '');
 function fixture(t) {
   const dir = fs.mkdtempSync(path.join(ROOT, 'tests', 'session-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
-  for (const f of ['scripts/check.mjs', 'scripts/lib.mjs', 'dashboard/build.mjs', 'dashboard/style.css']) {
+  for (const f of ['scripts/check.mjs', 'scripts/lib.mjs', 'scripts/messages.mjs', 'dashboard/build.mjs', 'dashboard/style.css']) {
     fs.mkdirSync(path.dirname(path.join(dir, f)), { recursive: true });
     fs.copyFileSync(path.join(ROOT, f), path.join(dir, f));
   }
