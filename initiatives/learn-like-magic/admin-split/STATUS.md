@@ -5,11 +5,11 @@ state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: 6xyv48
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main
-last_commit: 292988c5a
+last_commit: ef2483916
 pr: https://github.com/manishjain-py/learnlikemagic/pull/910
 started: 2026-12-17
-updated: 2026-12-17T10:49:01Z
-next: The first release of the admin website from its own repo, then the admin server; the clean-up (910) merges when its checks end
+updated: 2026-12-17T13:00:30Z
+next: The tables move into their three rooms, then the three team tools switch to the admin server one at a time
 ---
 
 # Admin split
@@ -27,8 +27,8 @@ admin pages may be deleted.
 - The design and the plan were attacked by four independent readers and improved; both are in the product repo.
 - The safety package is live since 2026-12-17 08:02 UTC: nothing important can be deleted by one wrong command any more.
 - The second pull request (908) is live since 2026-12-17 10:43 UTC: the student site is released alone, the database knows its three rooms.
-- The clean-up (910) is in its full checks.
-- The new private admin repo holds the website with its release, the small server and the three team tools; every switch is off.
+- The clean-up (910) is live since 2026-12-17 12:56 UTC: only unused code went, no data.
+- The admin website is released from its own repo since 2026-12-17 11:00 UTC. The small admin server runs since 11:38 UTC; no tool is switched to it yet.
 - Two more packages are built and reviewed: the team skills move to the admin repo, and each repo looks after its own tables.
 - Session admin-split-controller-6 (6xyv48) took over from admin-split-controller-5 (oefqo9) on 2026-12-17, by its hand-off. A Claude session controls; Codex workers do the heavy building.
 
@@ -39,9 +39,9 @@ admin pages may be deleted.
 
 ## Next steps
 
-1. The clean-up merges when its checks end.
-2. The admin website's first release from its own repo, then the server.
-3. The team tools switch over one at a time; then the tables move into their rooms.
+1. The tables move into their rooms.
+2. The three team tools switch to the admin server, one at a time.
+3. Each repo looks after its own tables; then the team skills move.
 
 ## Blockers and questions for Manish
 
