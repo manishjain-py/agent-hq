@@ -5,12 +5,12 @@ state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: hdusqt
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main, manishjain-py/learnlikemagic-content-lab@main
-last_commit: 14950d177
-pr: https://github.com/manishjain-py/learnlikemagic/pull/911
+last_commit: 76888697c
+pr: https://github.com/manishjain-py/learnlikemagic/pull/912
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-17T19:03:45Z
-next: Two builds are reviewed and merged (the admin repo stands without the old copies; the content server's folder becomes movable), then the copy in the Content Lab
+updated: 2026-12-17T20:03:09Z
+next: App pull request 912 (the content server's folder becomes movable) is tested and merged, then the folder is copied into the Content Lab
 ---
 
 # Admin split
@@ -32,6 +32,7 @@ admin pages may be deleted.
 - The admin website is released from its own repo since 2026-12-17 11:00 UTC. The small admin server runs since 11:38 UTC. All three team tools run on it: UX feedback since 13:51 UTC, usage since 14:50 UTC, teacher feedback since 15:40 UTC.
 - The tables stand in their three rooms since 2026-12-17 13:08 UTC.
 - Each repo looks after its own tables since 2026-12-17 17:25 UTC (pull request 911). The team skills stand in the admin repo since 17:52 UTC; no Mac uses them from there yet.
+- The admin repo needs nothing of the old copies since 2026-12-17 19:45 UTC. A check opens every admin page after a release.
 - Session admin-split-controller-10 (hdusqt) took over from admin-split-controller-9 (dwqaap) on 2026-12-17, by its hand-off. A Claude session controls; Codex workers do the heavy building.
 
 ## Done
@@ -44,7 +45,7 @@ admin pages may be deleted.
 1. The watch over the UX team's page is paused at Manish's word since 2026-12-14; when he resumes it, it starts from the admin repo's copy of its skill.
 2. The interview about the admin pages (ready: eleven short questions), then a ten-minute walk with Manish.
 3. From 2026-12-24, after a quiet week, the old code leaves the core.
-4. The content server moves to the Content Lab in seven small steps; the first is being built.
+4. The content server moves to the Content Lab in seven small steps; the first is app pull request 912.
 
 ## Blockers and questions for Manish
 
