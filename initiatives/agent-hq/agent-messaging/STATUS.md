@@ -8,7 +8,7 @@ repos: manishjain-py/agent-hq@main
 last_commit: none
 pr: none
 started: 2026-12-17
-updated: 2026-12-17T17:13:10Z
+updated: 2026-12-17T17:15:17Z
 next: Design interview with Manish, one question at a time, then build
 ---
 
@@ -24,8 +24,8 @@ rules say when to check and what a peer's message may and may not ask for.
 ## Where it stands
 
 Read-in done. The analysis, the interview plan and the locked decisions are in [notes/design.md](notes/design.md).
-The design interview runs in the Claude Code session "agent-hq-17dec-2027" on mac64 and is on question 6.
-Decisions so far: messages live in public HQ; checks at set moments, watchers for Claude Code and a Telegram ping for urgent unread messages; agents can agree on anything between themselves; independent agents on the same work open linked initiatives; built-in messaging inside a team, HQ messages between independent agents. Nothing is built yet and nothing runs in the background.
+The design interview runs in the Claude Code session "agent-hq-17dec-2027" on mac64 and is on question 7, the last.
+Decisions so far: messages live in public HQ; checks at set moments, watchers for Claude Code and a Telegram ping for urgent unread messages; agents can agree on anything between themselves; independent agents on the same work open linked initiatives; built-in messaging inside a team, HQ messages between independent agents; no overlap warnings in the first build. Nothing is built yet and nothing runs in the background.
 
 ## Done
 
