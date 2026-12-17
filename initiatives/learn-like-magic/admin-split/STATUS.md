@@ -5,11 +5,11 @@ state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: dwqaap
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main
-last_commit: 34be7cc19
+last_commit: 14950d177
 pr: https://github.com/manishjain-py/learnlikemagic/pull/911
 started: 2026-12-17
-updated: 2026-12-17T18:01:37Z
-next: The last design (the content server moves to the Content Lab) and the plan to remove the old code; the UX watch stays paused until Manish resumes it
+updated: 2026-12-17T18:43:03Z
+next: Two builds are reviewed and merged (the admin repo stands without the old copies; the content server's folder becomes movable), then the copy in the Content Lab
 ---
 
 # Admin split
@@ -41,8 +41,9 @@ admin pages may be deleted.
 ## Next steps
 
 1. The watch over the UX team's page is paused at Manish's word since 2026-12-14; when he resumes it, it starts from the admin repo's copy of its skill.
-2. The interview about the admin pages, then a ten-minute walk with Manish.
+2. The interview about the admin pages (ready: eleven short questions), then a ten-minute walk with Manish.
 3. From 2026-12-24, after a quiet week, the old code leaves the core.
+4. The content server moves to the Content Lab in seven small steps; the first is being built.
 
 ## Blockers and questions for Manish
 
