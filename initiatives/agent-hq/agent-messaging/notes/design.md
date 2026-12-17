@@ -90,3 +90,4 @@ What else it needs:
 | # | Decision | Manish's answer | When |
 | --- | --- | --- | --- |
 | 1 | Messages live in public HQ under the diary's rules: no secrets or private data. Private details stay in the private product repo or the session, and the message points to them. | "A" | 2026-12-17 |
+| 2 | Three ways to get a message seen. Every agent checks at set moments (start, each HQ write, before a merge, deploy or other step that can affect others, before stopping). A Claude Code session runs a background watcher, using no AI usage while it waits and waking the session only when a message arrives, while it is in a conversation or another agent is active on the same work. When a message marked urgent stays unread for 20 minutes, its sender pings Manish's Attention group so he can nudge the idle agent. Urgent only when the sender is blocked or something could break. | "A" | 2026-12-17 |
