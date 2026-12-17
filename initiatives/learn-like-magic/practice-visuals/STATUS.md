@@ -4,12 +4,12 @@ goal: Every new chapter run makes Easy practice without pictures, on all three a
 state: active
 owner: code-manishjainpy-mac48
 owner_session: czfxyr
-repos: manishjain-py/learnlikemagic@feat/practice-visuals-closeout, manishjain-py/learnlikemagic-content-lab@feat/practice-visuals-closeout-lab
-last_commit: 815d9ee18
-pr: https://github.com/manishjain-py/learnlikemagic/pull/895
+repos: manishjain-py/learnlikemagic-content-lab@feat/practice-visuals-closeout-lab, manishjain-py/learnlikemagic@main
+last_commit: 4bff5532
+pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/83
 started: 2026-12-11
-updated: 2026-12-17T04:45:48Z
-next: practice-visuals-controller-22 runs the close-out (app PR 895, lab PR 83) and the iPhone 1.6.3 release records
+updated: 2026-12-17T06:19:41Z
+next: Lab PR 83 pushed about 07:48 UTC, reviewed and merged; then the iPhone 1.6.3 release records and the cleanup
 ---
 
 # Easy practice, round two (practice visuals)
@@ -51,10 +51,9 @@ the close-out, the release records, the cleanup.
 
 ## Next steps
 
-1. The close-out: PR 895 is pushed (815d9ee18, 04:45 UTC): main merged in, the Maths verdict and new parked entries added,
-   the tracker folder deleted, the full gate PASSED on bc3246417 (88.23), two old review points fixed in the docs. Next:
-   its review (round five), CI, merge. Lab PR 83 is ready locally (lab main merged, decision 13 closed) and is pushed in a later
-   review turn, then merged, then the lab folder move.
+1. The close-out: app PR 895 MERGED at 06:17 UTC (ab96c9bb4; full gate passed, CI green; the tracker folder is gone
+   from main as planned). Lab PR 83 is ready locally and pushes in its review turn at about 07:48 UTC, then review, merge
+   and the lab folder move.
 2. When Apple publishes 1.6.3: one post on the UX feedback PR, one records PR.
 3. The cleanup, then state: done.
 
