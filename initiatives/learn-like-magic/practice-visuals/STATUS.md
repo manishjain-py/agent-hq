@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-content-l
 last_commit: ab96c9bb4
 pr: none
 started: 2026-12-11
-updated: 2026-12-17T09:33:34Z
+updated: 2026-12-17T11:28:29Z
 next: The iPhone 1.6.3 records PR (docs only) pushes about 10:41 UTC and merges; then the last cleanup and state: done
 ---
 
@@ -61,7 +61,7 @@ The chapter's search words ran fresh at 23:47 UTC on 2026-12-16 (nothing to make
 
 ## Blockers and questions for Manish
 
-- Open: does he hear "CUBS" in card 143's clip (keep it) or not (re-take it, freezing that card's moving picture)?
+- None open. Card 143's CUBS clip: Manish answered "keep" (2026-12-17 11:27 UTC); the parked entry says so.
   Clips in the Attention group; answer in the practice-visuals controller's window. Nothing else waits on it.
 - The login switch question belongs to the Telugu build's controller.
 
