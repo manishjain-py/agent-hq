@@ -5,11 +5,11 @@ state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: oefqo9
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main
-last_commit: 4cc756d7a
-pr: https://github.com/manishjain-py/learnlikemagic/pull/908
+last_commit: 292988c5a
+pr: https://github.com/manishjain-py/learnlikemagic/pull/910
 started: 2026-12-17
-updated: 2026-12-17T10:06:34Z
-next: Finish the second pull request (908), then the admin repo's first merges and releases
+updated: 2026-12-17T10:48:01Z
+next: The first release of the admin website from its own repo, then the admin server; the clean-up (910) merges when its checks end
 ---
 
 # Admin split
@@ -26,9 +26,10 @@ admin pages may be deleted.
 - The interview is finished: 12 decisions and 14 accepted calls, with full authority to build without waiting.
 - The design and the plan were attacked by four independent readers and improved; both are in the product repo.
 - The safety package is live since 2026-12-17 08:02 UTC: nothing important can be deleted by one wrong command any more.
-- The second pull request (908) is open; its full checks run.
-- The new private admin repo exists; its first pull request is green. The website's release, the admin server and three team tools are built.
-- Background workers finish the clean-up and prepare the database for its three rooms.
+- The second pull request (908) is live since 2026-12-17 10:43 UTC: the student site is released alone, the database knows its three rooms.
+- The clean-up (910) is in its full checks.
+- The new private admin repo holds the website with its release, the small server and the three team tools; every switch is off.
+- Two more packages are built and reviewed: the team skills move to the admin repo, and each repo looks after its own tables.
 - Session admin-split-controller-5 (oefqo9) took over from admin-split-controller-4 (wqca7o) on 2026-12-17, on Manish's
   launch instruction. A Claude session controls; Codex workers do the heavy building.
 
@@ -39,9 +40,9 @@ admin pages may be deleted.
 
 ## Next steps
 
-1. The second pull request: reviews, checks, merge between chapter runs.
-2. The admin repo's first merges, then its website release and its server.
-3. The team tools switch over one at a time; then the clean-up of unused parts.
+1. The clean-up merges when its checks end.
+2. The admin website's first release from its own repo, then the server.
+3. The team tools switch over one at a time; then the tables move into their rooms.
 
 ## Blockers and questions for Manish
 
