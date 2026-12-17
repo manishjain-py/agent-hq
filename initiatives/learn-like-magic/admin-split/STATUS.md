@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic@main
 last_commit: 7ce4aa1a3
 pr: none
 started: 2026-12-17
-updated: 2026-12-17T04:08:29Z
-next: Finish the read-only research, then interview Manish one question at a time
+updated: 2026-12-17T04:28:51Z
+next: Waiting for Manish: Admin split, question 1: what should leave the core repo?
 ---
 
 # Admin split
