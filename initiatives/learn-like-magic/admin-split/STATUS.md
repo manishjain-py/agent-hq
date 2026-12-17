@@ -5,11 +5,11 @@ state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: 0igde9
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main
-last_commit: 07326e9a7
+last_commit: 34be7cc19
 pr: https://github.com/manishjain-py/learnlikemagic/pull/911
 started: 2026-12-17
-updated: 2026-12-17T15:46:17Z
-next: Pull request 911 merges after its final tests, then the team skills move to the admin repo
+updated: 2026-12-17T17:59:55Z
+next: The watch over the UX team's page moves to the admin repo's copy of its skill, then the interview about the admin pages
 ---
 
 # Admin split
@@ -30,7 +30,7 @@ admin pages may be deleted.
 - The clean-up (910) is live since 2026-12-17 12:56 UTC: only unused code went, no data.
 - The admin website is released from its own repo since 2026-12-17 11:00 UTC. The small admin server runs since 11:38 UTC. All three team tools run on it: UX feedback since 13:51 UTC, usage since 14:50 UTC, teacher feedback since 15:40 UTC.
 - The tables stand in their three rooms since 2026-12-17 13:08 UTC.
-- Two more packages are built and reviewed: the team skills move to the admin repo, and each repo looks after its own tables.
+- Each repo looks after its own tables since 2026-12-17 17:25 UTC (pull request 911). The team skills stand in the admin repo since 17:52 UTC; no Mac uses them from there yet.
 - Session admin-split-controller-8 (0igde9) took over from admin-split-controller-7 (3x9pmq) on 2026-12-17, by its hand-off. A Claude session controls; Codex workers do the heavy building.
 
 ## Done
@@ -40,9 +40,9 @@ admin pages may be deleted.
 
 ## Next steps
 
-1. Pull request 911 merges after its final tests, with a backup right before: each repo looks after its own tables.
-2. The team skills move to the admin repo.
-3. The interview about the admin pages, then the old code leaves the core.
+1. The watch over the UX team's page runs from the admin repo's copy of its skill.
+2. The interview about the admin pages, then a ten-minute walk with Manish.
+3. From 2026-12-24, after a quiet week, the old code leaves the core.
 
 ## Blockers and questions for Manish
 
