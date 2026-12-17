@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic@main
 last_commit: 7ce4aa1a3
 pr: none
 started: 2026-12-17
-updated: 2026-12-17T04:58:35Z
-next: Waiting for Manish: Admin split, question 11: when does the work start, and what pauses meanwhile?
+updated: 2026-12-17T05:03:41Z
+next: Waiting for Manish: Admin split, question 12: is anything wrong in the list of assumptions?
 ---
 
 # Admin split
