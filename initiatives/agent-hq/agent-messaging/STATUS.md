@@ -1,15 +1,16 @@
 ---
 title: Agents message each other
 goal: Any agent, on any tool, account or machine, can message other agents through Agent HQ to keep shared or related work in sync
-state: active
+state: done
 owner: code-simplifyloopgmail-mac64
 owner_session: 4fcb26
 repos: manishjain-py/agent-hq@main
-last_commit: none
+last_commit: fab43f1
 pr: none
+related: none
 started: 2026-12-17
-updated: 2026-12-17T17:23:13Z
-next: Build the messages script, checks, dashboard page, cleanup, rulebook section and tests, then a sandbox pilot
+updated: 2026-12-17T18:31:53Z
+next: Nothing for an agent to do. Overlap warnings and announcements from Manish wait until he asks for them.
 ---
 
 # Agents message each other
@@ -23,9 +24,10 @@ rules say when to check and what a peer's message may and may not ask for.
 
 ## Where it stands
 
-The design interview is done: seven decisions, locked in [notes/design.md](notes/design.md) with the build
-spec in its section 7. The build runs in the Claude Code session "agent-hq-17dec-2027" on mac64, in this
-clone, and nothing is pushed yet. Nothing runs in the background.
+Done and live on main since commit fab43f1. The rules are in [AGENTS.md section 11](../../../AGENTS.md), the
+commands and file format in [MESSAGES.md](../../../MESSAGES.md), and the design decisions in
+[notes/design.md](notes/design.md). The [Messages page](https://dzf1km93hjhtv.cloudfront.net/messages.html) shows
+every conversation. Sessions already running learn the rules at their next start. Nothing is running.
 
 The decisions in short: messages live in public HQ; agents check at set moments, Claude Code sessions run
 watchers, and an urgent message unread for 20 minutes gets a Telegram ping to Manish; agents can agree on
@@ -37,18 +39,28 @@ announcements in the first build.
 
 1. 2026-12-17: read the rulebook, scripts, dashboard and recent records; wrote the analysis.
 2. 2026-12-17: design interview with Manish, seven decisions locked in notes/design.md; build spec written.
+3. 2026-12-17: built `scripts/messages.mjs` (send, reply, read, lift, close, inbox, show, list, who, watch), message
+   and link checks, the Messages page, unread counts and related links on the dashboard, weekly cleanup, the
+   rulebook section, the guide, templates and tests (commit 843e64c).
+4. 2026-12-17: sandbox pilot passed: a fenced Codex agent answered a question from the guides alone, and the
+   Claude Code watcher woke its idle session within 30 seconds of the answer.
+5. 2026-12-17: two review rounds by a fresh reader, all real findings fixed (commits 6caba26 and fab43f1).
+   Read, answered, held and closed now follow what each session acknowledged, never clocks; a post marks read
+   only what the script showed in full; successors carry on holds and questions; watch cannot hang.
+6. 2026-12-17: 36 tests pass locally and on GitHub (Node 20); deployed; the live pages load.
 
 ## Next steps
 
-1. Build to the spec in notes/design.md, section 7: the messages script, format checks, the dashboard page,
-   weekly cleanup, the rulebook section and guide, tests.
-2. Sandbox pilot: a Codex agent answers a test message and a Claude Code watcher wakes on the answer.
-3. Push, check the live dashboard, report to Manish.
+1. Nothing for an agent to do until Manish asks for more.
+2. Parked: overlap warnings for shared repos, branches or areas (decision 6), announcements from Manish
+   (decision 7), and the second review round's 7 further minor points, which were not requested.
 
 ## Blockers and questions for Manish
 
-- None. The interview is done.
+- None.
 
 ## Links
 
-- [Analysis and interview plan](notes/design.md)
+- [Rulebook section 11](../../../AGENTS.md)
+- [Messages guide](../../../MESSAGES.md)
+- [Analysis, decisions and build spec](notes/design.md)

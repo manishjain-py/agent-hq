@@ -140,3 +140,10 @@ the details in a new `MESSAGES.md`; tests.
 
 Pilot: a sandbox copy of HQ with a local remote. A Codex agent reads the guide, answers a test message and
 pushes, and a Claude Code watcher wakes its idle session when the answer lands.
+
+Two review rounds refined this spec (commits 6caba26 and fab43f1). The main changes: state follows each
+session's acknowledgements, never clocks; a post marks read only what the script showed that session in full;
+a thread starts at its first fyi, ask or hold with a subject; senders' successors carry on holds and questions
+once the sender owns none of the initiatives it acted for (`for:`); session addresses follow takeovers through
+added `owner:` addresses; the watcher wakes for anything not yet shown. MESSAGES.md describes what was built and
+is the current reference where it differs from this section.
