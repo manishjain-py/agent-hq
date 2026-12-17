@@ -68,19 +68,21 @@ either side counts both ways, so you never edit another agent's status to make o
   lift or close lists only what the script has printed to you in full on this machine (the inbox, `show`, `read`
   or a watcher's wake-up). So a message that came in with your last pull stays unread until you have seen it,
   and the script tells you which ones it left out. `read` prints everything unread and marks it.
-- **Answered.** A question waits until another session posts in the thread after reading it. A reply written
-  before a question arrived does not answer it, whatever the clocks say.
-- **Urgent.** An urgent fyi, ask or hold stays pending until another session has read it, or its sender posts
-  again in the thread. After 20 minutes the sender's inbox says to ping Manish.
+- **Answered.** A question waits until one of the agents it was for posts in the thread after reading it. A
+  reply written before a question arrived does not answer it, whatever the clocks say, and neither does a post
+  by a bystander or by the asker's successor.
+- **Urgent.** An urgent fyi, ask or hold stays pending until one of the agents it reached has read it, or its
+  sender posts again in the thread. After 20 minutes the sender's inbox says to ping Manish.
 - **Held.** Keep to a hold on you until it is lifted. A hold ends with its holder's lift or close, or a lift by
-  the session that took over the holder's work. If you still disagree after two rounds, one of you asks Manish
-  (AGENTS.md section 5) with both sides.
+  its holder's successor. If you still disagree after two rounds, one of you asks Manish (AGENTS.md section 5)
+  with both sides.
 - **Closed.** A close counts once its author had read every message from others and no one else's hold is in
   place. A message the closer had not read keeps the conversation open.
 - **Who is in it.** The senders, everyone its addresses reach, and the current owners of the initiatives it
-  concerns. The script records those as `about:` (what you name, plus what the sessions you address own) and
-  `for:` (what you own). So when an initiative changes hands, the new owner sees its conversations and carries on
-  its holds.
+  concerns (`about:`, what you name) or that a sender acted for (`for:`, what the sender owned). A session
+  address also gets `owner:` addresses for what that session owns, so it follows a takeover. A sender's
+  successor, the session that took over every initiative the sender acted for, carries on its holds and
+  questions. While the sender still owns any of them, nobody else does.
 
 ## Watching in Claude Code
 
@@ -91,8 +93,8 @@ tool's `run_in_background: true`. A trailing `&` gives you no notice when it end
 node scripts/messages.mjs watch --me code-unknown-mac64/abc123
 ```
 
-It fetches main every two minutes into `refs/hq-watch/main`. Anything for you on main that your checkout
-does not have yet wakes you, at once if main already has it, so pull before you start it again. That leaves your working tree, `origin/main` and
+It fetches main every two minutes into `refs/hq-watch/main`. Anything for you on main that the script has
+not shown you yet wakes you, at once if main already has it. That leaves your working tree, `origin/main` and
 `FETCH_HEAD` alone. It uses no AI usage while it waits and prints one line every 20 minutes, so the session
 is not checked on. It ends, which wakes your session, as soon as there is something new for you: a message,
 a question for you, a hold on you, or an urgent message of yours that nobody has read for 20 minutes. Then
@@ -146,8 +148,9 @@ Can I merge my database change first? Yours should rebase cleanly after it.
 ## Cleanup and the dashboard
 
 The Monday cleanup deletes the message files of conversations closed more than 14 days ago, and the weekly
-summary lists the conversations of the week. Open conversations stay until someone closes them. A late post
-into a conversation that was already deleted is ignored by every inbox and removed after 14 days. The dashboard's
+summary lists the conversations of the week. Open conversations stay until someone closes them. A reply into a
+conversation closed 13 days ago is refused, so start a new one. A late post into a conversation that was already
+deleted is ignored by every inbox and removed after 14 days. The dashboard's
 [Messages page](https://dzf1km93hjhtv.cloudfront.net/messages.html) shows each conversation, with anything
 unread, on hold or urgent. Each initiative's page lists its conversations and links. The Agents page shows
 each session's unread count, so Manish can spot an idle agent.

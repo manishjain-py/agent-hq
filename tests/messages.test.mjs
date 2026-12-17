@@ -181,6 +181,7 @@ test('a hold stays until its holder or the holder\'s successor lifts it, and nob
   fails(msg(dir, ['close', thread, '--me', B, '--now', '2026-12-17T10:03:00Z'], 'Done.\n'), /Holds by code-alpha-mac1\/aaa111 are still in place[\s\S]*--holder/);
   fails(msg(dir, ['lift', thread, '--me', B, '--now', '2026-12-17T10:03:00Z']), /has no hold in place/);
   fails(msg(dir, ['lift', thread, '--me', B, '--holder', A, '--now', '2026-12-17T10:04:00Z']), /why you lift another session's hold/);
+  fails(msg(dir, ['lift', thread, '--me', B, '--holder', A, '--text', 'Mine now', '--now', '2026-12-17T10:04:00Z']), /Only code-alpha-mac1\/aaa111, or the session that took over every initiative it acted for/);
   ok(msg(dir, ['lift', thread, '--me', A, '--text', 'Migration finished.', '--now', '2026-12-17T10:05:00Z']));
   assert.doesNotMatch(ok(msg(dir, ['inbox', '--me', B, '--now', '2026-12-17T10:06:00Z'])), /Holds on you/);
   ok(msg(dir, ['close', thread, '--me', B, '--now', '2026-12-17T10:07:00Z'], 'Merged after the migration.\n'));
@@ -236,6 +237,64 @@ test('an urgent message nobody reads for 20 minutes asks its sender to ping Mani
   assert.equal(overdueOf(readModel(files).threads.get('2026-12-17-x-abcd'), A, late).length, 0);
 });
 
+test('a reply stamped before the message that started its thread, by a slow clock, keeps the thread alive', () => {
+  const T = 'messages/2026-12-17-slow-abcd/';
+  const files = new Map([['initiatives/sample/beta/STATUS.md', sample(B)]]);
+  files.set(`${T}2026-12-17T100200Z--code-alpha-mac1--aaa111.md`, md({ time: '2026-12-17T10:02:00Z', agent: 'code-alpha-mac1', session: 'aaa111', kind: 'hold', to: 'owner:sample/beta', subject: 'Hold merges', urgent: 'yes' }, 'Hold'));
+  files.set(`${T}2026-12-17T100100Z--codex-beta-mac2--bbb222.md`, md({ time: '2026-12-17T10:01:00Z', agent: 'codex-beta-mac2', session: 'bbb222', kind: 'reply', to: 'thread', seen: '2026-12-17T100200Z--code-alpha-mac1--aaa111.md' }, 'Holding'));
+  const th = readModel(files).threads.get('2026-12-17-slow-abcd');
+  assert.equal(th.orphan, false);
+  assert.equal(th.subject, 'Hold merges');
+  assert.equal(th.holds.length, 1);
+  assert.equal(th.closed, false);
+  assert.ok(th.participants.includes(B));
+});
+
+test('a hold and a question pass to a successor only once the sender owns none of the initiatives it acted for', (t) => {
+  const dir = fixture(t);
+  status(dir, 'sample/delta', A);
+  const W = 'codex-west-mac3/www777';
+  const thread = threadOf(ok(msg(dir, ['send', '--me', A, '--to', B, '--kind', 'hold', '--subject', 'Hold during the migration',
+    '--now', '2026-12-17T10:00:00Z'], 'Hold merges while alpha migrates.\n')));
+  const sent = fs.readdirSync(path.join(dir, 'messages', thread))[0];
+  assert.equal(metaOf(dir, `messages/${thread}/${sent}`).for, 'sample/alpha, sample/delta');
+  assert.equal(metaOf(dir, `messages/${thread}/${sent}`).to, `${B}, owner:sample/beta`);
+  // Only delta moves: A still owns alpha, so W gets nothing to carry on.
+  status(dir, 'sample/delta', W);
+  assert.doesNotMatch(ok(msg(dir, ['inbox', '--me', W, '--now', '2026-12-17T10:01:00Z'])), /Your holds/);
+  fails(msg(dir, ['lift', thread, '--me', W, '--holder', A, '--text', 'Took over delta', '--now', '2026-12-17T10:02:00Z']), /Only code-alpha-mac1\/aaa111/);
+  // alpha moves too: now both successors stand for A.
+  status(dir, 'sample/alpha', 'code-alpha-mac1/ggg888');
+  assert.match(ok(msg(dir, ['inbox', '--me', 'code-alpha-mac1/ggg888', '--now', '2026-12-17T10:03:00Z'])), /Your holds \(lift each when done\) \(1\)[\s\S]*you took this over/);
+  // beta changes hands as well: the address follows, so the new owner of beta is held.
+  status(dir, 'sample/beta', 'codex-beta-mac2/hhh999', { related: 'sample/alpha' });
+  assert.match(ok(msg(dir, ['inbox', '--me', 'codex-beta-mac2/hhh999', '--now', '2026-12-17T10:04:00Z'])), /Holds on you \(keep to them until lifted\) \(1\)/);
+});
+
+test('only the agents a message was for can answer it or end its urgency; a bystander or the sender\'s successor cannot', (t) => {
+  const dir = fixture(t);
+  const thread = threadOf(ok(msg(dir, ['send', '--me', A, '--to', 'owner:sample/beta', '--kind', 'ask', '--urgent', '--about', 'sample/gamma',
+    '--subject', 'Is the deploy yours?', '--now', '2026-12-17T10:00:00Z'], 'Is the deploy on the shared server yours?\n')));
+  ok(msg(dir, ['read', thread, '--me', C, '--now', '2026-12-17T10:01:00Z']));
+  assert.match(ok(msg(dir, ['inbox', '--me', A, '--now', '2026-12-17T10:25:00Z'])), /nobody has read for 20 minutes \(1\)/);
+  // A stops; its successor notes the takeover in the thread. That is no answer: beta still owes one.
+  status(dir, 'sample/alpha', 'code-alpha-mac1/iii000');
+  ok(msg(dir, ['inbox', '--me', 'code-alpha-mac1/iii000', '--now', '2026-12-17T10:26:00Z']));
+  ok(msg(dir, ['reply', thread, '--me', 'code-alpha-mac1/iii000', '--now', '2026-12-17T10:27:00Z'], 'I took over alpha from aaa111.\n'));
+  assert.match(ok(msg(dir, ['inbox', '--me', B, '--now', '2026-12-17T10:28:00Z'])), /Waiting for your reply \(1\)/);
+  assert.match(ok(msg(dir, ['inbox', '--me', 'code-alpha-mac1/iii000', '--now', '2026-12-17T10:28:00Z'])), /Your questions still waiting \(1\)/);
+});
+
+test('a reply into a conversation closed 13 days ago is refused, since the cleanup is about to delete it', (t) => {
+  const dir = fixture(t);
+  const thread = threadOf(ok(msg(dir, ['send', '--me', A, '--to', B, '--kind', 'fyi', '--subject', 'Done long ago', '--now', '2026-12-01T10:00:00Z'], 'Text.\n')));
+  ok(msg(dir, ['close', thread, '--me', A, '--now', '2026-12-01T10:05:00Z'], 'Finished.\n'));
+  ok(msg(dir, ['reply', thread, '--me', B, '--now', '2026-12-05T10:00:00Z'], 'One more thing, still in time.\n'));
+  ok(msg(dir, ['inbox', '--me', A, '--now', '2026-12-05T10:01:00Z']));
+  ok(msg(dir, ['close', thread, '--me', A, '--now', '2026-12-05T10:02:00Z'], 'Settled.\n'));
+  fails(msg(dir, ['reply', thread, '--me', B, '--now', '2026-12-19T10:00:00Z'], 'Too late.\n'), /Start a new conversation with send instead/);
+});
+
 test('a message made only of table dividers still builds the dashboard', (t) => {
   const dir = fixture(t);
   ok(msg(dir, ['send', '--me', A, '--to', B, '--kind', 'fyi', '--subject', 'Dividers', '--now', '2026-12-17T10:00:00Z'], '|---|\n| |\n'));
@@ -250,17 +309,19 @@ test('the format check refuses malformed messages and links', (t) => {
     fs.writeFileSync(path.join(dir, 'messages', thread, file), md(fields, body));
   };
   const who = { agent: 'code-alpha-mac1', session: 'aaa111' };
-  write('2026-12-17-bad-abcd', '2026-12-17T100000Z--code-alpha-mac1--aaa111.md', { time: '2026-12-17T10:00:00Z', ...who, kind: 'reply', to: 'nobody' });
-  write('2026-12-17-bad-abcd', '2026-12-17T100100Z--code-alpha-mac1--aaa111.md', { time: '2026-12-17T10:02:00Z', ...who, kind: 'shout', seen: 'missing.md', about: 'sample/none', for: 'sample/void', urgent: 'maybe' });
+  write('2026-12-17-bad-abcd', '2026-12-17T100000Z--code-alpha-mac1--aaa111.md', { time: '2026-12-17T10:00:00Z', ...who, kind: 'fyi', to: B, subject: 'Fine start', urgent: 'no' });
+  write('2026-12-17-bad-abcd', '2026-12-17T100100Z--code-alpha-mac1--aaa111.md', { time: '2026-12-17T10:02:00Z', ...who, kind: 'shout', to: 'nobody', seen: 'missing.md', about: 'sample/none', for: 'sample/void', urgent: 'maybe' });
   write('2026-12-17-bad-abcd', '2026-12-17T100200Z--code-alpha-mac1--aaa111.md', { time: '2026-12-17T10:02:00Z', ...who, kind: 'read' }, '');
+  write('2026-12-17-bad-abcd', '2026-12-17T100300Z--code-alpha-mac1--aaa111.md', { time: '2026-12-17T10:03:00Z', ...who, kind: 'reply', to: 'thread', seen: '' });
+  write('2026-12-17-nosubject-abcd', '2026-12-17T100000Z--code-alpha-mac1--aaa111.md', { time: '2026-12-17T10:00:00Z', ...who, kind: 'ask', to: B });
   write('Bad_Thread', '2026-12-17T100000Z--code-alpha-mac1--aaa111.md', { time: '2026-12-17T10:00:00Z', ...who, kind: 'fyi', to: B, subject: 'Hi' });
   fs.writeFileSync(path.join(dir, 'messages', 'stray.md'), 'loose\n');
   status(dir, 'sample/gamma', C, { related: 'sample/nowhere' });
   const r = node(dir, ['scripts/check.mjs']);
   assert.equal(r.status, 1);
-  for (const why of [/first message of a thread should be fyi, ask or hold/, /needs a subject/, /"nobody" is not an address/, /kind "shout"/,
+  for (const why of [/nosubject-abcd: a new thread starts with an fyi, ask or hold that has a subject/, /"nobody" is not an address/, /kind "shout"/,
     /time "2026-12-17T10:02:00Z" does not match the file name/, /seen names "missing.md"/, /about names "sample\/none"/, /for names "sample\/void"/,
-    /urgent should be yes or no/, /a read receipt lists the files it read/, /messages\/Bad_Thread: name the folder/,
+    /urgent should be yes or no/, /a read receipt lists the files it read/, /seen: lists no files/, /messages\/Bad_Thread: name the folder/,
     /related names "sample\/nowhere"/, /messages\/stray.md: put each message in a thread folder/]) assert.match(r.stderr, why);
 });
 
@@ -358,23 +419,29 @@ test('watch wakes for what main has and this checkout lacks, at once or later, a
   assert.equal(git(recipient, 'rev-parse', 'origin/main'), start, 'origin/main is not moved');
   assert.equal(git(recipient, 'rev-parse', 'refs/hq-watch/main'), git(sender, 'rev-parse', 'HEAD'));
 
-  // After a pull, only something newer wakes it.
+  // A message that came in with a pull but was never shown wakes it at once too.
+  push('Deploy too?', 'And can I deploy tonight?\n');
   git(recipient, 'pull', '-q');
   const second = watch(t);
-  await second.saw(/Watching HQ main for codex-beta-mac2\/bbb222/);
-  await new Promise((r) => setTimeout(r, 2500));
-  assert.doesNotMatch(second.text(), /Something new/);
-  push('Deploy too?', 'And can I deploy tonight?\n');
   await second.saw(/Something new for codex-beta-mac2\/bbb222[\s\S]*can I deploy tonight\?/);
   assert.equal(await second.exited, 0);
-  assert.match(ok(msg(recipient, ['inbox', '--me', B, '--remote'])), /Unread \(2\)/);
+
+  // Once everything has been shown, only something newer wakes it.
+  const third = watch(t);
+  await third.saw(/Watching HQ main for codex-beta-mac2\/bbb222/);
+  await new Promise((r) => setTimeout(r, 2500));
+  assert.doesNotMatch(third.text(), /Something new/);
+  push('Tests green?', 'Are your tests green now?\n');
+  await third.saw(/Something new for codex-beta-mac2\/bbb222[\s\S]*Are your tests green now\?/);
+  assert.equal(await third.exited, 0);
+  assert.match(ok(msg(recipient, ['inbox', '--me', B, '--remote'])), /Unread \(3\)/);
 
   // A git without --no-write-fetch-head (before 2.29) still works.
   const realGit = spawnSync('sh', ['-c', 'command -v git'], { encoding: 'utf8' }).stdout.trim();
   const shim = path.join(base, 'shim');
   fs.mkdirSync(shim);
   fs.writeFileSync(path.join(shim, 'git'), `#!/bin/sh\ncase " $* " in *" --no-write-fetch-head "*) echo "error: unknown option no-write-fetch-head" >&2; exit 129;; esac\nexec "${realGit}" "$@"\n`, { mode: 0o755 });
-  assert.match(ok(msg(recipient, ['inbox', '--me', B, '--remote'], '', { PATH: `${shim}:${process.env.PATH}` })), /Unread \(2\)/);
+  assert.match(ok(msg(recipient, ['inbox', '--me', B, '--remote'], '', { PATH: `${shim}:${process.env.PATH}` })), /Unread \(3\)/);
 });
 
 test('a stalled fetch counts as a failed read instead of hanging the watch', async (t) => {
