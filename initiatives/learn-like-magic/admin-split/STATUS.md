@@ -7,9 +7,9 @@ owner_session: hdusqt
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main, manishjain-py/learnlikemagic-content-lab@main
 last_commit: 14950d177
 pr: https://github.com/manishjain-py/learnlikemagic/pull/911
-related: learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
+related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-17T18:57:16Z
+updated: 2026-12-17T19:03:45Z
 next: Two builds are reviewed and merged (the admin repo stands without the old copies; the content server's folder becomes movable), then the copy in the Content Lab
 ---
 
