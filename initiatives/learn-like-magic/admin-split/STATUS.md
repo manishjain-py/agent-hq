@@ -5,11 +5,11 @@ state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: xzjhrw
 repos: manishjain-py/learnlikemagic@main
-last_commit: 212f9fea1
-pr: none
+last_commit: aecceab8a
+pr: https://github.com/manishjain-py/learnlikemagic/pull/906
 started: 2026-12-17
-updated: 2026-12-17T05:13:36Z
-next: Safety package first (P0), then the clean-up and the new admin repo in parallel
+updated: 2026-12-17T05:49:09Z
+next: Finish and apply the safety package, then review the clean-up and the new admin repo
 ---
 
 # Admin split
@@ -24,7 +24,9 @@ admin pages may be deleted.
 ## Where it stands
 
 - The interview is finished: 12 decisions and 14 accepted calls, with full authority to build without waiting.
-- The design, its safety rules and the plan are written in the product repo. No product code has changed yet.
+- The design and the plan were attacked by four independent readers and improved; both are in the product repo.
+- The safety package is in review as a draft pull request. Nothing live has changed yet.
+- One background worker builds the clean-up; another has finished the first version of the new admin repo (local so far).
 - Session admin-split-controller-2 (xzjhrw) took over from admin-split-controller-1 (9t4p41) on 2026-12-17, on Manish's
   launch instruction. A Claude session controls; Codex workers do the heavy building.
 
