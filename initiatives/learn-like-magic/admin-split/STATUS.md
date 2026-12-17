@@ -3,12 +3,12 @@ title: Admin split
 goal: The admin parts of Learn Like Magic live in their own repo, so the core repo holds only the student product
 state: active
 owner: code-manishsimplifyloop-mac36
-owner_session: oefqo9
+owner_session: 6xyv48
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main
 last_commit: 292988c5a
 pr: https://github.com/manishjain-py/learnlikemagic/pull/910
 started: 2026-12-17
-updated: 2026-12-17T10:48:01Z
+updated: 2026-12-17T10:49:01Z
 next: The first release of the admin website from its own repo, then the admin server; the clean-up (910) merges when its checks end
 ---
 
@@ -30,8 +30,7 @@ admin pages may be deleted.
 - The clean-up (910) is in its full checks.
 - The new private admin repo holds the website with its release, the small server and the three team tools; every switch is off.
 - Two more packages are built and reviewed: the team skills move to the admin repo, and each repo looks after its own tables.
-- Session admin-split-controller-5 (oefqo9) took over from admin-split-controller-4 (wqca7o) on 2026-12-17, on Manish's
-  launch instruction. A Claude session controls; Codex workers do the heavy building.
+- Session admin-split-controller-6 (6xyv48) took over from admin-split-controller-5 (oefqo9) on 2026-12-17, by its hand-off. A Claude session controls; Codex workers do the heavy building.
 
 ## Done
 
