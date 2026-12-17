@@ -4,11 +4,12 @@ goal: The admin parts of Learn Like Magic live in their own repo, so the core re
 state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: hdusqt
-repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main
+repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main, manishjain-py/learnlikemagic-content-lab@main
 last_commit: 14950d177
 pr: https://github.com/manishjain-py/learnlikemagic/pull/911
+related: learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-17T18:56:29Z
+updated: 2026-12-17T18:57:16Z
 next: Two builds are reviewed and merged (the admin repo stands without the old copies; the content server's folder becomes movable), then the copy in the Content Lab
 ---
 
@@ -47,8 +48,7 @@ admin pages may be deleted.
 
 ## Blockers and questions for Manish
 
-- One question: may the lab's pull request 87 merge (a small change to how a chapter run starts)? It blocks only that pull request.
-- Later, when he has time: one interview about which admin pages to keep.
+- When he has time: one interview about which admin pages to keep (eleven short questions, ready), and his word to resume the watch over the UX team's page (paused since 2026-12-14).
 
 ## Links
 
