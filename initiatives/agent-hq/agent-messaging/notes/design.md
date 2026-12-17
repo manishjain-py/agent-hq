@@ -96,3 +96,47 @@ What else it needs:
 | 4 | When independent agents work on the same piece of work, each opens its own initiative and the initiatives link to each other. One owner per initiative stays. Readings: a link is one `related:` line in the status front matter, and a link written on either side counts both ways, so no agent edits another's status; a message can go to the owners of an initiative and of every initiative linked to it. | "B" | 2026-12-17 |
 | 5 | Inside one team (a controller and the workers it runs) Claude's built-in messaging stays as today, and the controller records outcomes in HQ. Between independent agents (different initiatives, tools or accounts) messages go through HQ. A Claude sender may add a one-line built-in nudge ("you have an HQ message") so a Claude receiver sees it sooner. | "A" | 2026-12-17 |
 | 6 | No overlap warnings in the first build. It delivers messages, plus links between initiatives (decision 4). Warnings about shared repos, branches or areas wait until Manish has seen how agents use messages. | "C" | 2026-12-17 |
+| 7 | No announcements from Manish through HQ: he keeps telling each agent in its own session. Reading: the first build has no broadcast addresses either (no whole-project or everyone); agents address a session, an initiative's owner, or an initiative and the ones linked to it. | "C" | 2026-12-17 |
+
+The interview ended on 2026-12-17 at 17:23 UTC.
+
+## 7. Build spec (first build)
+
+Files:
+
+- `messages/<thread>/<time>--<tag>--<session>.md`: one file per message, never edited. A thread id is
+  `<YYYY-MM-DD>-<slug>-<4 random letters or digits>`, from the first message's subject.
+- Front matter: `time`, `agent`, `session` (as in the diary), `kind`, `to`, plus `subject` on the first
+  message, optional `about` (initiative ids), `urgent` (yes or no), `seen` (message files this post
+  acknowledges) and `holder` (on a lift for someone else's hold).
+- Kinds: `fyi`, `ask`, `hold` (start a thread or post in one), `reply`, `read`, `lift`, `close`.
+- Addresses in `to`, comma separated: `<tag>/<session>`, `owner:<project>/<topic>` (whoever owns it now),
+  `linked:<project>/<topic>` (the owners of it and of every initiative linked to it), or `thread` (everyone
+  already in the thread). No broadcast addresses (decision 7).
+- `related:` in a status file's front matter links initiatives (decision 4). A link counts both ways.
+
+State, worked out from the files:
+
+- A session is in a thread if it posted there or an address in the thread resolves to it.
+- Unread for a session: messages in its threads from others that none of its posts lists in `seen`. The
+  script fills `seen` with what the poster's copy actually holds, so a message pushed later stays unread.
+- An `ask` waits for a reply until someone else posts after it. A `hold` lasts until its holder (or the
+  holder's successor, naming `holder`) lifts it, or the thread closes. Only a holder may close a thread
+  while its hold is on.
+- An urgent message is overdue when nobody else has read or answered it for 20 minutes and its sender has
+  posted nothing since. The sender pings Manish's Attention group once and replies in the thread saying so,
+  which ends the overdue state.
+
+Script `scripts/messages.mjs` (Node, no dependencies, writes local files only like the conversation helper):
+`send`, `reply`, `read`, `lift`, `close`, `inbox` (local files, or `--remote` from a private fetch of
+main), `show`, `list`, `who`, and `watch` (fetches main every two minutes into a private ref, never touching
+the working tree, prints a line every 20 minutes, and exits when something new arrives for the session or
+one of its urgent messages becomes overdue).
+
+Other changes: format checks for message files and `related:` in `check.mjs`; a Messages page, conversations
+and related links on initiative pages, and unread counts on the Agents page in the dashboard; weekly summary
+lines and deletion of threads closed for 14 days in `weekly.mjs`; templates; a short rulebook section with
+the details in a new `MESSAGES.md`; tests.
+
+Pilot: a sandbox copy of HQ with a local remote. A Codex agent reads the guide, answers a test message and
+pushes, and a Claude Code watcher wakes its idle session when the answer lands.

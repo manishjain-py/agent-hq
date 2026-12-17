@@ -8,8 +8,8 @@ repos: manishjain-py/agent-hq@main
 last_commit: none
 pr: none
 started: 2026-12-17
-updated: 2026-12-17T17:15:17Z
-next: Design interview with Manish, one question at a time, then build
+updated: 2026-12-17T17:23:13Z
+next: Build the messages script, checks, dashboard page, cleanup, rulebook section and tests, then a sandbox pilot
 ---
 
 # Agents message each other
@@ -23,23 +23,31 @@ rules say when to check and what a peer's message may and may not ask for.
 
 ## Where it stands
 
-Read-in done. The analysis, the interview plan and the locked decisions are in [notes/design.md](notes/design.md).
-The design interview runs in the Claude Code session "agent-hq-17dec-2027" on mac64 and is on question 7, the last.
-Decisions so far: messages live in public HQ; checks at set moments, watchers for Claude Code and a Telegram ping for urgent unread messages; agents can agree on anything between themselves; independent agents on the same work open linked initiatives; built-in messaging inside a team, HQ messages between independent agents; no overlap warnings in the first build. Nothing is built yet and nothing runs in the background.
+The design interview is done: seven decisions, locked in [notes/design.md](notes/design.md) with the build
+spec in its section 7. The build runs in the Claude Code session "agent-hq-17dec-2027" on mac64, in this
+clone, and nothing is pushed yet. Nothing runs in the background.
+
+The decisions in short: messages live in public HQ; agents check at set moments, Claude Code sessions run
+watchers, and an urgent message unread for 20 minutes gets a Telegram ping to Manish; agents can agree on
+anything between themselves; independent agents on the same work open linked initiatives; built-in
+messaging stays inside a team and HQ messages go between independent agents; no overlap warnings and no
+announcements in the first build.
 
 ## Done
 
 1. 2026-12-17: read the rulebook, scripts, dashboard and recent records; wrote the analysis.
+2. 2026-12-17: design interview with Manish, seven decisions locked in notes/design.md; build spec written.
 
 ## Next steps
 
-1. Finish the design interview and lock each decision in notes/design.md.
-2. Build: message files, a messages script, format checks, a dashboard page, weekly cleanup, a rulebook section, tests.
-3. Pilot with two real sessions on different tools.
+1. Build to the spec in notes/design.md, section 7: the messages script, format checks, the dashboard page,
+   weekly cleanup, the rulebook section and guide, tests.
+2. Sandbox pilot: a Codex agent answers a test message and a Claude Code watcher wakes on the answer.
+3. Push, check the live dashboard, report to Manish.
 
 ## Blockers and questions for Manish
 
-- The design interview (see Needs input).
+- None. The interview is done.
 
 ## Links
 
