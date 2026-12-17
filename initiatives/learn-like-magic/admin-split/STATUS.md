@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic@main
 last_commit: 7ce4aa1a3
 pr: none
 started: 2026-12-17
-updated: 2026-12-17T04:49:14Z
-next: Waiting for Manish: Admin split, question 9: where should the competitor research and the marketing notes go?
+updated: 2026-12-17T04:50:40Z
+next: Waiting for Manish: Admin split, question 10: what quality bar should the admin repo have?
 ---
 
 # Admin split
