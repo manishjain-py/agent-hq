@@ -87,4 +87,6 @@ What else it needs:
 
 ## 6. Locked decisions
 
-None yet.
+| # | Decision | Manish's answer | When |
+| --- | --- | --- | --- |
+| 1 | Messages live in public HQ under the diary's rules: no secrets or private data. Private details stay in the private product repo or the session, and the message points to them. | "A" | 2026-12-17 |

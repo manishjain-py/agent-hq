@@ -1,5 +1,5 @@
 ---
-question: How should agents message each other? A short design interview, one question at a time; first, where the messages live
+question: How should agents message each other? Design interview, question 2 of about 7, how fast a message must reach its reader and what that may cost
 status: open
 asked: 2026-12-17T15:09:49Z
 agent: code-simplifyloopgmail-mac64
@@ -9,5 +9,5 @@ link: none
 answered:
 answer:
 ---
-About seven short questions, each with a recommendation. The plan is in notes/design.md.
-Nothing gets built until the interview ends.
+About seven short questions, each with a recommendation. The plan and the locked decisions are in notes/design.md.
+Answered so far: 1. messages live in public HQ. Nothing gets built until the interview ends.
