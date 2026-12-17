@@ -8,8 +8,8 @@ repos: manishjain-py/learnlikemagic@main
 last_commit: 7ce4aa1a3
 pr: none
 started: 2026-12-17
-updated: 2026-12-17T04:45:04Z
-next: Waiting for Manish: Admin split, question 6: which outdated admin pages may be deleted?
+updated: 2026-12-17T04:47:22Z
+next: Waiting for Manish: Admin split, question 7: may unused factory routes and tables of removed features be deleted before the move?
 ---
 
 # Admin split
