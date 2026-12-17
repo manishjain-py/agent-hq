@@ -5,11 +5,11 @@ state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: wqca7o
 repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@main
-last_commit: 10df9a990
-pr: https://github.com/manishjain-py/learnlikemagic/pull/906
+last_commit: 4cc756d7a
+pr: https://github.com/manishjain-py/learnlikemagic/pull/908
 started: 2026-12-17
-updated: 2026-12-17T06:35:46Z
-next: Merge and apply the safety package once its full checks pass, then the clean-up and the new repo's first releases
+updated: 2026-12-17T08:05:22Z
+next: Finish the second pull request (908), then the admin repo's first merges and releases
 ---
 
 # Admin split
@@ -25,8 +25,9 @@ admin pages may be deleted.
 
 - The interview is finished: 12 decisions and 14 accepted calls, with full authority to build without waiting.
 - The design and the plan were attacked by four independent readers and improved; both are in the product repo.
-- The safety package is reviewed in two rounds and in its final full checks. Nothing live has changed yet.
-- The new private admin repo exists; its first pull request is green. The website's release and an empty admin server are built and in review.
+- The safety package is live since 2026-12-17 08:02 UTC: nothing important can be deleted by one wrong command any more.
+- The second pull request (908) is open; its full checks run.
+- The new private admin repo exists; its first pull request is green. The website's release, the admin server and three team tools are built.
 - Background workers finish the clean-up and prepare the database for its three rooms.
 - Session admin-split-controller-4 (wqca7o) took over from admin-split-controller-3 (whr8u1) on 2026-12-17, on Manish's
   launch instruction. A Claude session controls; Codex workers do the heavy building.
@@ -38,9 +39,9 @@ admin pages may be deleted.
 
 ## Next steps
 
-1. P0 Safety: make every cloud resource recoverable before anything else changes there.
-2. P1 Clean-up of unused parts and P2 the new admin repo, in parallel.
-3. Independent readers check the design and the plan.
+1. The second pull request: reviews, checks, merge between chapter runs.
+2. The admin repo's first merges, then its website release and its server.
+3. The team tools switch over one at a time; then the clean-up of unused parts.
 
 ## Blockers and questions for Manish
 
