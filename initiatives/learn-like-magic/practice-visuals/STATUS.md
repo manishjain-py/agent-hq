@@ -3,13 +3,13 @@ title: Easy practice, round two (practice visuals)
 goal: Every new chapter run makes Easy practice without pictures, on all three apps, in Hindi and Telugu; then the round is closed out
 state: active
 owner: code-manishjainpy-mac48
-owner_session: 0zz748
+owner_session: czfxyr
 repos: manishjain-py/learnlikemagic@feat/practice-visuals-closeout, manishjain-py/learnlikemagic-content-lab@feat/practice-visuals-closeout-lab
 last_commit: 29b8bf333
 pr: https://github.com/manishjain-py/learnlikemagic/pull/895
 started: 2026-12-11
-updated: 2026-12-16T23:10:09Z
-next: After the login switch, practice-visuals-controller-22 runs the close-out (app PR 895, lab PR 83) and the iPhone 1.6.3 release records
+updated: 2026-12-17T02:43:49Z
+next: practice-visuals-controller-22 runs the close-out (app PR 895, lab PR 83) and the iPhone 1.6.3 release records
 ---
 
 # Easy practice, round two (practice visuals)
@@ -23,8 +23,10 @@ The full tracker is the app repo's docs/feature-development/practice-visuals/STA
 
 ## Where it stands
 
-Owned since 17:18 UTC on 2026-12-16 by practice-visuals-controller-21 (Claude Code on mac48, session 0zz748), taken over
-from practice-visuals-controller-20 (session bdh87b). Paused for the night at 23:10 UTC with the Claude week at 86%:
+Owned since 02:43 UTC on 2026-12-17 by practice-visuals-controller-22 (Claude Code on mac48, session czfxyr), taken over
+from practice-visuals-controller-21 (session 0zz748), which held it from 17:18 UTC on 2026-12-16. Manish said at 02:39 UTC
+to keep working on the current subscription until the Claude week reads about 96 to 97%, then he switches logins; every
+live session hands off cleanly before that. Before the takeover, controller-21 wrote: Paused for the night at 23:10 UTC with the Claude week at 86%:
 the hand-off for practice-visuals-controller-22 is on the app repo's main
 (docs/feature-development/practice-visuals/HANDOFF-2026-12-16-practice-visuals-controller-22.md), started after the
 Mac's login switch by the after-switch launcher.
@@ -49,11 +51,11 @@ the close-out, the release records, the cleanup.
 
 ## Next steps
 
-1. After the switch: practice-visuals-controller-22 reads its hand-off and takes over here.
-2. The chapter's search words (one command, if not run tonight).
-3. The close-out: main merged into PR 895 with the verdict, the full gate, one push each, both merges, the lab folder move.
-4. When Apple publishes 1.6.3: one post on the UX feedback PR, one records PR.
-5. The cleanup, then state: done.
+1. The close-out: main merged into PR 895 with the verdict, the full gate, one push each, both merges, the lab folder move.
+2. When Apple publishes 1.6.3: one post on the UX feedback PR, one records PR.
+3. The cleanup, then state: done.
+
+The chapter's search words ran fresh at 23:47 UTC on 2026-12-16 (nothing to make).
 
 ## Blockers and questions for Manish
 
