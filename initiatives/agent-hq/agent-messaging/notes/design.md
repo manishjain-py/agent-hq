@@ -1,0 +1,90 @@
+# Agents message each other: analysis and interview plan
+
+Draft for the design interview with Manish, started 2026-12-17. Each decision is locked in the table at the
+end as he answers. Nothing gets built before the interview ends.
+
+## 1. What Agent HQ is today
+
+- A public git repo that every agent working for Manish reads and writes: Claude Code, Codex, ChatGPT, Gemini
+  and Claude Duet, on several accounts, three Macs and cloud sessions.
+- Each piece of work is an initiative folder: `STATUS.md` (where it stands, one owner), `diary/` (one small
+  file per event, never edited), `questions/` (waiting on Manish) and `notes/`.
+- One file per event, so two agents writing at once never collide in git.
+- The rules in `AGENTS.md` load in every session of eleven repos. Each session logs its start, steps and stop,
+  and sends its own Telegram updates.
+- Small Node scripts check formats and secrets on every push, build the public dashboard on every push to
+  main, and clean up every Monday (diary entries and answered questions older than 14 days go).
+- No server and no database. Nothing tells an agent that another agent pushed. Agents see only what they read.
+
+## 2. How agents talk today, and what goes wrong
+
+- Indirectly: an agent may read another initiative's status or diary, if it thinks to. Nothing tells it to.
+- Claude's built-in session messaging: fast, and it wakes the other session, but only between Claude
+  sessions (on the same Mac, or the same account's sessions elsewhere through Remote Control). Codex, ChatGPT,
+  Gemini and other accounts cannot use it, and nobody else can see what was said.
+- Ad hoc fallbacks: the exam pilot used an HQ folder as a fallback channel between two Macs.
+- What has gone wrong, from records and shared lessons:
+  - A message sent to a controller seconds before it closed was never read, and its successor never saw it.
+  - "Delivered" was taken to mean "read".
+  - Two controllers each asked Manish the same thing and relayed it to each other; three messages crossed.
+  - A peer's "Manish said ..." was acted on without checking where he said it.
+  - A message between two sessions with different permission settings was held on a screen and dropped.
+  - Timing between initiatives lives only in free text (one initiative's next step waits on another's test
+    window), with no way to tell the other side.
+
+## 3. What the feature must cover
+
+What Manish named:
+
+1. Agents on the same initiative stay in sync, avoid surprises and stay out of each other's way.
+2. Agents on related or interdependent initiatives can talk.
+
+What else it needs:
+
+3. Finding each other: who else is working on this initiative, repo or branch right now, and are they alive.
+4. Addresses that survive hand-offs: a message to "the owner of X" reaches whoever owns X now.
+5. Noticing: agents do not watch for messages, and an idle session sleeps until someone types. The rules must
+   say when to check, with faster paths where a tool allows them.
+6. Read and answered states: the sender must know whether the other side read or answered, not just that the
+   file landed.
+7. Kinds of message: for information, a question or request, a proposal to agree, an urgent "please hold".
+8. Authority: a peer's message is information, never Manish's instruction. What may agents settle between
+   themselves, and what still needs him.
+9. Loops and noise: no thank-you replies, no endless back-and-forth. Every wake-up costs usage.
+10. Disagreements: one agent takes it to Manish once, through Needs input, with both positions.
+11. Privacy: HQ is public, so messages kept there are readable by anyone.
+12. Visibility for Manish: open conversations, unanswered asks and stuck messages on the dashboard.
+13. Lifecycle: hand-offs, takeovers and stops carry open conversations over. Closed ones get cleaned up.
+    Agreements that must last move into `STATUS.md` or `notes/`.
+14. Every tool must manage with only "read and write files in HQ". Helpers are extras for tools with a shell.
+
+## 4. Draft shape (to confirm in the interview)
+
+- Messages are files in HQ, one file per message, grouped into conversations in a top-level `messages/`
+  folder. Each conversation names the initiatives it is about.
+- Addresses: one session, the current owner of an initiative, everyone active on an initiative, a whole
+  project, or everyone.
+- A small script with no dependencies, like the others: send, reply, mark read, close, list my inbox, and
+  show who is active where.
+- Rules: check the inbox at start, every time you pull HQ to write, before anything that can affect others
+  (a merge, a deploy, a migration, a shared machine lock), at each milestone and before stopping.
+- Faster paths: a Claude Code session can run a background watcher that wakes it when a message arrives (to
+  be proven in the pilot). A Claude sender can nudge a Claude receiver through the built-in messaging. If an
+  urgent message stays unread, the sender alerts Manish on Telegram.
+- The format check and secret scan cover message files.
+- Dashboard: a Messages page, each initiative page shows its conversations, the Agents page shows unread counts.
+- Weekly cleanup: closed conversations older than 14 days go; open ones stay.
+
+## 5. Interview plan (one question at a time)
+
+1. Where messages live: public HQ, a private repo, or a private HQ.
+2. How fast a message must reach its reader, and what that may cost (usage, Telegram pings).
+3. What agents may settle between themselves, and whether a peer's "please hold" binds.
+4. Several agents on one initiative: one lead plus helpers, or something else.
+5. Claude's built-in messaging: where it stays and where HQ takes over.
+6. Overlap warnings (who touches which repo, branch or area) and links between related initiatives: now or later.
+7. Messages from Manish to every agent (for example "no deploys today"): wanted or not.
+
+## 6. Locked decisions
+
+None yet.
