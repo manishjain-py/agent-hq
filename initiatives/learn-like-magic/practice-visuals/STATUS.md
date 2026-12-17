@@ -4,12 +4,12 @@ goal: Every new chapter run makes Easy practice without pictures, on all three a
 state: active
 owner: code-manishjainpy-mac48
 owner_session: czfxyr
-repos: manishjain-py/learnlikemagic-content-lab@feat/practice-visuals-closeout-lab, manishjain-py/learnlikemagic@main
-last_commit: 4bff5532
-pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/83
+repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-content-lab@main
+last_commit: ab96c9bb4
+pr: none
 started: 2026-12-11
-updated: 2026-12-17T06:19:41Z
-next: Lab PR 83 pushed about 07:48 UTC, reviewed and merged; then the iPhone 1.6.3 release records and the cleanup
+updated: 2026-12-17T09:33:34Z
+next: The iPhone 1.6.3 records PR (docs only) pushes about 10:41 UTC and merges; then the last cleanup and state: done
 ---
 
 # Easy practice, round two (practice visuals)
@@ -51,10 +51,10 @@ the close-out, the release records, the cleanup.
 
 ## Next steps
 
-1. The close-out: app PR 895 MERGED at 06:17 UTC (ab96c9bb4; full gate passed, CI green; the tracker folder is gone
-   from main as planned). Lab PR 83 is ready locally and pushes in its review turn at about 07:48 UTC, then review, merge
-   and the lab folder move.
-2. When Apple publishes 1.6.3: one post on the UX feedback PR, one records PR.
+1. Done 2026-12-17: the round is CLOSED. App PR 895 merged 06:17 UTC (deployed), lab PR 83 merged 09:31 UTC
+   (Manish's lab folder moved to it); iPhone 1.6.3 with Easy went live 06:55 UTC.
+2. The 1.6.3 records: the UX feedback PR post is done (07:04 UTC); one docs-only records PR (practice-visuals-stores-2)
+   passed its fast gate and pushes about 10:41 UTC.
 3. The cleanup, then state: done.
 
 The chapter's search words ran fresh at 23:47 UTC on 2026-12-16 (nothing to make).
