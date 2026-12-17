@@ -57,6 +57,7 @@ export function markdown(src = '') {
       while (i < lines.length && /^\s*\|/.test(lines[i])) rows.push(lines[i++]);
       const cells = (r) => r.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
       const body = rows.filter((r) => !/^\s*\|[\s|:-]+\|\s*$/.test(r));
+      if (!body.length) { html.push(`<p>${inline(rows.join(' '))}</p>`); continue; } // only divider rows: not a table
       const [head, ...rest] = body;
       html.push(`<table><thead><tr>${cells(head).map((c) => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${rest.map((r) => `<tr>${cells(r).map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`);
       continue;

@@ -2,7 +2,10 @@
 //   node scripts/messages.mjs help
 // Plain Node (18+), no dependencies. It writes local files only: check, commit and push them yourself.
 // "watch" and "--remote" read main through a private fetch (refs/hq-watch/main) and never touch the working tree.
+// Read, answered, held and closed come from what each session acknowledged in its own posts, never from clocks:
+// a session's posts are ordered by its own clock, and across sessions only "seen" lists count.
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
@@ -11,6 +14,7 @@ import { ROOT, parseFrontMatter, fileTime, readInitiatives } from './lib.mjs';
 
 export const KINDS = ['fyi', 'ask', 'hold', 'reply', 'read', 'lift', 'close'];
 export const STARTERS = ['fyi', 'ask', 'hold'];
+const TALK = ['fyi', 'ask', 'hold', 'reply']; // what a close must have read, and what opens a closed thread again
 const NEEDS_TEXT = ['fyi', 'ask', 'hold', 'reply', 'close'];
 export const URGENT_MINUTES = 20;
 export const WHO = /^[a-z0-9]+-[a-z0-9]+-[a-z0-9]+\/[a-z0-9]{6}$/;
@@ -18,6 +22,8 @@ export const ID = /^[a-z0-9]+(-[a-z0-9]+)*\/[a-z0-9]+(-[a-z0-9]+)*$/;
 export const THREAD = /^\d{4}-\d{2}-\d{2}-[a-z0-9]+(-[a-z0-9]+)*$/;
 export const FILE = /^(\d{4}-\d{2}-\d{2}T\d{6}Z)--([a-z0-9]+-[a-z0-9]+-[a-z0-9]+)--([a-z0-9]{6})\.md$/;
 export const WATCH_REF = 'refs/hq-watch/main';
+const STATUS_PATH = /^(initiatives|archive)\/[^/.][^/]*\/[^/.][^/]*\/STATUS\.md$/;
+const MESSAGE_PATH = /^messages\/[^/.][^/]*\/[^/.][^/]*\.md$/;
 
 /** "a, b, none" -> ['a', 'b'] */
 export function list(value = '') {
@@ -47,35 +53,49 @@ export function snapshotFromDisk(root = ROOT) {
     }
   }
   for (const thread of dirs(path.join(root, 'messages'))) {
-    for (const f of fs.readdirSync(path.join(root, 'messages', thread)).sort()) if (f.endsWith('.md')) add(`messages/${thread}/${f}`);
+    for (const f of fs.readdirSync(path.join(root, 'messages', thread)).sort()) {
+      if (!f.startsWith('.') && f.endsWith('.md')) add(`messages/${thread}/${f}`);
+    }
   }
   return files;
 }
 
+class GitError extends Error {
+  constructor(message, stderr = '') { super(message); this.stderr = stderr; }
+}
+
+/** Run git with no prompts and a time limit (HQ_GIT_TIMEOUT_MS, default 90 s), so a stalled network cannot hang a watcher. */
 function git(root, args, input) {
-  const r = spawnSync('git', ['-C', root, ...args], { input, maxBuffer: 256 * 1024 * 1024 });
+  const timeout = Number(process.env.HQ_GIT_TIMEOUT_MS) || 90000;
+  const name = args.find((a) => !a.startsWith('-') && !a.includes('=')) || 'git';
+  const r = spawnSync('git', ['-C', root, ...args], {
+    input, timeout, maxBuffer: 256 * 1024 * 1024, env: { ...process.env, GIT_TERMINAL_PROMPT: '0', GCM_INTERACTIVE: 'never' },
+  });
+  if (r.error?.code === 'ETIMEDOUT') throw new GitError(`git ${name} took longer than ${Math.round(timeout / 1000)} s`);
+  const stderr = String(r.stderr || '');
   if (r.error || r.status !== 0) {
-    const why = String(r.stderr || r.error || '').trim().split('\n').at(-1) || `exit ${r.status}`;
-    throw new Error(`git ${args[0]} failed: ${why}`);
+    throw new GitError(`git ${name} failed: ${stderr.trim().split('\n').find((l) => /error|fatal/i.test(l)) || stderr.trim().split('\n').at(-1) || r.error || `exit ${r.status}`}`, stderr);
   }
   return r.stdout;
 }
 
-/** The same files from a commit, read without touching the working tree. */
+/** The same files from a commit, read by object id (odd file names cannot break it), without touching the working tree. */
 export function snapshotFromGit(root, ref) {
-  const names = git(root, ['ls-tree', '-r', '-z', '--name-only', ref, '--', 'initiatives', 'archive', 'messages'])
-    .toString('utf8').split('\0')
-    .filter((p) => /^(initiatives|archive)\/[^/]+\/[^/]+\/STATUS\.md$/.test(p) || /^messages\/[^/]+\/[^/]+\.md$/.test(p));
+  const wanted = [];
+  for (const entry of git(root, ['ls-tree', '-r', '-z', ref, '--', 'initiatives', 'archive', 'messages']).toString('utf8').split('\0')) {
+    const m = /^(100644|100755) blob ([0-9a-f]+)\t([\s\S]+)$/.exec(entry);
+    if (m && (STATUS_PATH.test(m[3]) || MESSAGE_PATH.test(m[3]))) wanted.push({ oid: m[2], path: m[3] });
+  }
   const files = new Map();
-  if (!names.length) return files;
-  const out = git(root, ['cat-file', '--batch'], names.map((p) => `${ref}:${p}`).join('\n') + '\n');
+  if (!wanted.length) return files;
+  const out = git(root, ['cat-file', '--batch'], wanted.map((w) => w.oid).join('\n') + '\n');
   let at = 0;
-  for (const name of names) {
+  for (const w of wanted) {
     const nl = out.indexOf(10, at);
-    const m = /^[0-9a-f]+ blob (\d+)$/.exec(out.toString('utf8', at, nl));
-    if (!m) throw new Error(`git could not read ${name}`);
-    const end = nl + 1 + Number(m[1]);
-    files.set(name, out.toString('utf8', nl + 1, end));
+    const h = /^([0-9a-f]+) blob (\d+)$/.exec(out.toString('utf8', at, nl));
+    if (!h || h[1] !== w.oid) throw new GitError(`git could not read ${w.path}`);
+    const end = nl + 1 + Number(h[2]);
+    files.set(w.path, out.toString('utf8', nl + 1, end));
     at = end + 1;
   }
   return files;
@@ -83,7 +103,14 @@ export function snapshotFromGit(root, ref) {
 
 /** Fetch main into a private ref, leaving origin/main, FETCH_HEAD and the working tree alone. */
 export function fetchMain(root = ROOT, remote = 'origin') {
-  git(root, ['fetch', '-q', '--no-tags', '--no-write-fetch-head', '--refmap=', remote, `+refs/heads/main:${WATCH_REF}`]);
+  const head = ['-c', 'http.lowSpeedLimit=1000', '-c', 'http.lowSpeedTime=30', 'fetch'];
+  const tail = ['-q', '--no-tags', '--refmap=', remote, `+refs/heads/main:${WATCH_REF}`];
+  try {
+    git(root, [...head, '--no-write-fetch-head', ...tail]);
+  } catch (e) {
+    if (!/no-write-fetch-head/.test(e.stderr || '')) throw e;
+    git(root, [...head, ...tail]); // git before 2.29 has no --no-write-fetch-head: it also writes FETCH_HEAD, nothing else
+  }
   return git(root, ['rev-parse', '--short', WATCH_REF]).toString().trim();
 }
 
@@ -113,7 +140,7 @@ export function readModel(files) {
     const { meta, body } = parseFrontMatter(text);
     const msg = {
       thread: m[1], file: m[2], path: p, time: meta.time || fileTime(m[2]), agent: meta.agent || '', session: meta.session || '',
-      kind: (meta.kind || '').toLowerCase(), to: list(meta.to), subject: meta.subject || '', about: list(meta.about),
+      kind: (meta.kind || '').toLowerCase(), to: list(meta.to), subject: meta.subject || '', about: list(meta.about), for: list(meta.for),
       urgent: /^(yes|true)$/i.test(meta.urgent || ''), seen: list(meta.seen), holder: meta.holder || '', body: body.trim(), meta,
     };
     msg.who = `${msg.agent}/${msg.session}`;
@@ -129,6 +156,13 @@ export function readModel(files) {
 function ownerOf(model, id) {
   const i = model.initiatives.get(id);
   return i && i.owner && i.ownerSession ? `${i.owner}/${i.ownerSession}` : null;
+}
+
+/** The open initiatives a session owns now (shared conversation logs aside). */
+export function ownedBy(model, who) {
+  return [...model.initiatives.values()]
+    .filter((i) => !i.archived && i.state !== 'done' && !(i.topic === 'conversations' && i.state === 'paused') && `${i.owner}/${i.ownerSession}` === who)
+    .map((i) => i.id).sort();
 }
 
 /** The sessions an address reaches now: owner and linked follow takeovers. "thread" is resolved per thread. */
@@ -151,40 +185,65 @@ export function resolve(model, address) {
 
 function buildThread(id, msgs, model) {
   const first = msgs[0];
-  const participants = new Set(msgs.map((m) => m.who));
-  for (const m of msgs) for (const a of m.to) for (const w of resolve(model, a)) participants.add(w);
+  const names = new Set(msgs.map((m) => m.file));
+  // What is left of a deleted conversation: a late post that cannot start a thread.
+  const orphan = !STARTERS.includes(first.kind)
+    && (['read', 'lift', 'close'].includes(first.kind) || first.to.includes('thread') || first.seen.some((f) => !names.has(f)));
+  // The initiatives it concerns: named, acted for by a sender, or addressed. Their owners now are in it.
+  const about = new Set();
+  for (const m of msgs) {
+    for (const x of [...m.about, ...m.for]) about.add(x);
+    for (const a of m.to) { const p = parseAddress(a); if (p?.id) about.add(p.id); }
+  }
+  const participants = new Set();
+  if (!orphan) {
+    for (const m of msgs) { participants.add(m.who); for (const a of m.to) for (const w of resolve(model, a)) participants.add(w); }
+    for (const x of about) { const o = ownerOf(model, x); if (o) participants.add(o); }
+  }
   const recipients = (m) => {
     const set = new Set();
     for (const a of m.to) for (const w of a === 'thread' ? participants : resolve(model, a)) set.add(w);
     set.delete(m.who);
     return set;
   };
+  // What each session had acknowledged by each of its posts, in its own order.
   const seen = new Map();
-  const mark = (who, f) => (seen.get(who) ?? seen.set(who, new Set()).get(who)).add(f);
-  for (const m of msgs) { mark(m.who, m.file); for (const f of m.seen) mark(m.who, f); }
-  const later = (m) => msgs.slice(msgs.indexOf(m) + 1);
-  let lastClose = -1;
-  msgs.forEach((m, k) => { if (m.kind === 'close') lastClose = k; });
-  const closed = lastClose >= 0 && !msgs.slice(lastClose + 1).some((m) => STARTERS.includes(m.kind) || m.kind === 'reply');
-  // A hold ends with a close, or a lift by its holder (or by someone naming the holder).
-  const holds = msgs.filter((m) => m.kind === 'hold'
-    && !later(m).some((x) => x.kind === 'close' || (x.kind === 'lift' && (x.holder || x.who) === m.who)));
-  // A question waits until someone else posts anything but a read receipt after it.
-  const asks = closed ? [] : msgs.filter((m) => m.kind === 'ask' && !later(m).some((x) => x.who !== m.who && x.kind !== 'read'));
-  // An urgent message is pending while nobody it reached has read it and nobody has posted since.
+  for (const m of msgs) {
+    const mine = seen.get(m.who) ?? seen.set(m.who, new Set()).get(m.who);
+    mine.add(m.file);
+    for (const f of m.seen) mine.add(f);
+    m.acked = new Set(mine);
+  }
+  const later = (m, x) => x.who === m.who && x.file > m.file; // the same session's later post
+  // A hold ends with its holder's lift or close, or a lift naming the holder by someone who had read it.
+  const ended = (h) => msgs.some((x) => (x.kind === 'lift' && (x.holder || x.who) === h.who && (x.who === h.who ? later(h, x) : x.acked.has(h.file)))
+    || (x.kind === 'close' && later(h, x)));
+  const holds = orphan ? [] : msgs.filter((h) => h.kind === 'hold' && !ended(h));
+  // A close counts when its author had read every message from others, wrote nothing after it, and no other hold is on.
+  const counts = (c) => c.kind === 'close' && !holds.some((h) => h.who !== c.who)
+    && msgs.every((m) => !TALK.includes(m.kind) || (m.who === c.who ? !later(c, m) : c.acked.has(m.file)));
+  const closed = orphan || msgs.some(counts);
+  // A question waits until another session posts something after reading it.
+  const asks = closed ? [] : msgs.filter((m) => m.kind === 'ask' && !msgs.some((x) => x.who !== m.who && x.kind !== 'read' && x.acked.has(m.file)));
+  // An urgent message is pending until another session has read it, or its sender has posted again.
   const urgent = closed ? [] : msgs.filter((m) => m.urgent && STARTERS.includes(m.kind)
-    && ![...recipients(m)].some((r) => seen.get(r)?.has(m.file)) && !later(m).some((x) => x.kind !== 'read'));
-  const about = new Set(first?.about ?? []);
-  for (const m of msgs) for (const a of m.to) { const p = parseAddress(a); if (p?.id) about.add(p.id); }
+    && ![...seen].some(([w, files]) => w !== m.who && files.has(m.file)) && !msgs.some((x) => later(m, x) && x.kind !== 'read'));
+  // Whoever now owns an initiative the holder acted for carries the hold on.
+  const holdOwners = (h) => {
+    const set = new Set([h.who]);
+    for (const x of h.for) { const o = ownerOf(model, x); if (o) set.add(o); }
+    return set;
+  };
   return {
-    id, messages: msgs, subject: first?.subject || id, about: [...about].sort(), participants: [...participants].sort(),
-    closed, holds, asks, urgent, recipients, seen, first: first?.time || '', last: msgs.at(-1)?.time || '',
+    id, messages: msgs, subject: orphan ? '(stray message: its conversation was deleted)' : first.subject || id,
+    about: [...about].sort(), participants: [...participants].sort(), orphan, closed, holds, asks, urgent,
+    recipients, seen, holdOwners, first: first.time, last: msgs.at(-1).time,
   };
 }
 
-/** Messages in a thread that `who` has not acknowledged. Only a post's "seen" list counts, never a clock. */
+/** Messages in a thread that `who` has not acknowledged. Only its own posts' "seen" lists count, never a clock. */
 export function unreadIn(thread, who) {
-  if (!thread.participants.includes(who)) return [];
+  if (thread.orphan || !thread.participants.includes(who)) return [];
   const mine = thread.seen.get(who) ?? new Set();
   return thread.messages.filter((m) => m.who !== who && m.kind !== 'read' && !mine.has(m.file));
 }
@@ -204,7 +263,7 @@ export function inboxFor(model, who, now = Date.now()) {
       else if (t.recipients(m).has(who)) box.waiting.push({ t, m });
     }
     for (const m of t.holds) {
-      if (m.who === who) box.held.push({ t, m });
+      if (t.holdOwners(m).has(who)) box.held.push({ t, m });
       else if (t.recipients(m).has(who)) box.holds.push({ t, m });
     }
     for (const m of overdueOf(t, who, now)) box.overdue.push({ t, m });
@@ -227,22 +286,44 @@ export function checkMessages(model) {
         if (m.agent !== f[2] || m.session !== f[3]) e('agent or session does not match the file name');
       }
       if (!KINDS.includes(m.kind)) e(`kind "${m.kind}" is not one of ${KINDS.join(', ')}`);
-      if (k === 0 && !STARTERS.includes(m.kind)) e('the first message of a thread should be fyi, ask or hold');
-      if (k === 0 && !m.subject) e('the first message needs a subject');
-      if (['fyi', 'ask', 'hold', 'reply'].includes(m.kind) && !m.to.length) e('no "to" (who it is for)');
+      if (k === 0 && !t.orphan && !STARTERS.includes(m.kind)) e('the first message of a thread should be fyi, ask or hold');
+      if (k === 0 && !t.orphan && !m.subject) e('the first message needs a subject');
+      if (TALK.includes(m.kind) && !m.to.length) e('no "to" (who it is for)');
       for (const a of m.to) {
         const p = parseAddress(a);
         if (!p) e(`"${a}" is not an address: use <tag>/<session>, owner:<project>/<topic>, linked:<project>/<topic> or thread`);
-        else if (k === 0 && p.type === 'thread') e('the first message cannot address "thread"');
+        else if (k === 0 && !t.orphan && p.type === 'thread') e('the first message cannot address "thread"');
       }
       for (const id of m.about) if (!model.initiatives.has(id)) e(`about names "${id}", which is not an initiative`);
+      for (const id of m.for) if (!model.initiatives.has(id)) e(`for names "${id}", which is not an initiative`);
       if ('urgent' in m.meta && !/^(yes|no)?$/i.test(m.meta.urgent)) e('urgent should be yes or no');
-      for (const s of m.seen) if (s === m.file || !t.messages.some((x) => x.file === s)) e(`seen names "${s}", which is not another message in this thread`);
+      if (m.kind === 'read' && !m.seen.length) e('a read receipt lists the files it read under seen:, comma separated on one line');
+      if (!t.orphan) for (const s of m.seen) if (s === m.file || !t.messages.some((x) => x.file === s)) e(`seen names "${s}", which is not another message in this thread`);
       if (m.holder && (m.kind !== 'lift' || !WHO.test(m.holder))) e('holder belongs on a lift and reads <tag>/<session>');
       if (NEEDS_TEXT.includes(m.kind) && !m.body) e('no text');
     });
   }
   return errors;
+}
+
+// ---------- what this machine has shown each session in full ----------
+// A post marks as read only what the script has printed in full to that session (inbox, show, read or watch),
+// so a message that arrived with the last pull is never marked read unseen. HQ_MESSAGES_STATE moves the folder.
+const shownDir = (env) => env.HQ_MESSAGES_STATE || path.join(os.tmpdir(), 'hq-messages-shown');
+const shownFile = (env, who) => path.join(shownDir(env), `${who.replace('/', '--')}.json`);
+export function shownTo(env, who) {
+  try { return new Set(JSON.parse(fs.readFileSync(shownFile(env, who), 'utf8'))); } catch { return new Set(); }
+}
+function remember(env, who, paths, out) {
+  if (!WHO.test(who) || !paths.length) return;
+  try {
+    const set = shownTo(env, who);
+    for (const p of paths) { set.delete(p); set.add(p); }
+    fs.mkdirSync(shownDir(env), { recursive: true });
+    fs.writeFileSync(shownFile(env, who), JSON.stringify([...set].slice(-5000)));
+  } catch (e) {
+    out(`(Could not note what you were shown: ${e.message}. Until this works, replies mark nothing read; use the read command.)`);
+  }
 }
 
 // ---------- writing ----------
@@ -271,6 +352,7 @@ export function writeMessage(root, thread, fields, body, now = new Date()) {
   if (fields.to?.length) meta.to = fields.to.join(', ');
   if (fields.subject) meta.subject = fields.subject;
   if (fields.about?.length) meta.about = fields.about.join(', ');
+  if (fields.for?.length) meta.for = fields.for.join(', ');
   if (STARTERS.includes(fields.kind)) meta.urgent = fields.urgent ? 'yes' : 'no';
   if (fields.seen?.length) meta.seen = fields.seen.join(', ');
   if (fields.holder) meta.holder = fields.holder;
@@ -298,18 +380,20 @@ const HELP = `Messages between agents (AGENTS.md section 11, details in MESSAGES
   node scripts/messages.mjs read  <thread>|--all --me <tag>/<session>
   node scripts/messages.mjs lift  <thread> --me <tag>/<session> [--holder <tag>/<session>] [--text "<why>"]
   node scripts/messages.mjs close <thread> --me <tag>/<session>           (the outcome on stdin or --text)
-  node scripts/messages.mjs show  <thread> [--remote]
+  node scripts/messages.mjs show  <thread> --me <tag>/<session> [--remote]
   node scripts/messages.mjs list  [--all] [--remote]
   node scripts/messages.mjs who
   node scripts/messages.mjs watch --me <tag>/<session> [--every 120] [--max <seconds>]
 
 Addresses: <tag>/<session>, owner:<project>/<topic> (its owner now), linked:<project>/<topic> (the owners of it
 and of every initiative linked to it), or thread (everyone already in the thread; replies default to it).
---me can also come from the HQ_ME environment variable. Commands that write create local files only:
+--me can also come from the HQ_ME environment variable. A reply, lift or close marks as read only what this
+machine has shown you in full (inbox, show, read or watch). Commands that write create local files only:
 run node scripts/check.mjs, then commit and push them like a diary entry.`;
 
 class Usage extends Error {}
 const need = (ok, why) => { if (!ok) throw new Usage(why); };
+const BOOLEANS = ['urgent', 'remote', 'all'];
 
 function parseArgs(argv) {
   const opts = { _: [] };
@@ -318,7 +402,12 @@ function parseArgs(argv) {
     if (!a.startsWith('--')) { opts._.push(a); continue; }
     const eq = a.indexOf('=');
     const name = a.slice(2, eq > 0 ? eq : undefined);
-    if (['urgent', 'remote', 'all'].includes(name)) { opts[name] = true; continue; }
+    if (BOOLEANS.includes(name)) {
+      const v = eq > 0 ? a.slice(eq + 1).toLowerCase() : 'yes';
+      need(['yes', 'true', '1', 'no', 'false', '0'].includes(v), `--${name} takes no value, or yes or no.`);
+      opts[name] = ['yes', 'true', '1'].includes(v);
+      continue;
+    }
     need(eq > 0 || k + 1 < argv.length, `--${name} needs a value`);
     opts[name] = eq > 0 ? a.slice(eq + 1) : argv[++k];
   }
@@ -330,39 +419,47 @@ const ago = (t, now) => {
   return mins < 1 ? 'just now' : mins < 60 ? `${mins} min ago` : mins < 1440 ? `${Math.round(mins / 60)} h ago` : `${Math.round(mins / 1440)} d ago`;
 };
 const firstLine = (s, n = 110) => { const l = (s.split('\n').find((x) => x.trim()) || '').trim(); return l.length > n ? l.slice(0, n - 1) + '…' : l; };
-const who = (set) => [...set].join(', ') || 'nobody yet';
+const indent = (s) => (s || '(no text)').split('\n').map((l) => `      ${l}`).join('\n');
+const names = (set) => [...set].join(', ') || 'nobody yet';
 
+/** Print what needs `me`; unread messages in full. Returns the messages it printed in full. */
 function printBox(me, box, source, now, out) {
+  const heldNote = ({ m }) => (m.who === me ? '' : ` (you took this over from ${m.who}: lift it with --holder ${m.who})`);
   const sections = [
-    ['Unread', box.unread, ({ t, m }) => `${m.kind.toUpperCase()}${m.urgent ? ', URGENT' : ''} from ${m.who}, ${ago(m.time, now)}: "${t.subject}"\n      ${firstLine(m.body) || '(no text)'}`],
+    ['Unread', box.unread, ({ t, m }) => `${m.kind.toUpperCase()}${m.urgent ? ', URGENT' : ''} from ${m.who}, ${ago(m.time, now)}, in "${t.subject}":\n${indent(m.body)}`],
     ['Waiting for your reply', box.waiting, ({ m }) => `asked by ${m.who}, ${ago(m.time, now)}: ${firstLine(m.body)}`],
     ['Holds on you (keep to them until lifted)', box.holds, ({ m }) => `from ${m.who}, ${ago(m.time, now)}: ${firstLine(m.body)}`],
-    ['Your holds (lift each when done)', box.held, ({ t, m }) => `on ${who(t.recipients(m))}: ${firstLine(m.body)}`],
-    [`Your urgent messages nobody has read for ${URGENT_MINUTES} minutes`, box.overdue, ({ t, m }) => `to ${who(t.recipients(m))}, sent ${ago(m.time, now)}. Ping Manish once on the Attention route (AGENTS.md section 7), then reply in the thread saying you did.`],
-    ['Your questions still waiting', box.asked, ({ t, m }) => `to ${who(t.recipients(m))}, ${ago(m.time, now)}: ${firstLine(m.body)}`],
+    ['Your holds (lift each when done)', box.held, (x) => `on ${names(x.t.recipients(x.m))}${heldNote(x)}: ${firstLine(x.m.body)}`],
+    [`Your urgent messages nobody has read for ${URGENT_MINUTES} minutes`, box.overdue, ({ t, m }) => `to ${names(t.recipients(m))}, sent ${ago(m.time, now)}. Ping Manish once on the Attention route (AGENTS.md section 7), then reply in the thread saying you did.`],
+    ['Your questions still waiting', box.asked, ({ t, m }) => `to ${names(t.recipients(m))}, ${ago(m.time, now)}: ${firstLine(m.body)}`],
   ].filter(([, items]) => items.length);
-  if (!sections.length) { out(`No messages for ${me} (${source}).`); return; }
+  if (!sections.length) { out(`No messages for ${me} (${source}).`); return []; }
   out(`HQ messages for ${me} (${source}):`);
   for (const [title, items, line] of sections) {
     out(`${title} (${items.length}):`);
     for (const item of items) out(`  ${item.t.id}  ${line(item)}`);
   }
-  out('Read a thread: node scripts/messages.mjs show <thread>. Then reply, or mark it read.');
+  out('Reply, or mark read, with the thread name: node scripts/messages.mjs reply <thread> ... (show <thread> prints a whole thread).');
+  return box.unread.map(({ m }) => m.path);
 }
 
+/** Print a whole thread. Returns the messages it printed in full. */
 function showThread(t, now, out) {
   out(`${t.id}: "${t.subject}" (${t.closed ? 'closed' : 'open'})`);
-  out(`About: ${t.about.join(', ') || 'no initiative named'}. In it: ${t.participants.join(', ')}.`);
+  out(`About: ${t.about.join(', ') || 'no initiative named'}. In it: ${t.participants.join(', ') || 'nobody'}.`);
+  const shown = [];
   for (const m of t.messages) {
     if (m.kind === 'read') continue;
     const to = m.to.length ? ` to ${m.to.join(', ')}` : '';
-    out(`\n${m.time.replace('T', ' ').replace('Z', ' UTC')} (${ago(m.time, now)})  ${m.kind.toUpperCase()}${m.urgent ? ', URGENT' : ''} from ${m.who}${to}${m.holder ? `, for the hold of ${m.holder}` : ''}`);
+    out(`\n${m.time.replace('T', ' ').replace('Z', ' UTC')} (${ago(m.time, now)})  ${m.kind.toUpperCase()}${m.urgent ? ', URGENT' : ''} from ${m.who}${to}${m.holder ? `, for the hold of ${m.holder}` : ''}  [${m.file}]`);
     for (const l of (m.body || '(no text)').split('\n')) out(`  ${l}`);
     const unseen = [...t.recipients(m)].filter((r) => !t.seen.get(r)?.has(m.file));
     if (unseen.length) out(`  Not read yet by: ${unseen.join(', ')}`);
+    shown.push(m.path);
   }
   if (t.holds.length) out(`\nHolds in place: ${t.holds.map((m) => `${m.who} (${firstLine(m.body, 60)})`).join('; ')}`);
   if (t.asks.length) out(`Waiting for a reply: ${t.asks.map((m) => `${m.who} asked ${ago(m.time, now)}`).join('; ')}`);
+  return shown;
 }
 
 function readText(opts, required) {
@@ -387,6 +484,27 @@ function addresses(model, value, { allowThread }) {
   }
   return to;
 }
+
+/** A session address that nothing in HQ has ever named is probably a typo: say so, without refusing. */
+function warnUnknown(model, to, out) {
+  const known = new Set();
+  for (const i of readInitiatives()) {
+    if (i.owner && i.owner_session) known.add(`${i.owner}/${i.owner_session}`);
+    for (const e of i.diary) known.add(`${e.agent}/${e.session}`);
+  }
+  for (const t of model.threads.values()) for (const m of t.messages) known.add(m.who);
+  for (const a of to) if (WHO.test(a) && !known.has(a)) out(`Note: ${a} has written nothing in HQ yet. Check the address, or use owner:<project>/<topic>.`);
+}
+
+/** Of a session's unread messages in a thread, those this machine has shown it in full (a post acknowledges only these). */
+function acknowledge(t, me, env) {
+  const unread = unreadIn({ ...t, participants: [...new Set([...t.participants, me])] }, me);
+  const shown = shownTo(env, me);
+  return { seen: unread.filter((m) => shown.has(m.path)).map((m) => m.file), unshown: unread.filter((m) => !shown.has(m.path)) };
+}
+const unshownNote = (t, me, unshown) => (unshown.length
+  ? `Not marked read, because you have not been shown them yet: ${unshown.map((m) => m.file).join(', ')}. Read them with: node scripts/messages.mjs show ${t.id} --me ${me}`
+  : '');
 
 const nextStep = (rel) => `Wrote ${rel}\nNext: node scripts/check.mjs, then commit and push it: git add -- ${path.dirname(rel)} && git commit -m "messages: <what> [<your tag>]" && git push`;
 
@@ -414,19 +532,20 @@ export async function main(argv, { root = ROOT, out = console.log, env = process
     case 'inbox': {
       needMe();
       const { model, source } = load();
-      printBox(me, inboxFor(model, me, now.getTime()), source, now.getTime(), out);
+      remember(env, me, printBox(me, inboxFor(model, me, now.getTime()), source, now.getTime(), out), out);
       return 0;
     }
     case 'show': {
       const { model } = load();
-      showThread(thread(model), now.getTime(), out);
+      const shown = showThread(thread(model), now.getTime(), out);
+      if (WHO.test(me)) remember(env, me, shown, out);
       return 0;
     }
     case 'list': {
       const { model, source } = load();
       const ts = [...model.threads.values()].filter((t) => opts.all || !t.closed).sort((a, b) => b.last.localeCompare(a.last));
       if (!ts.length) { out(`No ${opts.all ? '' : 'open '}threads (${source}).`); return 0; }
-      for (const t of ts) out(`${t.id}  ${t.closed ? 'closed' : 'open'}  last ${ago(t.last, now.getTime())}  "${t.subject}"  in it: ${t.participants.join(', ')}`);
+      for (const t of ts) out(`${t.id}  ${t.closed ? 'closed' : 'open'}  last ${ago(t.last, now.getTime())}  "${t.subject}"  in it: ${t.participants.join(', ') || 'nobody'}`);
       return 0;
     }
     case 'who': {
@@ -453,13 +572,15 @@ export async function main(argv, { root = ROOT, out = console.log, env = process
       need(reach.size, 'That reaches only you. Address someone else.');
       const subject = String(opts.subject || '').trim();
       need(subject && !subject.includes('\n'), 'Give a one-line --subject.');
-      const about = list(opts.about);
+      const about = new Set(list(opts.about));
       for (const id of about) need(model.initiatives.has(id), `${id} is not an initiative.`);
+      for (const a of to) if (WHO.test(a)) for (const id of ownedBy(model, a)) about.add(id); // so their successor joins in
       const text = readText(opts, true);
       checkText(text);
       need(text.trim(), 'Write the message text.');
-      const rel = writeMessage(root, threadId(subject, now), { who: me, kind, to, subject, about, urgent: opts.urgent }, text, now);
-      out(nextStep(rel));
+      const fields = { who: me, kind, to, subject, about: [...about].sort(), for: ownedBy(model, me), urgent: opts.urgent };
+      out(nextStep(writeMessage(root, threadId(subject, now), fields, text, now)));
+      warnUnknown(model, to, out);
       return 0;
     }
     case 'reply': {
@@ -473,20 +594,25 @@ export async function main(argv, { root = ROOT, out = console.log, env = process
       const text = readText(opts, true);
       checkText(text);
       need(text.trim(), 'Write the reply text.');
-      const seen = unreadIn({ ...t, participants: [...t.participants, me] }, me).map((m) => m.file);
-      out(nextStep(writeMessage(root, t.id, { who: me, kind, to, urgent: opts.urgent, seen }, text, now)));
+      const { seen, unshown } = acknowledge(t, me, env);
+      out(nextStep(writeMessage(root, t.id, { who: me, kind, to, urgent: opts.urgent, seen, for: ownedBy(model, me) }, text, now)));
+      if (unshown.length) out(unshownNote(t, me, unshown));
+      warnUnknown(model, to, out);
       return 0;
     }
     case 'read': {
       needMe();
       const model = readModel(snapshotFromDisk(root));
-      const targets = opts.all ? [...model.threads.values()] : [thread(model)];
+      const targets = opts.all ? [...model.threads.values()].filter((t) => t.participants.includes(me)) : [thread(model)];
       const written = [];
       for (const t of targets) {
-        const seen = unreadIn(opts.all ? t : { ...t, participants: [...t.participants, me] }, me).map((m) => m.file);
-        if (seen.length) written.push(writeMessage(root, t.id, { who: me, kind: 'read', seen }, '', now));
+        const unread = unreadIn({ ...t, participants: [...new Set([...t.participants, me])] }, me);
+        if (!unread.length) continue;
+        out(`${t.id}: "${t.subject}"`);
+        for (const m of unread) out(`  ${m.kind.toUpperCase()}${m.urgent ? ', URGENT' : ''} from ${m.who}, ${ago(m.time, now.getTime())}:\n${indent(m.body)}`);
+        written.push(writeMessage(root, t.id, { who: me, kind: 'read', seen: unread.map((m) => m.file) }, '', now));
       }
-      out(written.length ? `Marked read:\n${written.map((w) => `  ${w}`).join('\n')}\nNext: commit and push them with your other HQ changes.` : 'Nothing unread.');
+      out(written.length ? `Marked read (shown above):\n${written.map((w) => `  ${w}`).join('\n')}\nNext: commit and push them with your other HQ changes.` : 'Nothing unread.');
       return 0;
     }
     case 'lift': {
@@ -495,12 +621,15 @@ export async function main(argv, { root = ROOT, out = console.log, env = process
       const t = thread(model);
       const holder = opts.holder || me;
       need(WHO.test(holder), '--holder reads <tag>/<session>.');
-      need(t.holds.some((m) => m.who === holder), `${holder} has no hold in place in ${t.id}.`);
+      const hold = t.holds.find((m) => m.who === holder);
+      need(hold, `${holder} has no hold in place in ${t.id}.`);
       const text = readText(opts, false);
       checkText(text);
       if (holder !== me) need(text.trim(), 'Say with --text why you lift another session\'s hold (for example, you took over its work).');
-      const seen = unreadIn({ ...t, participants: [...t.participants, me] }, me).map((m) => m.file);
-      out(nextStep(writeMessage(root, t.id, { who: me, kind: 'lift', to: ['thread'], seen, holder: holder === me ? '' : holder }, text || 'Hold lifted.', now)));
+      const { seen, unshown } = acknowledge(t, me, env);
+      if (holder !== me) need(seen.includes(hold.file) || t.seen.get(me)?.has(hold.file), `Read the hold first: node scripts/messages.mjs show ${t.id} --me ${me}`);
+      out(nextStep(writeMessage(root, t.id, { who: me, kind: 'lift', to: ['thread'], seen, holder: holder === me ? '' : holder, for: ownedBy(model, me) }, text || 'Hold lifted.', now)));
+      if (unshown.length) out(unshownNote(t, me, unshown));
       return 0;
     }
     case 'close': {
@@ -508,18 +637,19 @@ export async function main(argv, { root = ROOT, out = console.log, env = process
       const model = readModel(snapshotFromDisk(root));
       const t = thread(model);
       need(!t.closed, `${t.id} is already closed.`);
-      const others = t.holds.filter((m) => m.who !== me);
-      need(!others.length, `Holds by ${[...new Set(others.map((m) => m.who))].join(', ')} are still in place. Only a holder can lift a hold; ask them in the thread.`);
+      const others = [...new Set(t.holds.filter((m) => m.who !== me).map((m) => m.who))];
+      need(!others.length, `Holds by ${others.join(', ')} are still in place. Their holder lifts them; a session that took over the holder's work lifts them with: node scripts/messages.mjs lift ${t.id} --me ${me} --holder <holder> --text "<why>"`);
+      const { seen, unshown } = acknowledge(t, me, env);
+      need(!unshown.some((m) => TALK.includes(m.kind)), `Read the whole thread before closing it: node scripts/messages.mjs show ${t.id} --me ${me}`);
       const text = readText(opts, true);
       checkText(text);
       need(text.trim(), 'Write the outcome of the conversation.');
-      const seen = unreadIn({ ...t, participants: [...t.participants, me] }, me).map((m) => m.file);
-      out(nextStep(writeMessage(root, t.id, { who: me, kind: 'close', to: ['thread'], seen }, text, now)));
+      out(nextStep(writeMessage(root, t.id, { who: me, kind: 'close', to: ['thread'], seen, for: ownedBy(model, me) }, text, now)));
       return 0;
     }
     case 'watch':
       needMe();
-      return watch(root, me, opts, out);
+      return watch(root, me, opts, out, env);
     default:
       throw new Usage(`Unknown command "${command}". Run: node scripts/messages.mjs help`);
   }
@@ -527,39 +657,44 @@ export async function main(argv, { root = ROOT, out = console.log, env = process
 
 const seconds = (v, d) => { const n = v === undefined ? d : Number(v); need(Number.isInteger(n) && n >= 0, 'Give whole seconds.'); return n; };
 
-/** Wait for something new for `me` on main: a message, a question, a hold, or an urgent message of yours going unread. */
-async function watch(root, me, opts, out) {
+/** Wait until main holds something for `me` that this checkout lacks, or one of its urgent messages goes unread too long. */
+async function watch(root, me, opts, out, env) {
   const every = Math.max(1, seconds(opts.every, 120));
   const beat = Math.max(1, seconds(opts.beat, 1200));
   const max = seconds(opts.max, 0);
   const remote = opts['remote-name'] || 'origin';
-  const keys = (box) => new Set(['unread', 'waiting', 'holds', 'overdue'].flatMap((k) => box[k].map((x) => `${k} ${x.m.path}`)));
+  const local = readModel(snapshotFromDisk(root));
+  const have = new Set([...local.threads.values()].flatMap((t) => t.messages.map((m) => m.path)));
+  const overdueAtStart = new Set(inboxFor(local, me, Date.now()).overdue.map((x) => x.m.path));
   const start = Date.now();
-  let base = null;
+  let reads = 0;
   let failures = 0;
   let lastLine = Date.now();
+  out(`Watching HQ main for ${me} every ${every} s. Anything for you that this checkout does not have yet wakes you, at once if main has it already.`);
   for (;;) {
     try {
       const head = fetchMain(root, remote);
       const box = inboxFor(readModel(snapshotFromGit(root, WATCH_REF)), me, Date.now());
+      reads++;
       failures = 0;
-      const current = keys(box);
-      if (!base) {
-        base = current;
-        out(`Watching HQ main for ${me} every ${every} s (main at ${head}; ${box.unread.length} unread already).`);
-        lastLine = Date.now();
-      } else if ([...current].some((k) => !base.has(k))) {
+      const fresh = ['unread', 'waiting', 'holds'].some((k) => box[k].some((x) => !have.has(x.m.path)))
+        || box.overdue.some((x) => !overdueAtStart.has(x.m.path));
+      if (fresh) {
         out(`Something new for ${me} on main at ${head}:`);
-        printBox(me, box, `main at ${head}`, Date.now(), out);
-        out('Pull HQ, read and answer. Watch again while the conversation goes on.');
+        remember(env, me, printBox(me, box, `main at ${head}`, Date.now(), out), out);
+        out('Pull HQ, then answer. Watch again while the conversation goes on.');
         return 0;
       }
     } catch (e) {
       failures++;
       out(`Could not read HQ main (${failures} in a row): ${e.message}`);
-      if (failures >= 15) { out('Stopped watching: HQ main could not be read for a long time. Check access, then watch again.'); return 1; }
+      if (failures >= 15) { out('Stopped watching: HQ main could not be read 15 times in a row. Check access, then watch again.'); return 1; }
     }
-    if (max && Date.now() - start >= max * 1000) { out(`Stopped watching after ${max} s: nothing new.`); return 0; }
+    if (max && Date.now() - start >= max * 1000) {
+      if (!reads) { out(`Stopped watching after ${max} s without once reading HQ main. Check access, then watch again.`); return 1; }
+      out(`Stopped watching after ${max} s: nothing new.`);
+      return 0;
+    }
     if (Date.now() - lastLine >= beat * 1000) { out(`Still watching (${new Date().toISOString().slice(11, 16)} UTC): nothing new.`); lastLine = Date.now(); }
     await new Promise((r) => setTimeout(r, every * 1000));
   }

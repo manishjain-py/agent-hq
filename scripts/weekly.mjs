@@ -125,9 +125,12 @@ for (const i of readInitiatives()) {
 for (const t of readModel(snapshotFromDisk(ROOT)).threads.values()) {
   const last = new Date(t.last);
   if (!t.closed || Number.isNaN(last.getTime()) || last >= cutoff) continue;
+  // Only the message files it read: anything else in the folder stays for the format check to flag.
+  for (const m of t.messages) {
+    log('delete', m.path);
+    if (!dry) fs.unlinkSync(path.join(ROOT, m.path));
+  }
   const dir = path.join(ROOT, 'messages', t.id);
-  if (!fs.lstatSync(dir).isDirectory()) continue;
-  log('delete', path.relative(ROOT, dir));
-  if (!dry) fs.rmSync(dir, { recursive: true, force: true });
+  if (!dry && fs.readdirSync(dir).length === 0) fs.rmdirSync(dir);
 }
 log('done');

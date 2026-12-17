@@ -68,6 +68,7 @@ if (fs.existsSync(messagesDir)) {
     if (t.startsWith('.')) continue;
     if (!fs.lstatSync(tp).isDirectory()) { errors.push(`messages/${t}: put each message in a thread folder`); continue; }
     for (const f of fs.readdirSync(tp)) {
+      if (f.startsWith('.')) continue; // .DS_Store and editor files never reach git (.gitignore) and are not messages
       if (!f.endsWith('.md') || !fs.lstatSync(path.join(tp, f)).isFile()) errors.push(`messages/${t}/${f}: only message files (.md) belong in a thread folder`);
     }
   }
