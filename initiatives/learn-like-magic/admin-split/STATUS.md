@@ -8,7 +8,7 @@ repos: manishjain-py/learnlikemagic@main, manishjain-py/learnlikemagic-admin@mai
 last_commit: 14950d177
 pr: https://github.com/manishjain-py/learnlikemagic/pull/911
 started: 2026-12-17
-updated: 2026-12-17T18:43:48Z
+updated: 2026-12-17T18:56:29Z
 next: Two builds are reviewed and merged (the admin repo stands without the old copies; the content server's folder becomes movable), then the copy in the Content Lab
 ---
 
