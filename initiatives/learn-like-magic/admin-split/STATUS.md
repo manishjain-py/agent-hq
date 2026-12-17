@@ -9,8 +9,8 @@ last_commit: 9658e0bf3
 pr: https://github.com/manishjain-py/learnlikemagic/pull/912
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-17T20:58:03Z
-next: App pull request 912 (the content server's folder becomes movable) is tested and merged, then the folder is copied into the Content Lab
+updated: 2026-12-17T21:22:58Z
+next: App pull request 912 merges when its tests are green, then the Content Lab's copy (89), then the light content page and the admin server's own content pages
 ---
 
 # Admin split
