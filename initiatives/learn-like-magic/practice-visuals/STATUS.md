@@ -5,10 +5,10 @@ state: active
 owner: code-manishjainpy-mac48
 owner_session: czfxyr
 repos: manishjain-py/learnlikemagic@feat/practice-visuals-closeout, manishjain-py/learnlikemagic-content-lab@feat/practice-visuals-closeout-lab
-last_commit: 29b8bf333
+last_commit: 815d9ee18
 pr: https://github.com/manishjain-py/learnlikemagic/pull/895
 started: 2026-12-11
-updated: 2026-12-17T02:43:49Z
+updated: 2026-12-17T04:45:48Z
 next: practice-visuals-controller-22 runs the close-out (app PR 895, lab PR 83) and the iPhone 1.6.3 release records
 ---
 
@@ -51,7 +51,10 @@ the close-out, the release records, the cleanup.
 
 ## Next steps
 
-1. The close-out: main merged into PR 895 with the verdict, the full gate, one push each, both merges, the lab folder move.
+1. The close-out: PR 895 is pushed (815d9ee18, 04:45 UTC): main merged in, the Maths verdict and new parked entries added,
+   the tracker folder deleted, the full gate PASSED on bc3246417 (88.23), two old review points fixed in the docs. Next:
+   its review (round five), CI, merge. Lab PR 83 is ready locally (lab main merged, decision 13 closed) and is pushed in a later
+   review turn, then merged, then the lab folder move.
 2. When Apple publishes 1.6.3: one post on the UX feedback PR, one records PR.
 3. The cleanup, then state: done.
 
