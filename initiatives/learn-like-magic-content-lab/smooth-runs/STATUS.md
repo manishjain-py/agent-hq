@@ -9,8 +9,8 @@ last_commit: 2abd4ec
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T05:25:59Z
-next: Check the four package briefs, make one lab worktree per package, start the fenced Codex builders
+updated: 2026-12-18T05:48:25Z
+next: Fold the checks of the package briefs, then start the fenced Codex builders for the Mac packages; the Windows laptop work comes last
 ---
 
 # Smooth chapter runs everywhere
@@ -37,13 +37,16 @@ the freeze: the admin split was told which shared files the plan touches and ans
 opens today; our builders start from the lab main in other files and pin the shared edits to its commit; our parked
 notes ride on its next app pull request).
 
+2026-12-18T05:48:25Z: all four package briefs are written, and a second Codex job checked each against the code; their writers
+are folding the checks. One lab worktree per package exists, each with a proven fence. Manish answered the open
+question: the Windows laptop work comes once everything else is done, so the Mac packages are built and proven first.
+
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
 small folds, one parked line, the rest answered: only real breakage on a path a run really uses is fixed, and no
 decision of Manish changes). A Codex job folded the rulings, a second Codex job checked that fold alone (7 defects),
 and the controller corrected the documents. No code has changed and no factory run has started for this build.
-Running: four fenced read-only Codex jobs that draft the package briefs (since 05:18 UTC), and the controller's
-message watcher.
+Running: Codex jobs that fold the briefs' checks, and the controller's message watcher.
 
 How the build works (Manish, 2026-12-18): a Claude Code session on Fable stays the controller, and the heavy work
 goes to fenced Codex jobs on the same Mac (GPT-6.3 Astra, ultra effort), the way the admin split runs on mac36.
@@ -72,21 +75,24 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
 
 ## Next steps
 
-1. Check the four package briefs (a second Codex job each), make one lab worktree per package, prove the fence on
-   each, start the builders for every package that can start at once.
+1. Fold the briefs' checks, then start the builders for the Mac packages (how a Codex chapter flows, each Mac's
+   preparation, the proof fixtures). The Windows package is built after them (Manish, 2026-12-18).
 2. Send the admin split the text of the parked notes today; pin the shared edits to the commit it names in the
    messages thread.
-3. Ask Manish the one yes or no on a start updating his lab folder, after his answer on the laptop sitting.
+3. Manish's yes or no on a start updating his lab folder (asked 2026-12-18); then book the short session at a Mac.
 
 ## Blockers and questions for Manish
 
-- Open (questions/2026-12-18T030048Z): when can he sit about 30 minutes at the Windows laptop, to start its Claude
-  Code session and sign Codex in? Recommended: Saturday 19 December, his morning. He answers in the session
-  smooth-runs-controller-5 on mac64 (Terminal window 190).
-- For the same sitting: his yes by name to some untracked skill files on a Mac's tidy list, his yes to make two Macs
-  ready for Codex chapters, and the real chapters for the proof. The last review round added small things to his
-  list, none a decision: one harmless message in the laptop's Codex app, a sign-in after each planned reboot there,
-  one consent click at each Mac's readiness, and a fourth typed reply in the later Codex app session.
+- Open (the newest file in questions/): may a Codex chapter start update his lab folder by itself when it is behind
+  and nothing else is using it? Recommended: yes. He answers in the session smooth-runs-controller-5 on mac64
+  (Terminal window 190).
+- Answered 2026-12-18T05:46:00Z: the Windows laptop work comes once everything else is done (his words: "Windows
+  laptop work will do once everything else is done"). The laptop sitting and every step that needs the laptop are
+  last.
+- For one short session at a Mac, booked a day ahead once the Mac tools are built: his yes by name to some untracked
+  skill files on a Mac's tidy list, his yes to make two Macs ready for Codex chapters (one consent click each), and
+  the real chapters for the proof. Later: a short session at his Codex app (four typed replies). Last: the laptop
+  sitting (one harmless message in the laptop's Codex app, a sign-in after each planned reboot there).
 
 ## Links
 
