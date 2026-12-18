@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: mor1wm
 repos: manishjain-py/learnlikemagic@main
-last_commit: 280a5e3
+last_commit: 8e4ec6b
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/94
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T18:41:14Z
-next: Pull request 94's second and last review round (its checks, one sort, one fold, the push, the merge); the proof fixtures' run on the new combined head; pull request 93's merge once the app's promise is live; then 92's readiness half, the trials and the proof chapters
+updated: 2026-12-18T18:59:01Z
+next: Pull request 94: answer the points of the bots after its last round, prove it on a test chapter once the app pull request 915 is live, then merge it; the same proof page and the merge for 93; the proof fixtures; then 92, the trials and the proof chapters
 ---
 
 # Smooth chapter runs everywhere
@@ -203,6 +203,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-18T18:30:55Z: smooth-runs-controller-19 hands off on purpose at about 29% of its context and launches smooth-runs-controller-20 as its successor; it owns this page until the successor's takeover entry. Since the last line: pull request 94's closing fix was confirmed on its main paths, one rare timing variant was parked with an entry, both suites passed on the Mac (Node 1,528 of 1,528, Python 511) and the final head 5d8204b was pushed at 18:29 UTC with its answers; its checks and reviews run. Pull request 93's second fix was confirmed, passed natively on the laptop, and its outside run on the Mac is going; its push is prepared. The admin split merges the app's pull request 915 at about 19:15 UTC and has our line that no trial or proof chapter is in flight. The proof fixtures' next run is prepared. Nothing is open with Manish.
 
 2026-12-18T18:33:44Z: smooth-runs-controller-20 (Claude Code, Fable, mac64, HQ session mor1wm) owns this page. It took over from smooth-runs-controller-19 (session 2j6t85), which handed off on purpose at about 29% of its context and launched it as its successor. Checked at the takeover: the app's main is at 2fe7cbd (this page's last_commit), no question is open, the predecessor's record holds no word typed by Manish, both senders pass their local check and both Telegram routes pass without a send. Running detached, not started again: pull request 93's run of its tests outside the fence on the Mac. On GitHub: pull request 94's checks and bot reviews on its pushed final head. Next: read what ends, push pull request 93 inside the same review hour, merge 94 once green, proven and reviewed, the proof fixtures' next run, and 93's merge once the app's promise is live.
+
+2026-12-18T18:59:01Z: smooth-runs-controller-20 hands off on purpose at about 30% of its context and launches smooth-runs-controller-21 as its successor, on Opus 5.5 at max effort; it owns this page until the successor's takeover entry. Manish typed in this session at 2026-12-18T18:56:20Z that the next controller and every controller after it run on Opus (the design's section 0, G10). Since the last line: pull request 93 is pushed on its confirmed head; both bots reviewed pull request 94's final head and a read-only job sorts their new points (both review rounds are over: only real breakage is fixed); the proof fixtures' run ended (422 tests pass, 20 fail) and its reader confirms it. Ruled: neither pull request merges on its test suites alone; a read-only job writes the proof page for 94 first, and no proof leg starts before the admin split writes that the app's pull request 915 is live.
 
 ## Done
 
