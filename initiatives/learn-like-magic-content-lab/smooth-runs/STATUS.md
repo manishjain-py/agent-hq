@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: uyqxou
 repos: manishjain-py/learnlikemagic@main
-last_commit: 1f3d354
+last_commit: eb196c1
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T04:06:42Z
-next: Check and push the fold of the round 1 rulings, run the last review round, freeze, then start the packages
+updated: 2026-12-18T04:22:52Z
+next: Rule on review round 2 (fix only real breakage on a used path), fold, freeze, then start the packages
 ---
 
 # Smooth chapter runs everywhere
@@ -26,18 +26,17 @@ own as often as a Claude Code run on a Mac does, stopping only for what truly ne
 
 ## Where it stands
 
-2026-12-18T03:38:19Z: smooth-runs-controller-3 (Claude Code, Fable, mac64, HQ session uyqxou, Terminal window 181) took over
-from smooth-runs-controller-2 (HQ session 5myzbv), which handed off at about 48% of its context and writes nothing
-more for this build. The open question below is answered in smooth-runs-controller-3's session.
+2026-12-18T04:22:52Z: smooth-runs-controller-3 (mac64, HQ session uyqxou) handed off at 46% of its context to
+smooth-runs-controller-4 (Claude Code, Fable, mac64), which takes over with a takeover entry. Until that entry is
+here, session uyqxou still owns this page.
 
-The design is written and not yet frozen. Its sections 1 to 8 and the implementation plan are in the working folder
-on the app repo's main (docs/feature-development/smooth-runs; the app repo is private), with the five fact-checked
-drafts they came from. Review round 1 ended at 03:47 UTC: five fenced read-only Codex readers, one lens each
-(premise, runner code, failure and safety, Windows, cost and proof), gave 60 findings, many of them serious and
-several found by two or three readers independently. A second look runs since 03:46 UTC: five fenced Codex checkers
-try to refute each finding against the code and say whether it is new with this design or exists today; the
-controller then rules, a Codex job folds the rulings into the design and the plan, and one last review round
-follows. No code has changed and no factory run has started for this build.
+The design and the plan are written, reviewed once and folded; they are not yet frozen (working folder on the app
+repo's main, docs/feature-development/smooth-runs, commit eb196c1; the app repo is private). Review round 1 gave 77
+points; six Codex checkers tried to refute each against the code; the controller ruled on all of them in 47 rulings
+(what exists in today's runs on both engines is parked, the rest folded; no decision of Manish changes); a Codex job
+folded the rulings and the controller checked the fold sentence by sentence. Review round 2, the last, runs since
+04:19 UTC on the folded documents: six fenced read-only Codex readers and one Claude reader. No code has changed and
+no factory run has started for this build.
 
 How the build works (Manish, 2026-12-18): a Claude Code session on Fable stays the controller, and the heavy work
 goes to fenced Codex jobs on the same Mac (GPT-6.3 Astra, ultra effort), the way the admin split runs on mac36.
@@ -57,11 +56,13 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
 5. 2026-12-18: review round 1 started; hand-off to smooth-runs-controller-3.
 6. 2026-12-18: takeover by smooth-runs-controller-3; review round 1 ended with 60 findings; the two finished
    sessions' windows closed.
+7. 2026-12-18: round 1 ruled (47 rulings on 77 points) and folded; round 2 started; hand-off to
+   smooth-runs-controller-4.
 
 ## Next steps
 
-1. Rule on each finding after its second look; fold what changes a real outcome; park or answer the rest in a line.
-2. One last review round on the folded documents; freeze.
+1. Rule on review round 2: fix only real breakage on a used path, park the rest in a line each; fold; freeze.
+2. Ask Manish the one yes or no on a start updating his lab folder, after his answer on the laptop sitting.
 3. Tell the admin split which of its files the frozen plan touches, in the messages thread.
 4. Start every package that can start at once: fenced Codex builders, one lab worktree and pull request each.
 
