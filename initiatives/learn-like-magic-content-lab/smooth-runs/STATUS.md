@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: qq3l6g
 repos: manishjain-py/learnlikemagic@main
-last_commit: eb196c1
+last_commit: 10392ee
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
 updated: 2026-12-18T04:46:50Z
-next: Rule on review round 2 (fix only real breakage on a used path), fold, freeze, then start the packages
+next: Tell the admin split which shared files the frozen plan touches, then start the packages (a brief, a lab worktree and a pull request each)
 ---
 
 # Smooth chapter runs everywhere
@@ -26,18 +26,17 @@ own as often as a Claude Code run on a Mac does, stopping only for what truly ne
 
 ## Where it stands
 
-2026-12-18T04:25:14Z: smooth-runs-controller-4 (Claude Code, Fable, mac64, HQ session qq3l6g) took over from
-smooth-runs-controller-3 (HQ session uyqxou), which handed off at 46% of its context. Checked at the takeover: the
-working folder's newest commit on the app repo's main (eb196c1, as this page says), the open question, the messages
-inbox, and both Telegram routes without sending.
+2026-12-18T05:15:51Z: the design and the plan are frozen (app repo main, working folder docs/feature-development/smooth-runs,
+commit 2481ca0; the app repo is private). smooth-runs-controller-4 (Claude Code, Fable, mac64, HQ session qq3l6g)
+owns this page since its takeover of 2026-12-18T04:25:14Z from smooth-runs-controller-3 (session uyqxou), whose
+window is closed.
 
-The design and the plan are written, reviewed once and folded; they are not yet frozen (working folder on the app
-repo's main, docs/feature-development/smooth-runs, commit eb196c1; the app repo is private). Review round 1 gave 77
-points; six Codex checkers tried to refute each against the code; the controller ruled on all of them in 47 rulings
-(what exists in today's runs on both engines is parked, the rest folded; no decision of Manish changes); a Codex job
-folded the rulings and the controller checked the fold sentence by sentence. Review round 2, the last, runs since
-04:19 UTC on the folded documents: six fenced read-only Codex readers and one Claude reader. No code has changed and
-no factory run has started for this build.
+Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
+77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
+small folds, one parked line, the rest answered: only real breakage on a path a run really uses is fixed, and no
+decision of Manish changes). A Codex job folded the rulings, a second Codex job checked that fold alone (7 defects),
+and the controller corrected the documents. No code has changed and no factory run has started for this build.
+Nothing runs now but the controller's session and its message watcher.
 
 How the build works (Manish, 2026-12-18): a Claude Code session on Fable stays the controller, and the heavy work
 goes to fenced Codex jobs on the same Mac (GPT-6.3 Astra, ultra effort), the way the admin split runs on mac36.
@@ -59,20 +58,26 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
    sessions' windows closed.
 7. 2026-12-18: round 1 ruled (47 rulings on 77 points) and folded; round 2 started; hand-off to
    smooth-runs-controller-4.
+8. 2026-12-18: takeover by smooth-runs-controller-4; review round 2 (77 points) checked by Codex jobs and ruled.
+9. 2026-12-18: the rulings folded, the fold checked and corrected; the design and the plan frozen.
 
 ## Next steps
 
-1. Rule on review round 2: fix only real breakage on a used path, park the rest in a line each; fold; freeze.
+1. Tell the admin split, in the messages thread, which of its files the frozen plan touches and in which package,
+   and ask when its draft of the per-machine server choice opens.
 2. Ask Manish the one yes or no on a start updating his lab folder, after his answer on the laptop sitting.
-3. Tell the admin split which of its files the frozen plan touches, in the messages thread.
-4. Start every package that can start at once: fenced Codex builders, one lab worktree and pull request each.
+3. Kickoff: one brief, one lab worktree and one pull request per package; fenced Codex builders for every package
+   that can start at once; the controller pushes, opens the pull requests, runs the gates and merges.
 
 ## Blockers and questions for Manish
 
 - Open (questions/2026-12-18T030048Z): when can he sit about 30 minutes at the Windows laptop, to start its Claude
-  Code session and sign Codex in? Recommended: Saturday 19 December, his morning.
+  Code session and sign Codex in? Recommended: Saturday 19 December, his morning. He answers in the session
+  smooth-runs-controller-4 on mac64.
 - For the same sitting: his yes by name to some untracked skill files on a Mac's tidy list, his yes to make two Macs
-  ready for Codex chapters, and the real chapters for the proof.
+  ready for Codex chapters, and the real chapters for the proof. The last review round added small things to his
+  list, none a decision: one harmless message in the laptop's Codex app, a sign-in after each planned reboot there,
+  one consent click at each Mac's readiness, and a fourth typed reply in the later Codex app session.
 
 ## Links
 
