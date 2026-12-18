@@ -4,13 +4,13 @@ goal: The admin parts of Learn Like Magic live in their own repo, so the core re
 state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: l1xxae
-repos: manishjain-py/learnlikemagic@feat/content-board-light, manishjain-py/learnlikemagic-admin@feat/content-readers, manishjain-py/learnlikemagic-content-lab@feat/content-server-copy
+repos: manishjain-py/learnlikemagic@feat/content-board-light, manishjain-py/learnlikemagic-admin@feat/content-readers
 last_commit: 71910c888
 pr: https://github.com/manishjain-py/learnlikemagic/pull/913
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-17T22:51:52Z
-next: The Content Lab's copy (89) merges after a small repair of its copy tool, then the light content page (913), then the admin server's own content pages
+updated: 2026-12-18T00:30:48Z
+next: The light content page (913) merges when its tests are green, then the lab's copy follows it, then the admin server answers the content pages itself (admin pull request 13)
 ---
 
 # Admin split
@@ -34,6 +34,7 @@ admin pages may be deleted.
 - Each repo looks after its own tables since 2026-12-17 17:25 UTC (pull request 911). The team skills stand in the admin repo since 17:52 UTC; no Mac uses them from there yet.
 - The admin repo needs nothing of the old copies since 2026-12-17 19:45 UTC. A check opens every admin page after a release.
 - The content server's folder can stand anywhere since 2026-12-17 22:50 UTC (pull request 912), the first of the seven steps that move it to the Content Lab.
+- The same folder stands in the Content Lab as an unused copy since 2026-12-18 00:21 UTC (lab pull request 89); a check keeps it equal to the app's. No run uses it: that switch waits for Manish's word.
 - Session admin-split-controller-12 (l1xxae) took over from admin-split-controller-11 (6rn7m0) on 2026-12-17, by its hand-off. A Claude session controls; Codex workers do the heavy building.
 
 ## Done
@@ -46,7 +47,7 @@ admin pages may be deleted.
 1. The watch over the UX team's page is paused at Manish's word since 2026-12-14; when he resumes it, it starts from the admin repo's copy of its skill.
 2. The interview about the admin pages (ready: eleven short questions), then a ten-minute walk with Manish.
 3. From 2026-12-24, after a quiet week, the old code leaves the core.
-4. The content server moves to the Content Lab in seven small steps; the first is live (912), the second is the lab's pull request 89 (an unused copy), the third makes the admin server answer the content pages (913 first).
+4. The content server moves to the Content Lab in seven small steps; the first two are done (912, lab 89); the third makes the admin server answer the content pages (app 913 first, then admin 13).
 
 ## Blockers and questions for Manish
 
