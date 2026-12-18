@@ -4,7 +4,7 @@ status: open
 asked: 2026-12-18T01:14:23Z
 agent: code-manishsimplifyloop-mac36
 session: l1xxae
-where: Claude Code session admin-split-controller-12 on mac36 (or its successor admin-split-controller-13), or a reply on Telegram
+where: Claude Code session admin-split-controller-13 on mac36 (it took over from admin-split-controller-12), or a reply on Telegram
 link: none
 answered:
 answer:
