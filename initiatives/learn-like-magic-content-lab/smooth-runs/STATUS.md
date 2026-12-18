@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: uyqxou
 repos: manishjain-py/learnlikemagic@main
-last_commit: bd2293c
+last_commit: 99281ba
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T03:38:19Z
-next: Read the five reviewers' findings, fold what changes a real outcome, one last review round, then freeze
+updated: 2026-12-18T03:50:48Z
+next: Rule on the 60 findings of review round 1 after their second look, fold, one last review round, then freeze
 ---
 
 # Smooth chapter runs everywhere
@@ -31,10 +31,13 @@ from smooth-runs-controller-2 (HQ session 5myzbv), which handed off at about 48%
 more for this build. The open question below is answered in smooth-runs-controller-3's session.
 
 The design is written and not yet frozen. Its sections 1 to 8 and the implementation plan are in the working folder
-on the app repo's main (docs/feature-development/smooth-runs, commit bd2293c; the app repo is private), with the
-five fact-checked drafts they came from. Review round 1 runs: five fenced read-only Codex readers, one lens each
-(premise, runner code, failure and safety, Windows, cost and proof), started 03:33 UTC, detached on mac64. No code
-has changed and no factory run has started for this build.
+on the app repo's main (docs/feature-development/smooth-runs; the app repo is private), with the five fact-checked
+drafts they came from. Review round 1 ended at 03:47 UTC: five fenced read-only Codex readers, one lens each
+(premise, runner code, failure and safety, Windows, cost and proof), gave 60 findings, many of them serious and
+several found by two or three readers independently. A second look runs since 03:46 UTC: five fenced Codex checkers
+try to refute each finding against the code and say whether it is new with this design or exists today; the
+controller then rules, a Codex job folds the rulings into the design and the plan, and one last review round
+follows. No code has changed and no factory run has started for this build.
 
 How the build works (Manish, 2026-12-18): a Claude Code session on Fable stays the controller, and the heavy work
 goes to fenced Codex jobs on the same Mac (GPT-6.3 Astra, ultra effort), the way the admin split runs on mac36.
@@ -52,10 +55,12 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
 3. 2026-12-18: takeover by smooth-runs-controller-2; the Codex method taken from the admin split and proven on mac64.
 4. 2026-12-18: five Codex design drafts; the design written; the plan written by a Codex job and corrected.
 5. 2026-12-18: review round 1 started; hand-off to smooth-runs-controller-3.
+6. 2026-12-18: takeover by smooth-runs-controller-3; review round 1 ended with 60 findings; the two finished
+   sessions' windows closed.
 
 ## Next steps
 
-1. Read the five findings files; check each serious finding against the code; fold what changes a real outcome.
+1. Rule on each finding after its second look; fold what changes a real outcome; park or answer the rest in a line.
 2. One last review round on the folded documents; freeze.
 3. Tell the admin split which of its files the frozen plan touches, in the messages thread.
 4. Start every package that can start at once: fenced Codex builders, one lab worktree and pull request each.
