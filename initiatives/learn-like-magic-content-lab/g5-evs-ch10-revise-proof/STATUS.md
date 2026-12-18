@@ -9,17 +9,17 @@ last_commit: fd03aa22
 pr: none
 related: learn-like-magic-content-lab/smooth-runs
 started: 2026-12-18
-updated: 2026-12-18T19:30:03Z
-next: Track codex-revise-g5evsncert-ch10-2026-12-19-a through final verification.
+updated: 2026-12-18T19:38:42Z
+next: Verify the final count, skipped import and audio, and completion of the post-run checks.
 ---
 ## Goal
 Verify the revision flashcard workflow with publishing off.
 ## Where it stands
-The worker check passed. The chapter read skipped stage backfill. The input matches the guideline and the run and its backup watcher started.
+The factory exported 52 teaching cards and selected 25 concepts from six sections. Draft B passed after three fixes with zero validation issues.
 ## Done
-Started the unpublished Revise proof
+Both judges passed the deck on the first round
 ## Next steps
-Track codex-revise-g5evsncert-ch10-2026-12-19-a through final verification.
+Verify the final count, skipped import and audio, and completion of the post-run checks.
 ## Blockers and questions for Manish
 None.
 ## Links
