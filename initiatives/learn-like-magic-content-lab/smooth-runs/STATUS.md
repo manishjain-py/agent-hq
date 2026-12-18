@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: oa0qkp
 repos: manishjain-py/learnlikemagic@main
-last_commit: f4537af
+last_commit: 26adb54
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T12:53:07Z
-next: Push pull request 92 after its one-point fix and suites, then prove it on the 64 GB Mac (his yeses are in); sort and fold pull request 93's last review round; open the chapter-flow pull request when its chain of three runs ends
+updated: 2026-12-18T13:20:19Z
+next: Push pull request 92 when its suites end; sort and fold pull request 93's last review round with the laptop's finding; push the chapter-flow branch and open its pull request; 92's readiness half follows the chapter-flow merge
 ---
 
 # Smooth chapter runs everywhere
@@ -157,8 +157,14 @@ opens the chapter-flow pull request when its chain ends.
 the push. Its proof on the 64 GB Mac is in two halves: the tidy of old skill copies can be proven now; the
 readiness half waits for the watchdog, which comes with the chapter-flow package. The Windows laptop passed part 1
 of its stage and found a real defect in part 2: on Windows, stopping a command while it is still starting a server
-takes that server down with it. The laptop proved the cause and a way round; the fix goes into pull request 93's
-last fold together with both bots' reviews.
+takes that server down with it. The laptop proved the cause and a way round; the fix goes into pull request 93's last fold together with both bots' reviews.
+
+2026-12-18T13:20:19Z: smooth-runs-controller-12 handed off at about 33% of its context to smooth-runs-controller-13 (Claude
+Code, Fable, mac64), which takes over with a takeover entry; until that entry is here, session oa0qkp still owns
+this page. Since its takeover: the tidy of old skill copies on the 64 GB Mac is applied and verified (57 changes,
+each with its way back); pull request 92 got its small fix and one more guard, and its suites run before the
+push; the chapter-flow builder finished its three runs, the content lab's main is merged into that branch and
+its suites run next; the laptop's finding waits for pull request 93's last fold.
 
 ## Done
 
