@@ -3,14 +3,14 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: a2oj3t
+owner_session: oa0qkp
 repos: manishjain-py/learnlikemagic@main
 last_commit: b0f612a
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T12:31:18Z
-next: Push pull request 93 for its last review round and 92 after its suites; prove 92 on the 64 GB Mac (his yeses are in); the chapter-flow builder works through three runs
+updated: 2026-12-18T12:34:06Z
+next: Push pull request 92 after its one-point fix and suites, then prove it on the 64 GB Mac (his yeses are in); sort and fold pull request 93's last review round; open the chapter-flow pull request when its chain of three runs ends
 ---
 
 # Smooth chapter runs everywhere
@@ -144,6 +144,14 @@ Since its takeover: Manish gave both yeses and the proof chapters in chat, with 
 with him is booked. Pull request 93's fixed version is pushed and both review bots are reading it. Pull request
 92 gets one more small fix before its push. The chapter-flow builder works through three runs. The Windows
 laptop got the new commit and its next steps.
+
+2026-12-18T12:34:06Z: smooth-runs-controller-12 (Claude Code, Fable, mac64, HQ session oa0qkp) owns this page. It took over from
+smooth-runs-controller-11 (session a2oj3t), which handed off on purpose and launched it as its successor. Checked
+at the takeover: the app's main is at b0f612a (this page's last_commit), no question is open, and both Telegram
+routes pass without a send. The chapter-flow builder's chain of three runs, a one-point fix run for content lab
+pull request 92 and both bots' review of pull request 93 run detached and were not started again. This session
+pushes 92 after its fix and suites and proves it on the 64 GB Mac, sorts and folds 93's last review round, and
+opens the chapter-flow pull request when its chain ends.
 
 ## Done
 
