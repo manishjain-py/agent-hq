@@ -9,8 +9,8 @@ last_commit: 2abd4ec
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T05:48:25Z
-next: Fold the checks of the package briefs, then start the fenced Codex builders for the Mac packages; the Windows laptop work comes last
+updated: 2026-12-18T06:02:22Z
+next: Read each built part with a fresh Codex reader and resume the builders part by part; pin the shared edits to the admin split's commit once it is named; the Windows laptop work comes last
 ---
 
 # Smooth chapter runs everywhere
@@ -38,7 +38,9 @@ opens today; our builders start from the lab main in other files and pin the sha
 notes ride on its next app pull request).
 
 2026-12-18T05:48:25Z: all four package briefs are written, and a second Codex job checked each against the code; their writers
-are folding the checks. One lab worktree per package exists, each with a proven fence. Manish answered the open
+folded the checks and each checker confirmed the fold. Since 2026-12-18T05:57Z three fenced Codex builders build the
+first part of the Mac packages (how a Codex chapter flows, each Mac's preparation, the proof fixtures). The notes on
+two server gaps that this build parks went to the admin split by a pointer in the messages thread. One lab worktree per package exists, each with a proven fence. Manish answered the open
 question: the Windows laptop work comes once everything else is done, so the Mac packages are built and proven first.
 
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
@@ -46,7 +48,8 @@ Two review rounds are done; there is no third. Round 2 had six fenced read-only 
 small folds, one parked line, the rest answered: only real breakage on a path a run really uses is fixed, and no
 decision of Manish changes). A Codex job folded the rulings, a second Codex job checked that fold alone (7 defects),
 and the controller corrected the documents. No code has changed and no factory run has started for this build.
-Running: Codex jobs that fold the briefs' checks, and the controller's message watcher.
+Running: three fenced Codex builders on mac64 (detached: they outlive the controller's session), and the
+controller's message watcher.
 
 How the build works (Manish, 2026-12-18): a Claude Code session on Fable stays the controller, and the heavy work
 goes to fenced Codex jobs on the same Mac (GPT-6.3 Astra, ultra effort), the way the admin split runs on mac36.
