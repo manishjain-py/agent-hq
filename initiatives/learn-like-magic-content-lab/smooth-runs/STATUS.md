@@ -9,8 +9,8 @@ last_commit: 051110b
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T11:57:11Z
-next: Push the two fix runs (pull request 93 in the review hour from 12:18 UTC, 92 with main merged in); read the check of the practice-reuse claim and the four sort tables; give the Windows laptop its new commit
+updated: 2026-12-18T12:09:32Z
+next: Push pull request 93 for its last review round and 92 after its suites; prove 92 on the 64 GB Mac (his yeses are in); the chapter-flow builder works through three runs
 ---
 
 # Smooth chapter runs everywhere
@@ -171,8 +171,10 @@ asks Manish the one open question again.
   the build needs on Windows can be done now.
 - Answered 2026-12-18T10:05:05Z: after a ChatGPT limit stops a Codex chapter in the middle of its practice
   questions, it keeps every finished and checked group of ten and redoes only the cut-off group (his answer: "1").
-  One question is open with Manish since 2026-12-18 (questions/): the time on 19 December for the short session
-  at the two Macs (asked by smooth-runs-controller-9; answered in the live controller's session, smooth-runs-controller-11, HQ session a2oj3t).
+  Answered 2026-12-18T12:07:23Z in the session smooth-runs-controller-11 (the question about a time for a short
+  session at the two Macs): no sitting is booked. He gave both yeses in chat (tidy the old skill copies on each
+  Mac; make each Mac ready for Codex chapters), named the proof chapters (any EVS chapters not run yet) and gave
+  the controller full authority to do the rest. Nothing is open with him.
 - Answered 2026-12-18T05:46:00Z: the Windows laptop work comes once everything else is done (his words: "Windows
   laptop work will do once everything else is done"). The laptop sitting and every step that needs the laptop are
   last.
