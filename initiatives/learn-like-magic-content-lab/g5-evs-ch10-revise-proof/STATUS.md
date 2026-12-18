@@ -9,17 +9,17 @@ last_commit: fd03aa22
 pr: none
 related: learn-like-magic-content-lab/smooth-runs
 started: 2026-12-18
-updated: 2026-12-18T19:24:35Z
-next: Verify the chapter and start one unpublished run.
+updated: 2026-12-18T19:30:03Z
+next: Track codex-revise-g5evsncert-ch10-2026-12-19-a through final verification.
 ---
 ## Goal
 Verify the revision flashcard workflow with publishing off.
 ## Where it stands
-The runner confirmed this proof request. Both notification routes passed their checks.
+The worker check passed. The chapter read skipped stage backfill. The input matches the guideline and the run and its backup watcher started.
 ## Done
-Opened the Revise proof
+Started the unpublished Revise proof
 ## Next steps
-Verify the chapter and start one unpublished run.
+Track codex-revise-g5evsncert-ch10-2026-12-19-a through final verification.
 ## Blockers and questions for Manish
 None.
 ## Links
