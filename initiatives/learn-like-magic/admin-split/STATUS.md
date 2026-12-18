@@ -3,13 +3,13 @@ title: Admin split
 goal: The admin parts of Learn Like Magic live in their own repo, so the core repo holds only the student product
 state: active
 owner: code-manishsimplifyloop-mac36
-owner_session: ksv626
+owner_session: ajdx9y
 repos: manishjain-py/learnlikemagic@feat/run-server-checks
 last_commit: 04c82331e
 pr: https://github.com/manishjain-py/learnlikemagic/pull/914
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-18T18:31:05Z
+updated: 2026-12-18T18:33:10Z
 next: app pull request 914 (the run checks): its push, reviews, test gate and merge; then one Content Lab pull request; then the choice per machine of a run's server, built as a draft in the Content Lab. The content pages are switched to the admin server
 ---
 
@@ -37,7 +37,7 @@ admin pages may be deleted.
 - The same folder stands in the Content Lab as an unused copy since 2026-12-18 00:21 UTC (lab pull request 89); a check keeps it equal to the app's. No run uses it: that switch waits for Manish's word.
 - The Content page reads one lesson deck at a time since 2026-12-18 01:08 UTC (pull request 913): the same answer with about a fifth of the memory on the server the children use.
 - Content Lab pull request 90 is merged since 2026-12-18 02:20 UTC, on Manish's yes: the lab's copy follows the app.
-- Session admin-split-controller-20 (ksv626) took over from admin-split-controller-19 (stuw4u) on 2026-12-18, by its hand-off. A Claude session controls; Codex workers do the heavy building.
+- Session admin-split-controller-21 (ajdx9y) took over from admin-split-controller-20 (ksv626) on 2026-12-18, by its hand-off. A Claude session controls; Codex workers do the heavy building.
 
 ## Done
 
