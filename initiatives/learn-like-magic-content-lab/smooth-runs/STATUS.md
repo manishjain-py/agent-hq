@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: a2oj3t
 repos: manishjain-py/learnlikemagic@main
-last_commit: 45d4c3c
+last_commit: 051110b
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T11:46:07Z
+updated: 2026-12-18T11:57:11Z
 next: Push the two fix runs (pull request 93 in the review hour from 12:18 UTC, 92 with main merged in); read the check of the practice-reuse claim and the four sort tables; give the Windows laptop its new commit
 ---
 
