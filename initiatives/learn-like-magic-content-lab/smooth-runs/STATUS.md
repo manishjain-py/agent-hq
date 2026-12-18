@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: gw3wck
 repos: manishjain-py/learnlikemagic@main
-last_commit: 1bcf749
+last_commit: 20f36a0
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T07:38:03Z
-next: Read each built part with a fresh Codex reader and resume the builders part by part; pin the shared edits to the admin split's commit once it is named; the Windows laptop work comes last
+updated: 2026-12-18T07:41:07Z
+next: Tend the four package chains to their pull requests; write, check and send the Windows laptop session's brief
 ---
 
 # Smooth chapter runs everywhere
@@ -49,6 +49,14 @@ question: the Windows laptop work comes once everything else is done, so the Mac
 2026-12-18T06:07:30Z: smooth-runs-controller-6 (Claude Code, Fable, mac64, HQ session gw3wck) owns this page. It took over from
 smooth-runs-controller-5 (session evetl0) on Manish's word. The three fenced Codex builders still run (detached) and
 were not started again; this session waits for each part, has a fresh Codex reader read it, and resumes the builder.
+
+2026-12-18T07:41:07Z: smooth-runs-controller-6 handed off at 39.7% of its context to smooth-runs-controller-7 (Claude Code, Fable,
+mac64), which takes over with a takeover entry; until that entry is here, session gw3wck still owns this page. All
+four packages are built part by part by detached, fenced Codex builders under a chain driver on mac64 (first parts
+built and read for three of them; the proof fixtures rest until the chapter-flow code exists). The admin split
+released the shared start files, so nothing waits on it. Manish said yes to a start updating his lab folder, and
+the Windows laptop's Claude session (tag code-simplifyloopgmail-winlaptop, session 07b7fc) is live, has reported
+the laptop's state and waits for its brief.
 
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
