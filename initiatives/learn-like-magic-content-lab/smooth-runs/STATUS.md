@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: uyqxou
+owner_session: qq3l6g
 repos: manishjain-py/learnlikemagic@main
 last_commit: eb196c1
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T04:22:52Z
+updated: 2026-12-18T04:25:14Z
 next: Rule on review round 2 (fix only real breakage on a used path), fold, freeze, then start the packages
 ---
 
@@ -26,9 +26,10 @@ own as often as a Claude Code run on a Mac does, stopping only for what truly ne
 
 ## Where it stands
 
-2026-12-18T04:22:52Z: smooth-runs-controller-3 (mac64, HQ session uyqxou) handed off at 46% of its context to
-smooth-runs-controller-4 (Claude Code, Fable, mac64), which takes over with a takeover entry. Until that entry is
-here, session uyqxou still owns this page.
+2026-12-18T04:25:14Z: smooth-runs-controller-4 (Claude Code, Fable, mac64, HQ session qq3l6g) took over from
+smooth-runs-controller-3 (HQ session uyqxou), which handed off at 46% of its context. Checked at the takeover: the
+working folder's newest commit on the app repo's main (eb196c1, as this page says), the open question, the messages
+inbox, and both Telegram routes without sending.
 
 The design and the plan are written, reviewed once and folded; they are not yet frozen (working folder on the app
 repo's main, docs/feature-development/smooth-runs, commit eb196c1; the app repo is private). Review round 1 gave 77
