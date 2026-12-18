@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: qw53yx
 repos: manishjain-py/learnlikemagic@main
-last_commit: 912fb86
+last_commit: 300ea8a
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T15:18:40Z
-next: Sort and fold pull request 94's first review round, its suites and push; pull request 93 waits for the app's promise; then 92's readiness half, the trials and the proof chapters after the chapter-flow merge
+updated: 2026-12-18T15:52:54Z
+next: Read pull request 94's round-one fold, run its suites and push it for round two; the proof fixtures' fold; pull request 93 waits for the app's promise; then 92's readiness half, the trials and the proof chapters after the chapter-flow merge
 ---
 
 # Smooth chapter runs everywhere
@@ -179,6 +179,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-18T14:58:26Z: smooth-runs-controller-15 (Claude Code, Fable, mac64, HQ session qw53yx) owns this page. It took over from smooth-runs-controller-14 (session moqw29), which handed off on purpose at about 35% of its context and launched it as its successor. Checked at the takeover: the app's main is at 1c0e3f8 (this page's last_commit), no question is open, and both Telegram routes pass without a send. Running detached and not started again: the fourth fix run for pull request 93 (four faults a narrow read found in its Windows fix) and the proof fixtures' run on the combined head. Pull request 94 is in review round one. This session reads what ends, has the laptop repeat its native tests on pull request 93's next head, pushes it, sorts and folds pull request 94's first round, and then goes on to the readiness half, the trials and the proof chapters.
 
 2026-12-18T15:18:40Z: pull request 93's last head (fe0f5d7) is pushed, proven three ways: its reader confirmed all four faults of the Windows fix closed, the Windows laptop ran the tests and its launch exercise natively, and the Mac's tests and both suites pass (one test stays red on purpose until the app's promise lands). It stays a draft until then. Running: the proof fixtures on the combined head, and pull request 94's first review round.
+
+2026-12-18T15:52:54Z: pull request 94's first review round is sorted and ruled. Both bots reviewed its head, and the proof fixtures ran against its real entry points and found real faults in it. Of 30 points, 17 are being fixed in one fold run (each with a test that fails first), 7 are answered, 5 parked and 1 waits for a check outside the builder's fence. The one test that was red on purpose is replaced by tests of the protection that holds today, so nothing stays red on main. Pull request 93's checks on its new head are red only by its own on-purpose test, as expected. Running: that fold run and the proof fixtures' own fold.
 
 ## Done
 
