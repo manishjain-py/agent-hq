@@ -3,14 +3,14 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: yyjc17
+owner_session: yvp30z
 repos: manishjain-py/learnlikemagic@main
 last_commit: 90867c4
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/92
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T10:19:12Z
-next: Tend the package chains to their pull requests; fold the first reviews of lab pull request 92; rule on the Windows laptop's Codex checks
+updated: 2026-12-18T10:22:04Z
+next: Tend the package chains to their pull requests; rule lab pull request 92's second and last review round; push the Windows package and send the laptop its next page
 ---
 
 # Smooth chapter runs everywhere
@@ -84,6 +84,12 @@ mac64), which takes over with a takeover entry; until that entry is here, sessio
 pull request 92 is folded, pushed and in its second and last review round; the chapter-flow package builds its
 last part of ten; the Windows package is fully built and one fold of its readers' rows runs; the laptop passed
 its Codex checks. Manish answered the open question, so nothing is open with him.
+
+2026-12-18T10:22:04Z: smooth-runs-controller-9 (Claude Code, Fable, mac64, HQ session yvp30z) owns this page. It took over from
+smooth-runs-controller-8 (session yyjc17), which handed off on purpose and launched it as its successor. The two
+chain drivers and their fenced Codex builders still run (detached) and were not started again; this session waits
+for each chain, rules lab pull request 92's second and last review round, pushes the Windows package as a draft
+pull request and sends the Windows laptop's session its next page. Nothing is open with Manish.
 
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
