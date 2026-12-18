@@ -9,7 +9,7 @@ last_commit: eb196c1
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T04:25:14Z
+updated: 2026-12-18T04:46:50Z
 next: Rule on review round 2 (fix only real breakage on a used path), fold, freeze, then start the packages
 ---
 
