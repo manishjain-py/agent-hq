@@ -5,11 +5,11 @@ state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: av15it
 repos: manishjain-py/learnlikemagic@feat/run-server-checks
-last_commit: fa4d1fc53
+last_commit: 04c82331e
 pr: https://github.com/manishjain-py/learnlikemagic/pull/914
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-18T08:35:37Z
+updated: 2026-12-18T10:10:19Z
 next: app pull request 914 (the run checks): its push, reviews, test gate and merge; then one Content Lab pull request; then the choice per machine of a run's server, built as a draft in the Content Lab. The content pages are switched to the admin server
 ---
 
