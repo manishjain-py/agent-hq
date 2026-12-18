@@ -9,7 +9,7 @@ last_commit: f628004
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T18:15:39Z
+updated: 2026-12-18T18:18:21Z
 next: Pull request 94's second and last review round (its checks, one sort, one fold, the push, the merge); the proof fixtures' run on the new combined head; pull request 93's merge once the app's promise is live; then 92's readiness half, the trials and the proof chapters
 ---
 
