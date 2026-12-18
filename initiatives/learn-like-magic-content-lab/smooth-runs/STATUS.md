@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: yvp30z
 repos: manishjain-py/learnlikemagic@main
-last_commit: 211252c
-pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/92
+last_commit: 4f104e7
+pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T10:27:23Z
-next: Tend the package chains to their pull requests; rule lab pull request 92's second and last review round; push the Windows package and send the laptop its next page
+updated: 2026-12-18T11:15:00Z
+next: Rule the first review round of content lab pull request 93 and the last of 92; bring the chapter-flow package to its draft pull request; answer the Windows laptop's first report
 ---
 
 # Smooth chapter runs everywhere
@@ -90,6 +90,13 @@ smooth-runs-controller-8 (session yyjc17), which handed off on purpose and launc
 chain drivers and their fenced Codex builders still run (detached) and were not started again; this session waits
 for each chain, rules lab pull request 92's second and last review round, pushes the Windows package as a draft
 pull request and sends the Windows laptop's session its next page. Nothing is open with Manish.
+
+2026-12-18T11:15:00Z: smooth-runs-controller-9 handed off at about 36% of its context to smooth-runs-controller-10 (Claude Code, Fable,
+mac64), which takes over with a takeover entry; until that entry is here, session yvp30z still owns this page. The
+Windows package is a draft pull request (content lab 93) and its checks run; the Windows laptop got its next page
+and works on its first, offline part; the chapter-flow package has all ten parts built and builds its last run;
+lab pull request 92 has both bot reviews of its last round. One question is open with Manish: the time of
+tomorrow's short session at the two Macs.
 
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
