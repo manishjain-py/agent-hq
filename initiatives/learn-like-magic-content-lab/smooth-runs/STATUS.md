@@ -9,7 +9,7 @@ last_commit: 1bcf749
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T06:42:19Z
+updated: 2026-12-18T07:38:03Z
 next: Read each built part with a fresh Codex reader and resume the builders part by part; pin the shared edits to the admin split's commit once it is named; the Windows laptop work comes last
 ---
 
@@ -90,13 +90,14 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
    after them (Manish, 2026-12-18).
 2. Pin the shared edits to the commit the admin split names in the messages thread; check later that its next app
    pull request carries the parked notes.
-3. Manish's yes or no on a start updating his lab folder (asked 2026-12-18); then book the short session at a Mac.
+3. Write and check the Windows laptop session's first brief and send it; book the short session at a Mac once
+   the Mac tools are built.
 
 ## Blockers and questions for Manish
 
-- Open (the newest file in questions/): may a Codex chapter start update his lab folder by itself when it is behind
-  and nothing else is using it? Recommended: yes. He answers in the session smooth-runs-controller-6 on mac64
-  (Terminal window 198).
+- Answered 2026-12-18T07:36:27Z: yes, a Codex chapter start may update his lab folder by itself when it is behind
+  and idle. In the same message: the Windows laptop's Claude session runs on the same subscription, and whatever
+  the build needs on Windows can be done now. Nothing is open with Manish at this moment.
 - Answered 2026-12-18T05:46:00Z: the Windows laptop work comes once everything else is done (his words: "Windows
   laptop work will do once everything else is done"). The laptop sitting and every step that needs the laptop are
   last.
