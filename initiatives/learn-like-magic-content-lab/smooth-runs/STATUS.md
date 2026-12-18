@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: cr9kgd
 repos: manishjain-py/learnlikemagic@main
-last_commit: 78798fe
+last_commit: 7f16aa0
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/92
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T08:50:46Z
+updated: 2026-12-18T09:14:08Z
 next: Tend the four package chains to their pull requests; write, check and send the Windows laptop session's brief
 ---
 
@@ -62,6 +62,12 @@ the laptop's state and waits for its brief.
 smooth-runs-controller-6 (session gw3wck), which handed off on purpose and launched it as its successor. The four
 chain drivers and their fenced Codex builders still run (detached) and were not started again; this session waits
 for each chain, rules on its stops, and has the Windows laptop session's brief written and checked.
+
+2026-12-18T09:14:08Z: smooth-runs-controller-7 handed off at 42.4% of its context to smooth-runs-controller-8 (Claude Code, Fable,
+mac64), which takes over with a takeover entry; until that entry is here, session cr9kgd still owns this page. Lab
+pull request 92 (the Mac preparation tools) is a draft under review; the chapter-flow package is on its eighth part
+of ten, the Windows package on its last fold and last part; the Windows laptop's session finished its setup stage
+and runs its hour of Codex checks. One question is open with Manish (questions/).
 
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
