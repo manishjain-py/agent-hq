@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: qq3l6g
 repos: manishjain-py/learnlikemagic@main
-last_commit: 10392ee
+last_commit: 2abd4ec
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
 updated: 2026-12-18T04:46:50Z
-next: Tell the admin split which shared files the frozen plan touches, then start the packages (a brief, a lab worktree and a pull request each)
+next: Check the four package briefs, make one lab worktree per package, start the fenced Codex builders
 ---
 
 # Smooth chapter runs everywhere
@@ -31,12 +31,19 @@ commit 2481ca0; the app repo is private). smooth-runs-controller-4 (Claude Code,
 owns this page since its takeover of 2026-12-18T04:25:14Z from smooth-runs-controller-3 (session uyqxou), whose
 window is closed.
 
+2026-12-18T05:23:26Z: smooth-runs-controller-4 handed off at 43.6% of its context to smooth-runs-controller-5 (Claude Code, Fable,
+mac64), which takes over with a takeover entry. Until that entry is here, session qq3l6g still owns this page. Since
+the freeze: the admin split was told which shared files the plan touches and answered (its draft of those files
+opens today; our builders start from the lab main in other files and pin the shared edits to its commit; our parked
+notes ride on its next app pull request).
+
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
 small folds, one parked line, the rest answered: only real breakage on a path a run really uses is fixed, and no
 decision of Manish changes). A Codex job folded the rulings, a second Codex job checked that fold alone (7 defects),
 and the controller corrected the documents. No code has changed and no factory run has started for this build.
-Nothing runs now but the controller's session and its message watcher.
+Running: four fenced read-only Codex jobs that draft the package briefs (since 05:18 UTC), and the controller's
+message watcher.
 
 How the build works (Manish, 2026-12-18): a Claude Code session on Fable stays the controller, and the heavy work
 goes to fenced Codex jobs on the same Mac (GPT-6.3 Astra, ultra effort), the way the admin split runs on mac36.
@@ -63,11 +70,11 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
 
 ## Next steps
 
-1. Tell the admin split, in the messages thread, which of its files the frozen plan touches and in which package,
-   and ask when its draft of the per-machine server choice opens.
-2. Ask Manish the one yes or no on a start updating his lab folder, after his answer on the laptop sitting.
-3. Kickoff: one brief, one lab worktree and one pull request per package; fenced Codex builders for every package
-   that can start at once; the controller pushes, opens the pull requests, runs the gates and merges.
+1. Check the four package briefs (a second Codex job each), make one lab worktree per package, prove the fence on
+   each, start the builders for every package that can start at once.
+2. Send the admin split the text of the parked notes today; pin the shared edits to the commit it names in the
+   messages thread.
+3. Ask Manish the one yes or no on a start updating his lab folder, after his answer on the laptop sitting.
 
 ## Blockers and questions for Manish
 
