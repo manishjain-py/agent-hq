@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: 5myzbv
 repos: manishjain-py/learnlikemagic@main
-last_commit: aa19d4b
+last_commit: 28a9da7
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T02:45:42Z
+updated: 2026-12-18T02:59:57Z
 next: Write the design (how) and the implementation plan from the locked decisions, then have reviewers attack them
 ---
 
@@ -31,7 +31,7 @@ content-lab-task (HQ session 090f5b), by that session's hand-off entry and hand-
 
 The interview is done. Manish's ten decisions, and four instructions given outside the interview, are locked in the
 design's section 0, in the working folder on the app repo's main (docs/feature-development/smooth-runs, commit
-aa19d4b; the app repo is private). The hand-off file there holds a design sketch in seven packages. No code has
+28a9da7; the app repo is private). The hand-off file there holds a design sketch in seven packages. No code has
 changed and nothing runs for this build.
 
 How the build works (Manish, 2026-12-18): a Claude Code session on Fable at max effort stays the controller (Opus at
