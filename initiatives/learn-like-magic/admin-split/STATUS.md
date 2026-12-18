@@ -9,8 +9,8 @@ last_commit: e38dcce60
 pr: https://github.com/manishjain-py/learnlikemagic-admin/pull/13
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-18T01:14:23Z
-next: The lab's copy follows the app (lab pull request 90), then the admin server answers the content pages itself (admin pull request 13), switched on page by page
+updated: 2026-12-18T01:18:06Z
+next: Manish's yes on one sentence of the teacher feedback skill, then lab pull request 90, then admin pull request 13 and its content pages, switched on one by one
 ---
 
 # Admin split
@@ -52,6 +52,7 @@ admin pages may be deleted.
 
 ## Blockers and questions for Manish
 
+- Open since 2026-12-18 01:14 UTC: may one sentence of the teacher feedback skill in the Content Lab follow the app's new wording (see questions/).
 - When he has time: one interview about which admin pages to keep (eleven short questions, ready), and his word to resume the watch over the UX team's page (paused since 2026-12-14).
 
 ## Links
