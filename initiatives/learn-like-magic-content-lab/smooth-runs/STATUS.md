@@ -9,7 +9,7 @@ last_commit: ec1d609
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/92
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T09:46:03Z
+updated: 2026-12-18T10:06:17Z
 next: Tend the package chains to their pull requests; fold the first reviews of lab pull request 92; rule on the Windows laptop's Codex checks
 ---
 
@@ -127,9 +127,9 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
 - Answered 2026-12-18T07:36:27Z: yes, a Codex chapter start may update his lab folder by itself when it is behind
   and idle. In the same message: the Windows laptop's Claude session runs on the same subscription, and whatever
   the build needs on Windows can be done now.
-- Open since 2026-12-18T09:10:39Z (questions/): after a ChatGPT limit stops a Codex chapter in the middle of its
-  practice questions and he says continue, how much may it redo? He answers in the session
-  smooth-runs-controller-8 on mac64 (Terminal window 251) or by a reply in Telegram.
+- Answered 2026-12-18T10:05:05Z: after a ChatGPT limit stops a Codex chapter in the middle of its practice
+  questions, it keeps every finished and checked group of ten and redoes only the cut-off group (his answer: "1").
+  Nothing is open with Manish at this moment.
 - Answered 2026-12-18T05:46:00Z: the Windows laptop work comes once everything else is done (his words: "Windows
   laptop work will do once everything else is done"). The laptop sitting and every step that needs the laptop are
   last.
