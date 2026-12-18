@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: z4r7b0
 repos: manishjain-py/learnlikemagic@main
-last_commit: aa2c295
+last_commit: eb99b9c
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T16:27:50Z
+updated: 2026-12-18T16:43:38Z
 next: Confirm pull request 94's second fold pass, run its suites and push it for round two; prove and push pull request 93's fix of its late review; the proof fixtures on the new combined head; then 92's readiness half, the trials and the proof chapters after the chapter-flow merge
 ---
 
@@ -185,6 +185,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-18T16:25:10Z: smooth-runs-controller-15 hands off on purpose at about 34% of its context and launches smooth-runs-controller-16 as its successor; it owns this page until the successor's takeover entry. Since the last line: a narrow read of pull request 94's fold found 14 points (8 rows not fully closed, 6 new), and a second fold pass runs. Pull request 93 got a late review after its two rounds: of 17 points, 7 are real breakage and are in one more fix run, the rest is answered or parked. The proof fixtures' fold ended (376 pass, 47 fail for named reasons) and wait for pull request 94's fold. Nothing is open with Manish. The hand-off file in the working folder names every next step.
 
 2026-12-18T16:27:50Z: smooth-runs-controller-16 (Claude Code, Fable, mac64, HQ session z4r7b0) owns this page. It took over from smooth-runs-controller-15 (session qw53yx), which handed off on purpose at about 34% of its context and launched it as its successor. Checked at the takeover: the app's main is at aa2c295 (this page's last_commit), no question is open, the predecessor's record holds no word typed by Manish, and both Telegram routes pass without a send. Pull request 93's fix run for its late review ended just before the takeover; pull request 94's second fold pass still runs detached and was not started again. This session reads what ended, has each fix confirmed by its reader, runs the suites and the laptop's native repeat, pushes pull request 94 for its second and last review round and pull request 93 after it, then the proof fixtures on the new combined head, the readiness half, the trials and the proof chapters.
+
+2026-12-18T16:43:38Z: pull request 93's fix of its late review (head aae808c) is proven three ways: its reader found all seven faults closed, the Windows laptop repeated its tests and launch exercise natively, and the Mac's tests and both suites pass (one test stays red on purpose until the app's promise lands). The reader also found two faults that are new with the fix (a backup with an older tutor pair refused whole; a shutdown held for good after ten failed acknowledgment writes in a row), so one more short fix run is running; the second fault is parked instead if its fix is not small. The app's promise (app pull request 915) does not merge yet, so pull request 93's merge is hours away at the earliest. Pull request 94's second fold pass still runs.
 
 ## Done
 
