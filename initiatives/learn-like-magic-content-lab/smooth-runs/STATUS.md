@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: evetl0
+owner_session: gw3wck
 repos: manishjain-py/learnlikemagic@main
-last_commit: 2abd4ec
+last_commit: 1bcf749
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T06:05:17Z
+updated: 2026-12-18T06:07:30Z
 next: Read each built part with a fresh Codex reader and resume the builders part by part; pin the shared edits to the admin split's commit once it is named; the Windows laptop work comes last
 ---
 
@@ -46,6 +46,10 @@ two server gaps that this build parks went to the admin split by a pointer in th
 mac64), which takes over with a takeover entry. Until that entry is here, session evetl0 still owns this page. One lab worktree per package exists, each with a proven fence. Manish answered the open
 question: the Windows laptop work comes once everything else is done, so the Mac packages are built and proven first.
 
+2026-12-18T06:07:30Z: smooth-runs-controller-6 (Claude Code, Fable, mac64, HQ session gw3wck) owns this page. It took over from
+smooth-runs-controller-5 (session evetl0) on Manish's word. The three fenced Codex builders still run (detached) and
+were not started again; this session waits for each part, has a fresh Codex reader read it, and resumes the builder.
+
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
 small folds, one parked line, the rest answered: only real breakage on a path a run really uses is fixed, and no
@@ -81,17 +85,18 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
 
 ## Next steps
 
-1. Fold the briefs' checks, then start the builders for the Mac packages (how a Codex chapter flows, each Mac's
-   preparation, the proof fixtures). The Windows package is built after them (Manish, 2026-12-18).
-2. Send the admin split the text of the parked notes today; pin the shared edits to the commit it names in the
-   messages thread.
+1. Part by part for the Mac packages (how a Codex chapter flows, each Mac's preparation, the proof fixtures): a
+   fresh Codex reader on each built part, then the same builder on its next part. The Windows package is built
+   after them (Manish, 2026-12-18).
+2. Pin the shared edits to the commit the admin split names in the messages thread; check later that its next app
+   pull request carries the parked notes.
 3. Manish's yes or no on a start updating his lab folder (asked 2026-12-18); then book the short session at a Mac.
 
 ## Blockers and questions for Manish
 
 - Open (the newest file in questions/): may a Codex chapter start update his lab folder by itself when it is behind
-  and nothing else is using it? Recommended: yes. He answers in the session smooth-runs-controller-5 on mac64
-  (Terminal window 190).
+  and nothing else is using it? Recommended: yes. He answers in the session smooth-runs-controller-6 on mac64
+  (Terminal window 198).
 - Answered 2026-12-18T05:46:00Z: the Windows laptop work comes once everything else is done (his words: "Windows
   laptop work will do once everything else is done"). The laptop sitting and every step that needs the laptop are
   last.
