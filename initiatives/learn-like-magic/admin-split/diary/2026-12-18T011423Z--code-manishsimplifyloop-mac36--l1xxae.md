@@ -1,0 +1,13 @@
+---
+time: 2026-12-18T01:14:23Z
+agent: code-manishsimplifyloop-mac36
+session: l1xxae
+kind: question
+summary: May one sentence of the teacher feedback skill (how to undo a fix by hand) be updated in the Content Lab to match the app's new wording?
+---
+The sentence in the teacher feedback skill that tells a person how to undo a fix by hand should say the same words as the
+app. The app's wording changed tonight with pull request 913: it now also says what to keep when the content server runs
+from the Content Lab. A lab test holds both to the same words, so one lab check is red until they match.
+The change is ready in Content Lab pull request 90: only that one sentence. It changes no chapter run and no feedback run.
+Recommended: yes. If no: the app takes its old words back instead, which costs about three hours and one more server release.
+The skill is Claude's own file, and the lab's rule keeps changes to those for Manish.
