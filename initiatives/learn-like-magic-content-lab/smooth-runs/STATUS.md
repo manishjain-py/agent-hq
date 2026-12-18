@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: oa0qkp
+owner_session: 1drok1
 repos: manishjain-py/learnlikemagic@main
-last_commit: 26adb54
+last_commit: 3312ce2
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T13:20:19Z
+updated: 2026-12-18T13:24:02Z
 next: Push pull request 92 when its suites end; sort and fold pull request 93's last review round with the laptop's finding; push the chapter-flow branch and open its pull request; 92's readiness half follows the chapter-flow merge
 ---
 
@@ -165,6 +165,14 @@ this page. Since its takeover: the tidy of old skill copies on the 64 GB Mac is 
 each with its way back); pull request 92 got its small fix and one more guard, and its suites run before the
 push; the chapter-flow builder finished its three runs, the content lab's main is merged into that branch and
 its suites run next; the laptop's finding waits for pull request 93's last fold.
+
+2026-12-18T13:24:02Z: smooth-runs-controller-13 (Claude Code, Fable, mac64, HQ session 1drok1) owns this page. It took over from
+smooth-runs-controller-12 (session oa0qkp), which handed off on purpose and launched it as its successor. Checked
+at the takeover: the app's main is at 3312ce2 (one docs-only tracker push after this page's earlier last_commit
+26adb54), no question is open, and both Telegram routes pass without a send. Running detached and not started
+again: the test suites of pull request 92's branch and then the chapter-flow branch, and the job that sorts both
+bots' reviews of pull request 93 with the laptop's finding. This session pushes 92 after its suites, rules and
+folds 93's last round, and pushes the chapter-flow branch and opens its pull request.
 
 ## Done
 
