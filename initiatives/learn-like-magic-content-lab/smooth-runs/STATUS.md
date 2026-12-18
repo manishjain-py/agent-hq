@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: qq3l6g
+owner_session: evetl0
 repos: manishjain-py/learnlikemagic@main
 last_commit: 2abd4ec
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T04:46:50Z
+updated: 2026-12-18T05:25:59Z
 next: Check the four package briefs, make one lab worktree per package, start the fenced Codex builders
 ---
 
@@ -28,11 +28,11 @@ own as often as a Claude Code run on a Mac does, stopping only for what truly ne
 
 2026-12-18T05:15:51Z: the design and the plan are frozen (app repo main, working folder docs/feature-development/smooth-runs,
 commit 2481ca0; the app repo is private). smooth-runs-controller-4 (Claude Code, Fable, mac64, HQ session qq3l6g)
-owns this page since its takeover of 2026-12-18T04:25:14Z from smooth-runs-controller-3 (session uyqxou), whose
-window is closed.
+owned this page from its takeover of 2026-12-18T04:25:14Z from smooth-runs-controller-3 (session uyqxou) until the
+takeover below.
 
-2026-12-18T05:23:26Z: smooth-runs-controller-4 handed off at 43.6% of its context to smooth-runs-controller-5 (Claude Code, Fable,
-mac64), which takes over with a takeover entry. Until that entry is here, session qq3l6g still owns this page. Since
+2026-12-18T05:25:59Z: smooth-runs-controller-5 (Claude Code, Fable, mac64, HQ session evetl0) owns this page. It took over from
+smooth-runs-controller-4 (session qq3l6g), which handed off at 43.6% of its context at 2026-12-18T05:23:26Z. Since
 the freeze: the admin split was told which shared files the plan touches and answered (its draft of those files
 opens today; our builders start from the lab main in other files and pin the shared edits to its commit; our parked
 notes ride on its next app pull request).
@@ -67,6 +67,8 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
    smooth-runs-controller-4.
 8. 2026-12-18: takeover by smooth-runs-controller-4; review round 2 (77 points) checked by Codex jobs and ruled.
 9. 2026-12-18: the rulings folded, the fold checked and corrected; the design and the plan frozen.
+10. 2026-12-18: the admin split told which shared files the plan touches, and its answer agreed; four Codex jobs
+    started on the package briefs; takeover by smooth-runs-controller-5.
 
 ## Next steps
 
@@ -80,7 +82,7 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
 
 - Open (questions/2026-12-18T030048Z): when can he sit about 30 minutes at the Windows laptop, to start its Claude
   Code session and sign Codex in? Recommended: Saturday 19 December, his morning. He answers in the session
-  smooth-runs-controller-4 on mac64.
+  smooth-runs-controller-5 on mac64 (Terminal window 190).
 - For the same sitting: his yes by name to some untracked skill files on a Mac's tidy list, his yes to make two Macs
   ready for Codex chapters, and the real chapters for the proof. The last review round added small things to his
   list, none a decision: one harmless message in the laptop's Codex app, a sign-in after each planned reboot there,
