@@ -3,13 +3,13 @@ title: Admin split
 goal: The admin parts of Learn Like Magic live in their own repo, so the core repo holds only the student product
 state: active
 owner: code-manishsimplifyloop-mac36
-owner_session: l1xxae
+owner_session: w947li
 repos: manishjain-py/learnlikemagic-admin@feat/content-readers, manishjain-py/learnlikemagic-content-lab@chore/server-sync-913
 last_commit: e38dcce60
 pr: https://github.com/manishjain-py/learnlikemagic-admin/pull/13
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-18T01:18:06Z
+updated: 2026-12-18T01:20:32Z
 next: Manish's yes on one sentence of the teacher feedback skill, then lab pull request 90, then admin pull request 13 and its content pages, switched on one by one
 ---
 
@@ -36,7 +36,7 @@ admin pages may be deleted.
 - The content server's folder can stand anywhere since 2026-12-17 22:50 UTC (pull request 912), the first of the seven steps that move it to the Content Lab.
 - The same folder stands in the Content Lab as an unused copy since 2026-12-18 00:21 UTC (lab pull request 89); a check keeps it equal to the app's. No run uses it: that switch waits for Manish's word.
 - The Content page reads one lesson deck at a time since 2026-12-18 01:08 UTC (pull request 913): the same answer with about a fifth of the memory on the server the children use.
-- Session admin-split-controller-12 (l1xxae) took over from admin-split-controller-11 (6rn7m0) on 2026-12-17, by its hand-off. A Claude session controls; Codex workers do the heavy building.
+- Session admin-split-controller-13 (w947li) took over from admin-split-controller-12 (l1xxae) on 2026-12-18, by its hand-off. A Claude session controls; Codex workers do the heavy building.
 
 ## Done
 
