@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: acj3un
 repos: manishjain-py/learnlikemagic@main
-last_commit: 7bb0bd1
+last_commit: b82fd03
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T21:31:20Z
+updated: 2026-12-18T21:52:40Z
 next: Pull request 93: a second short proof on a Mac (the first was voided by its own guard script), then the merge; then 92 and the Macs' readiness, the proof fixtures, the trials and the proof chapters
 ---
 
