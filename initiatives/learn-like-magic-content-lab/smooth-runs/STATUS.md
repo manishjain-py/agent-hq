@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: yvp30z
 repos: manishjain-py/learnlikemagic@main
-last_commit: 90867c4
+last_commit: 211252c
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/92
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T10:22:04Z
+updated: 2026-12-18T10:27:23Z
 next: Tend the package chains to their pull requests; rule lab pull request 92's second and last review round; push the Windows package and send the laptop its next page
 ---
 
@@ -141,7 +141,8 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
   the build needs on Windows can be done now.
 - Answered 2026-12-18T10:05:05Z: after a ChatGPT limit stops a Codex chapter in the middle of its practice
   questions, it keeps every finished and checked group of ten and redoes only the cut-off group (his answer: "1").
-  Nothing is open with Manish at this moment.
+  One question is open with Manish since 2026-12-18 (questions/): the time on 19 December for the short session
+  at the two Macs (asked by smooth-runs-controller-9, HQ session yvp30z).
 - Answered 2026-12-18T05:46:00Z: the Windows laptop work comes once everything else is done (his words: "Windows
   laptop work will do once everything else is done"). The laptop sitting and every step that needs the laptop are
   last.
