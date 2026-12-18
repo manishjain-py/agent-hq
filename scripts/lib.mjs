@@ -2,8 +2,10 @@
 // Plain Node (18+), no dependencies, so any agent or CI can run it.
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+// fileURLToPath, not URL.pathname: on Windows the pathname is "/C:/...", which path.resolve turns into "C:\C:\...".
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 // Keep quick chats and regular initiatives under the same family of project names.
 export function projectName(repo) {
