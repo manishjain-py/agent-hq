@@ -9,7 +9,7 @@ last_commit: 2abd4ec
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T06:02:22Z
+updated: 2026-12-18T06:05:17Z
 next: Read each built part with a fresh Codex reader and resume the builders part by part; pin the shared edits to the admin split's commit once it is named; the Windows laptop work comes last
 ---
 
@@ -40,7 +40,10 @@ notes ride on its next app pull request).
 2026-12-18T05:48:25Z: all four package briefs are written, and a second Codex job checked each against the code; their writers
 folded the checks and each checker confirmed the fold. Since 2026-12-18T05:57Z three fenced Codex builders build the
 first part of the Mac packages (how a Codex chapter flows, each Mac's preparation, the proof fixtures). The notes on
-two server gaps that this build parks went to the admin split by a pointer in the messages thread. One lab worktree per package exists, each with a proven fence. Manish answered the open
+two server gaps that this build parks went to the admin split by a pointer in the messages thread.
+
+2026-12-18T06:05:17Z: smooth-runs-controller-5 handed off at 40.3% of its context to smooth-runs-controller-6 (Claude Code, Fable,
+mac64), which takes over with a takeover entry. Until that entry is here, session evetl0 still owns this page. One lab worktree per package exists, each with a proven fence. Manish answered the open
 question: the Windows laptop work comes once everything else is done, so the Mac packages are built and proven first.
 
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
