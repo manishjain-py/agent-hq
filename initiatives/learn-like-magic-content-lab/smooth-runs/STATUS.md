@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: b0qzt3
+owner_session: a2oj3t
 repos: manishjain-py/learnlikemagic@main
 last_commit: 45d4c3c
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T11:42:51Z
+updated: 2026-12-18T11:46:07Z
 next: Push the two fix runs (pull request 93 in the review hour from 12:18 UTC, 92 with main merged in); read the check of the practice-reuse claim and the four sort tables; give the Windows laptop its new commit
 ---
 
@@ -131,6 +131,13 @@ state; a watchdog reports anything stuck; a start repairs what it safely can; ea
 tidied; Claude Code is made to run on the Windows laptop first, and Codex there only if a short test passes; the
 proof is real new chapters, counted on a scoreboard. The new rules stay off for his real chapters until trials pass.
 
+2026-12-18T11:46:07Z: smooth-runs-controller-11 (Claude Code, Fable, mac64, HQ session a2oj3t) owns this page. It took over from
+smooth-runs-controller-10 (session b0qzt3), which handed off on purpose and launched it as its successor. Two Codex
+fix runs (for content lab pull requests 93 and 92) and four read-only sorting jobs still run detached and were not
+started again; the check of the practice-reuse claim has ended and is read next. This session pushes the two fix
+runs when they end, rules the chapter-flow package's open points, gives the Windows laptop its new commit, and
+asks Manish the one open question again.
+
 ## Done
 
 1. 2026-12-17: registered here; five read-only studies; brief, evidence, design skeleton and tracker.
@@ -165,7 +172,7 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
 - Answered 2026-12-18T10:05:05Z: after a ChatGPT limit stops a Codex chapter in the middle of its practice
   questions, it keeps every finished and checked group of ten and redoes only the cut-off group (his answer: "1").
   One question is open with Manish since 2026-12-18 (questions/): the time on 19 December for the short session
-  at the two Macs (asked by smooth-runs-controller-9; answered in its successor smooth-runs-controller-10, HQ session b0qzt3).
+  at the two Macs (asked by smooth-runs-controller-9; answered in the live controller's session, smooth-runs-controller-11, HQ session a2oj3t).
 - Answered 2026-12-18T05:46:00Z: the Windows laptop work comes once everything else is done (his words: "Windows
   laptop work will do once everything else is done"). The laptop sitting and every step that needs the laptop are
   last.
