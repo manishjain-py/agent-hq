@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: qw53yx
 repos: manishjain-py/learnlikemagic@main
-last_commit: 1c0e3f8
+last_commit: 912fb86
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T14:58:26Z
-next: Push pull request 93's last head and tell the laptop; pull request 94's Node 22 fix, suites, push and first review round; then 92's readiness half, the trials and the proof chapters follows the chapter-flow merge
+updated: 2026-12-18T15:18:40Z
+next: Sort and fold pull request 94's first review round, its suites and push; pull request 93 waits for the app's promise; then 92's readiness half, the trials and the proof chapters after the chapter-flow merge
 ---
 
 # Smooth chapter runs everywhere
@@ -177,6 +177,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-18T14:16:18Z: smooth-runs-controller-14 (Claude Code, Fable, mac64, HQ session moqw29) owned this page until smooth-runs-controller-15's takeover. It took over from smooth-runs-controller-13 (session 1drok1), which handed off on purpose at about 37% of its context and launched it as its successor. Checked at the takeover: the app's main is at 896dda6 (this page's last_commit), no question is open, and both Telegram routes pass without a send. Running detached and not started again: the tests of pull request 93's last head (pushed once they end, by the previous controller if they end before it is told of this entry). The chapter-flow branch's fix run before its first review ended at a76113a5 (pull request 94). This session starts that branch's small Node 22 fix, runs both suites, pushes it in CodeRabbit's hour from about 14:35 UTC, sorts and folds review round one, and tells the laptop pull request 93's new head.
 
 2026-12-18T14:58:26Z: smooth-runs-controller-15 (Claude Code, Fable, mac64, HQ session qw53yx) owns this page. It took over from smooth-runs-controller-14 (session moqw29), which handed off on purpose at about 35% of its context and launched it as its successor. Checked at the takeover: the app's main is at 1c0e3f8 (this page's last_commit), no question is open, and both Telegram routes pass without a send. Running detached and not started again: the fourth fix run for pull request 93 (four faults a narrow read found in its Windows fix) and the proof fixtures' run on the combined head. Pull request 94 is in review round one. This session reads what ends, has the laptop repeat its native tests on pull request 93's next head, pushes it, sorts and folds pull request 94's first round, and then goes on to the readiness half, the trials and the proof chapters.
+
+2026-12-18T15:18:40Z: pull request 93's last head (fe0f5d7) is pushed, proven three ways: its reader confirmed all four faults of the Windows fix closed, the Windows laptop ran the tests and its launch exercise natively, and the Mac's tests and both suites pass (one test stays red on purpose until the app's promise lands). It stays a draft until then. Running: the proof fixtures on the combined head, and pull request 94's first review round.
 
 ## Done
 
