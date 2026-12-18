@@ -3,14 +3,14 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: 090f5b
+owner_session: 5myzbv
 repos: manishjain-py/learnlikemagic@main
-last_commit: 6858365
+last_commit: aa19d4b
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-17T19:33:16Z
-next: Design interview with Manish, one question at a time, in the session content-lab-task
+updated: 2026-12-18T02:45:42Z
+next: Write the design (how) and the implementation plan from the locked decisions, then have reviewers attack them
 ---
 
 # Smooth chapter runs everywhere
@@ -26,32 +26,49 @@ own as often as a Claude Code run on a Mac does, stopping only for what truly ne
 
 ## Where it stands
 
-The evidence study is done and the design interview has started, in the Claude Code session content-lab-task on mac64
-(HQ session 090f5b). The working folder (brief, five study reports, design skeleton, tracker) is on the app repo's main
-at docs/feature-development/smooth-runs (commit 6858365); the app repo is private. No code has changed and nothing
-runs for this build.
+2026-12-18: the Claude Code session smooth-runs-controller-2 (mac64, Fable, HQ session 5myzbv) took over from
+content-lab-task (HQ session 090f5b), by that session's hand-off entry and hand-off file.
+
+The interview is done. Manish's ten decisions, and four instructions given outside the interview, are locked in the
+design's section 0, in the working folder on the app repo's main (docs/feature-development/smooth-runs, commit
+aa19d4b; the app repo is private). The hand-off file there holds a design sketch in seven packages. No code has
+changed and nothing runs for this build.
+
+How the build works (Manish, 2026-12-18): a Claude Code session on Fable at max effort stays the controller (Opus at
+max when Fable runs out), and the heavy work goes to Codex on the same Mac, GPT-6.3 Astra at ultra effort.
 
 What the study found, in short: past Codex chapter runs needed Manish every time and three did not finish, while
 Claude runs finished with short answers. Main causes: a Codex run has no watcher between steps and by design stops
 for his typed reply at every doubt; Codex's lessons fail the checks more often; personal Codex skills and settings
 differ per Mac and account; Windows has not been run since the factories moved, and Codex's runner is Mac-only.
 
+What he decided, in short: a Codex run decides like a Claude run and takes plain-word answers; Codex's lesson quality
+stays parked; Windows gets Claude Code first, and Codex only if a short test there passes; each Mac's personal Codex
+layer is tidied; the proof is real new chapters; a usage limit mid-run stops and waits for him.
+
 ## Done
 
 1. 2026-12-17: registered here; HQ write and Telegram (no send) checked.
 2. 2026-12-17: five read-only studies (Codex mechanics, Claude mechanics, run history, accounts and skills, Windows).
-3. 2026-12-17: brief, evidence, design skeleton and tracker pushed to the app repo (commit 6858365).
+3. 2026-12-17: brief, evidence, design skeleton and tracker pushed to the app repo.
+4. 2026-12-18: the interview, ten decisions locked; the instruction on who works how; hand-off to the controller.
+5. 2026-12-18: takeover by smooth-runs-controller-2; HQ write and Telegram (no send) checked again.
 
 ## Next steps
 
-1. The interview, one question at a time; each answer locked in the design's section 0.
-2. Write the design and the plan, have reviewers attack them, then start the packages.
+1. Write the design from section 1 on and the implementation plan, each fact checked against the lab's and the app's
+   current main.
+2. Reviewers attack both documents (at most two rounds); fold; freeze the design.
+3. Book the one sitting with Manish, a day ahead.
+4. Start every package that can start at once; the controller stays this Claude session, the building goes to Codex.
 
 ## Blockers and questions for Manish
 
-- The interview questions, one open at a time (see questions/).
+- None now. One sitting is to be booked a day ahead for what only he can do: start the Windows laptop's session and
+  sign Codex in there, switch a Mac's Codex sign-in to his other ChatGPT subscription for its chapters, say yes to
+  any shared-checkout file on a Mac's tidy list, and name the real chapters for the proof.
 
 ## Links
 
-- Related: learn-like-magic/admin-split (it changes the lab's start scripts; we coordinate in the messages thread).
+- Related: learn-like-magic/admin-split (it changes the lab's start scripts; we coordinate in the messages threads).
 - Working folder: app repo, docs/feature-development/smooth-runs (private).
