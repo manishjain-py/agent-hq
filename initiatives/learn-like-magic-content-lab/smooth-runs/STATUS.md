@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: uyqxou
 repos: manishjain-py/learnlikemagic@main
-last_commit: 99281ba
+last_commit: 1f3d354
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T03:50:48Z
-next: Rule on the 60 findings of review round 1 after their second look, fold, one last review round, then freeze
+updated: 2026-12-18T04:06:42Z
+next: Check and push the fold of the round 1 rulings, run the last review round, freeze, then start the packages
 ---
 
 # Smooth chapter runs everywhere
