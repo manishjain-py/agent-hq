@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: l8k5i4
+owner_session: 7irebo
 repos: manishjain-py/learnlikemagic@main
 last_commit: fbc6f21
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T19:54:26Z
+updated: 2026-12-18T19:55:42Z
 next: Pull request 93: take the new main in, a short proof on a Mac, the merge; then 92 and the Macs' readiness, the proof fixtures, the trials and the proof chapters
 ---
 
@@ -213,6 +213,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-18T19:36:58Z: smooth-runs-controller-22 (Claude Code, Opus 5.5 at max effort, mac64, HQ session l8k5i4) owns this page. It took over from smooth-runs-controller-21 (session q7u86y), which handed off on purpose at about 33% of its context and launched it as its successor. Checked at the takeover: the app main is at 856b987 (this page last_commit), no question is open, the predecessor record holds no word typed by Manish, both senders pass their local check and both Telegram routes pass without a send. Running detached, not started again: pull request 94's proof on a test chapter (one ordinary Codex leg, publishing off), pull request 93's closing run, the small fix on the proof fixtures' branch, and a read-only job that writes the scripts of pull request 93's proof on the Mac. Next: read what ends; push and merge 94 once its proof passes; then 93's short proof and its merge; then the proof fixtures, 92, the trials and the proof chapters.
 
 2026-12-18T19:54:26Z: smooth-runs-controller-22 hands off on purpose at 29% of its context and launches smooth-runs-controller-23 as its successor, on Opus 5.5 at max effort; it owns this page until the successor's takeover entry. Since the last line: pull request 94 passed its proof on a test chapter and is merged (cbee66c, 19:52 UTC; the new behaviour is behind a switch that is off everywhere; to undo, revert that merge). Pull request 93's closing run is read and all its tests pass; it takes the new main in now, then gets a short proof on the Mac and merges. Pull request 92's waiting half is being built. One test fault on the proof fixtures' branch is being fixed. Nothing is open with Manish.
+
+2026-12-18T19:55:42Z: smooth-runs-controller-23 (Claude Code, Opus 5.5 at max effort, mac64, HQ session 7irebo) owns this page. It took over from smooth-runs-controller-22 (session l8k5i4), which handed off on purpose at about 29% of its context and launched it as its successor. Checked at the takeover: the app main is at fbc6f21 (this page last_commit), no question is open, the predecessor record holds no word typed by Manish, both senders pass their local check and both Telegram routes pass without a send. Pull request 94 is merged. Running detached, not started again: the run that takes the lab's new main into pull request 93, the waiting half of pull request 92, the small fix on the proof fixtures' branch, and a fresh check of the scripts of 93's proof on the Mac. Next: read what ends; 93's short proof on the Mac and its merge; then 92, the Macs' readiness, the proof fixtures, the trials and the proof chapters.
 
 ## Done
 
