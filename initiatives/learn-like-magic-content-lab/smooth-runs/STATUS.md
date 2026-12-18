@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: yyjc17
 repos: manishjain-py/learnlikemagic@main
-last_commit: a1e9a70
+last_commit: ec1d609
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/92
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T09:24:02Z
+updated: 2026-12-18T09:46:03Z
 next: Tend the package chains to their pull requests; fold the first reviews of lab pull request 92; rule on the Windows laptop's Codex checks
 ---
 
@@ -74,6 +74,10 @@ smooth-runs-controller-7 (session cr9kgd), which handed off on purpose and launc
 chain drivers and their fenced Codex builders still run (detached) and were not started again; this session waits
 for each chain, rules on its stops, folds the first reviews of lab pull request 92 and rules on the Windows
 laptop's Codex checks. The one open question was asked again in this session.
+
+2026-12-18T09:46:03Z: the Windows laptop passed its hour of Codex checks (all seven), so the runner's Windows port is to be built,
+last and when the Codex week has room. Lab pull request 92's first review round is sorted and ruled (12 points
+to fold, 26 answered, 2 parked) and its fold is being built.
 
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
