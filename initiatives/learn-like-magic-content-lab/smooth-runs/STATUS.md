@@ -3,14 +3,14 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: cr9kgd
+owner_session: yyjc17
 repos: manishjain-py/learnlikemagic@main
 last_commit: 7f16aa0
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/92
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T09:14:08Z
-next: Tend the four package chains to their pull requests; write, check and send the Windows laptop session's brief
+updated: 2026-12-18T09:16:43Z
+next: Tend the package chains to their pull requests; fold the first reviews of lab pull request 92; rule on the Windows laptop's Codex checks
 ---
 
 # Smooth chapter runs everywhere
@@ -69,6 +69,12 @@ pull request 92 (the Mac preparation tools) is a draft under review; the chapter
 of ten, the Windows package on its last fold and last part; the Windows laptop's session finished its setup stage
 and runs its hour of Codex checks. One question is open with Manish (questions/).
 
+2026-12-18T09:16:43Z: smooth-runs-controller-8 (Claude Code, Fable, mac64, HQ session yyjc17) owns this page. It took over from
+smooth-runs-controller-7 (session cr9kgd), which handed off on purpose and launched it as its successor. The three
+chain drivers and their fenced Codex builders still run (detached) and were not started again; this session waits
+for each chain, rules on its stops, folds the first reviews of lab pull request 92 and rules on the Windows
+laptop's Codex checks. The one open question was asked again in this session.
+
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
 small folds, one parked line, the rest answered: only real breakage on a path a run really uses is fixed, and no
@@ -116,7 +122,10 @@ proof is real new chapters, counted on a scoreboard. The new rules stay off for 
 
 - Answered 2026-12-18T07:36:27Z: yes, a Codex chapter start may update his lab folder by itself when it is behind
   and idle. In the same message: the Windows laptop's Claude session runs on the same subscription, and whatever
-  the build needs on Windows can be done now. Nothing is open with Manish at this moment.
+  the build needs on Windows can be done now.
+- Open since 2026-12-18T09:10:39Z (questions/): after a ChatGPT limit stops a Codex chapter in the middle of its
+  practice questions and he says continue, how much may it redo? He answers in the session
+  smooth-runs-controller-8 on mac64 (Terminal window 251) or by a reply in Telegram.
 - Answered 2026-12-18T05:46:00Z: the Windows laptop work comes once everything else is done (his words: "Windows
   laptop work will do once everything else is done"). The laptop sitting and every step that needs the laptop are
   last.
