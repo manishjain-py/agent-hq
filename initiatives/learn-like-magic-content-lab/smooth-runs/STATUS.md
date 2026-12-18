@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: qw53yx
 repos: manishjain-py/learnlikemagic@main
-last_commit: 300ea8a
+last_commit: aa2c295
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T15:52:54Z
-next: Read pull request 94's round-one fold, run its suites and push it for round two; the proof fixtures' fold; pull request 93 waits for the app's promise; then 92's readiness half, the trials and the proof chapters after the chapter-flow merge
+updated: 2026-12-18T16:25:10Z
+next: Confirm pull request 94's second fold pass, run its suites and push it for round two; prove and push pull request 93's fix of its late review; the proof fixtures on the new combined head; then 92's readiness half, the trials and the proof chapters after the chapter-flow merge
 ---
 
 # Smooth chapter runs everywhere
@@ -181,6 +181,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-18T15:18:40Z: pull request 93's last head (fe0f5d7) is pushed, proven three ways: its reader confirmed all four faults of the Windows fix closed, the Windows laptop ran the tests and its launch exercise natively, and the Mac's tests and both suites pass (one test stays red on purpose until the app's promise lands). It stays a draft until then. Running: the proof fixtures on the combined head, and pull request 94's first review round.
 
 2026-12-18T15:52:54Z: pull request 94's first review round is sorted and ruled. Both bots reviewed its head, and the proof fixtures ran against its real entry points and found real faults in it. Of 30 points, 17 are being fixed in one fold run (each with a test that fails first), 7 are answered, 5 parked and 1 waits for a check outside the builder's fence. The one test that was red on purpose is replaced by tests of the protection that holds today, so nothing stays red on main. Pull request 93's checks on its new head are red only by its own on-purpose test, as expected. Running: that fold run and the proof fixtures' own fold.
+
+2026-12-18T16:25:10Z: smooth-runs-controller-15 hands off on purpose at about 34% of its context and launches smooth-runs-controller-16 as its successor; it owns this page until the successor's takeover entry. Since the last line: a narrow read of pull request 94's fold found 14 points (8 rows not fully closed, 6 new), and a second fold pass runs. Pull request 93 got a late review after its two rounds: of 17 points, 7 are real breakage and are in one more fix run, the rest is answered or parked. The proof fixtures' fold ended (376 pass, 47 fail for named reasons) and wait for pull request 94's fold. Nothing is open with Manish. The hand-off file in the working folder names every next step.
 
 ## Done
 
