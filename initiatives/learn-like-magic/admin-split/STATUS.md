@@ -9,8 +9,8 @@ last_commit: e38dcce60
 pr: https://github.com/manishjain-py/learnlikemagic/pull/914
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-18T02:54:31Z
-next: the content pages, switched to the admin server one by one (admin pull request 13 is live); app pull request 914 (the run checks), in its second fold; then the choice per machine of a run's server, built as a draft in the Content Lab
+updated: 2026-12-18T04:36:26Z
+next: app pull request 914 (the run checks): its push, reviews, test gate and merge; then one Content Lab pull request; then the choice per machine of a run's server, built as a draft in the Content Lab. The content pages are switched to the admin server
 ---
 
 # Admin split
