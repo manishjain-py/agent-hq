@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: moqw29
+owner_session: qw53yx
 repos: manishjain-py/learnlikemagic@main
 last_commit: 1c0e3f8
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T14:55:44Z
+updated: 2026-12-18T14:58:26Z
 next: Push pull request 93's last head and tell the laptop; pull request 94's Node 22 fix, suites, push and first review round; then 92's readiness half, the trials and the proof chapters follows the chapter-flow merge
 ---
 
@@ -174,7 +174,9 @@ again: the test suites of pull request 92's branch and then the chapter-flow bra
 bots' reviews of pull request 93 with the laptop's finding. This session pushes 92 after its suites, rules and
 folds 93's last round, and pushes the chapter-flow branch and opens its pull request.
 
-2026-12-18T14:16:18Z: smooth-runs-controller-14 (Claude Code, Fable, mac64, HQ session moqw29) owns this page. It took over from smooth-runs-controller-13 (session 1drok1), which handed off on purpose at about 37% of its context and launched it as its successor. Checked at the takeover: the app's main is at 896dda6 (this page's last_commit), no question is open, and both Telegram routes pass without a send. Running detached and not started again: the tests of pull request 93's last head (pushed once they end, by the previous controller if they end before it is told of this entry). The chapter-flow branch's fix run before its first review ended at a76113a5 (pull request 94). This session starts that branch's small Node 22 fix, runs both suites, pushes it in CodeRabbit's hour from about 14:35 UTC, sorts and folds review round one, and tells the laptop pull request 93's new head.
+2026-12-18T14:16:18Z: smooth-runs-controller-14 (Claude Code, Fable, mac64, HQ session moqw29) owned this page until smooth-runs-controller-15's takeover. It took over from smooth-runs-controller-13 (session 1drok1), which handed off on purpose at about 37% of its context and launched it as its successor. Checked at the takeover: the app's main is at 896dda6 (this page's last_commit), no question is open, and both Telegram routes pass without a send. Running detached and not started again: the tests of pull request 93's last head (pushed once they end, by the previous controller if they end before it is told of this entry). The chapter-flow branch's fix run before its first review ended at a76113a5 (pull request 94). This session starts that branch's small Node 22 fix, runs both suites, pushes it in CodeRabbit's hour from about 14:35 UTC, sorts and folds review round one, and tells the laptop pull request 93's new head.
+
+2026-12-18T14:58:26Z: smooth-runs-controller-15 (Claude Code, Fable, mac64, HQ session qw53yx) owns this page. It took over from smooth-runs-controller-14 (session moqw29), which handed off on purpose at about 35% of its context and launched it as its successor. Checked at the takeover: the app's main is at 1c0e3f8 (this page's last_commit), no question is open, and both Telegram routes pass without a send. Running detached and not started again: the fourth fix run for pull request 93 (four faults a narrow read found in its Windows fix) and the proof fixtures' run on the combined head. Pull request 94 is in review round one. This session reads what ends, has the laptop repeat its native tests on pull request 93's next head, pushes it, sorts and folds pull request 94's first round, and then goes on to the readiness half, the trials and the proof chapters.
 
 ## Done
 
