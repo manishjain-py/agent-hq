@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: q7u86y
 repos: manishjain-py/learnlikemagic@main
-last_commit: 12c5cd8
+last_commit: 440381a
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/94
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T19:02:44Z
+updated: 2026-12-18T19:25:48Z
 next: Pull request 94: answer the points of the bots after its last round, prove it on a test chapter once the app pull request 915 is live, then merge it; the same proof page and the merge for 93; the proof fixtures; then 92, the trials and the proof chapters
 ---
 
