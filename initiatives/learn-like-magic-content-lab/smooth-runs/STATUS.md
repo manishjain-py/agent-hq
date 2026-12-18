@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: nyqjop
 repos: manishjain-py/learnlikemagic@main
-last_commit: f5ab446
+last_commit: 0fb139c
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/97
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T23:49:25Z
+updated: 2026-12-18T23:52:10Z
 next: This Mac made ready for Codex chapters, then one short sitting with Manish for the real trial in the Codex app; then the 48 GB Mac and the proof chapters
 ---
 
@@ -219,6 +219,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-18T20:44:56Z: smooth-runs-controller-24 (Claude Code, Opus 5.5 at max effort, mac64, HQ session acj3un) owns this page. It took over from smooth-runs-controller-23 (session 7irebo), which handed off on purpose at about 31% of its context and launched it as its successor. Checked at the takeover: the app main is at 5f94be8 (this page last_commit), no question is open, the predecessor record holds no word typed by Manish, both senders pass their local check and both Telegram routes pass without a send. Running detached, not started again: the repair of the scripts of pull request 93's proof on the Mac (its first run was voided by its own guard script), the last check of the Macs' readiness scripts, and the whole test suites of pull request 92. Next: read what ends; 93's second short proof on the Mac and its merge; then 92 and the Macs' readiness, the proof fixtures, the trials and the proof chapters.
 
 2026-12-18T22:12:40Z: smooth-runs-controller-25 (Claude Code, Opus 5.5 at max effort, mac64, HQ session nyqjop) owns this page. It took over from smooth-runs-controller-24 (session acj3un), which handed off on purpose at about 43% of its context and launched it as its successor. Checked at the takeover: the app main is at f79e45b (this page last_commit), no question is open, the predecessor record holds no word typed by Manish, both senders pass their local check and both Telegram routes pass without a send. Running detached, not started again: the last fold on the proof fixtures branch. Next: that branch checked and merged; the driver of the first trial; this Mac made ready as far as it goes alone; one short sitting with Manish; the 48 GB Mac; the trials; the proof chapters; the laptop last.
+
+2026-12-18T23:52:10Z: smooth-runs-controller-25 hands off on purpose at about 44% of its context and launches smooth-runs-controller-26 as its successor, on Opus 5.5 at max effort; it owns this page until the successor's takeover entry. Running detached: one read-only job (the laptop's next page). Next: the rehearsal once more on the new mains, then one short sitting with Manish, asked for after 02:30 UTC.
 
 ## Done
 
