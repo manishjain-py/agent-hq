@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: oa0qkp
 repos: manishjain-py/learnlikemagic@main
-last_commit: b0f612a
+last_commit: f4537af
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T12:34:06Z
+updated: 2026-12-18T12:53:07Z
 next: Push pull request 92 after its one-point fix and suites, then prove it on the 64 GB Mac (his yeses are in); sort and fold pull request 93's last review round; open the chapter-flow pull request when its chain of three runs ends
 ---
 
@@ -152,6 +152,13 @@ routes pass without a send. The chapter-flow builder's chain of three runs, a on
 pull request 92 and both bots' review of pull request 93 run detached and were not started again. This session
 pushes 92 after its fix and suites and proves it on the 64 GB Mac, sorts and folds 93's last review round, and
 opens the chapter-flow pull request when its chain ends.
+
+2026-12-18T12:53:07Z: pull request 92's small fix is built (one commit) and its tests run outside the builder's sandbox before
+the push. Its proof on the 64 GB Mac is in two halves: the tidy of old skill copies can be proven now; the
+readiness half waits for the watchdog, which comes with the chapter-flow package. The Windows laptop passed part 1
+of its stage and found a real defect in part 2: on Windows, stopping a command while it is still starting a server
+takes that server down with it. The laptop proved the cause and a way round; the fix goes into pull request 93's
+last fold together with both bots' reviews.
 
 ## Done
 
