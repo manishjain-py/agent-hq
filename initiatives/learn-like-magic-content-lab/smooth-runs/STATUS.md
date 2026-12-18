@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: gw3wck
+owner_session: cr9kgd
 repos: manishjain-py/learnlikemagic@main
 last_commit: 20f36a0
 pr: none
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T07:41:07Z
+updated: 2026-12-18T07:43:36Z
 next: Tend the four package chains to their pull requests; write, check and send the Windows laptop session's brief
 ---
 
@@ -57,6 +57,11 @@ built and read for three of them; the proof fixtures rest until the chapter-flow
 released the shared start files, so nothing waits on it. Manish said yes to a start updating his lab folder, and
 the Windows laptop's Claude session (tag code-simplifyloopgmail-winlaptop, session 07b7fc) is live, has reported
 the laptop's state and waits for its brief.
+
+2026-12-18T07:43:36Z: smooth-runs-controller-7 (Claude Code, Fable, mac64, HQ session cr9kgd) owns this page. It took over from
+smooth-runs-controller-6 (session gw3wck), which handed off on purpose and launched it as its successor. The four
+chain drivers and their fenced Codex builders still run (detached) and were not started again; this session waits
+for each chain, rules on its stops, and has the Windows laptop session's brief written and checked.
 
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
