@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: yyjc17
 repos: manishjain-py/learnlikemagic@main
-last_commit: ec1d609
+last_commit: 90867c4
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/92
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T10:06:17Z
+updated: 2026-12-18T10:19:12Z
 next: Tend the package chains to their pull requests; fold the first reviews of lab pull request 92; rule on the Windows laptop's Codex checks
 ---
 
@@ -78,6 +78,12 @@ laptop's Codex checks. The one open question was asked again in this session.
 2026-12-18T09:46:03Z: the Windows laptop passed its hour of Codex checks (all seven), so the runner's Windows port is to be built,
 last and when the Codex week has room. Lab pull request 92's first review round is sorted and ruled (12 points
 to fold, 26 answered, 2 parked) and its fold is being built.
+
+2026-12-18T10:19:12Z: smooth-runs-controller-8 handed off at about 38% of its context to smooth-runs-controller-9 (Claude Code, Fable,
+mac64), which takes over with a takeover entry; until that entry is here, session yyjc17 still owns this page. Lab
+pull request 92 is folded, pushed and in its second and last review round; the chapter-flow package builds its
+last part of ten; the Windows package is fully built and one fold of its readers' rows runs; the laptop passed
+its Codex checks. Manish answered the open question, so nothing is open with him.
 
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
