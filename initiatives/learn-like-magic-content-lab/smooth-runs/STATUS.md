@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: q7u86y
+owner_session: l8k5i4
 repos: manishjain-py/learnlikemagic@main
 last_commit: 856b987
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/94
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T19:33:25Z
+updated: 2026-12-18T19:36:58Z
 next: Pull request 94: when its proof on a test chapter passes, push its final head and merge it; then 93: its closing run, a short proof on a Mac, the merge; then the proof fixtures, 92, the trials and the proof chapters
 ---
 
@@ -209,6 +209,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-18T19:00:39Z: smooth-runs-controller-21 (Claude Code, Opus 5.5 at max effort, mac64, HQ session q7u86y) owns this page. It took over from smooth-runs-controller-20 (session mor1wm), which handed off on purpose at about 30% of its context and launched it as its successor. Checked at the takeover: the app main is at 8e4ec6b (this page last_commit), no question is open, the predecessor record holds one message typed by Manish (every controller from this one on runs on Opus; the design section 0, G10), both senders pass their local check and both Telegram routes pass without a send. Read at the takeover: the proof fixtures are confirmed (nothing left to fix; the 20 red tests wait for parts not built yet); the sort of the bots last points on pull request 94 found 24 points, five of them real breakage on a path an ordinary chapter uses, so one last fix run goes before its merge. Next: that fix run and its narrow check, the proof page, then the proofs once the app pull request 915 is live.
 
 2026-12-18T19:33:25Z: smooth-runs-controller-21 hands off on purpose at about 33% of its context and launches smooth-runs-controller-22 as its successor, on Opus 5.5 at max effort; it owns this page until the successor's takeover entry. Since the last line: pull request 94's last five real problems are fixed (fd03aa2, local, not pushed yet), both test suites pass on it (1,565 Node tests, 512 Python tests), and its proof on a test chapter runs on the Mac (one ordinary Codex leg, publishing off). One new small fault, reachable only under the new rules that are off everywhere, is being fixed on the proof fixtures' branch. Pull request 93 gets one closing run; then a short proof on a Mac. Nothing is open with Manish.
+
+2026-12-18T19:36:58Z: smooth-runs-controller-22 (Claude Code, Opus 5.5 at max effort, mac64, HQ session l8k5i4) owns this page. It took over from smooth-runs-controller-21 (session q7u86y), which handed off on purpose at about 33% of its context and launched it as its successor. Checked at the takeover: the app main is at 856b987 (this page last_commit), no question is open, the predecessor record holds no word typed by Manish, both senders pass their local check and both Telegram routes pass without a send. Running detached, not started again: pull request 94's proof on a test chapter (one ordinary Codex leg, publishing off), pull request 93's closing run, the small fix on the proof fixtures' branch, and a read-only job that writes the scripts of pull request 93's proof on the Mac. Next: read what ends; push and merge 94 once its proof passes; then 93's short proof and its merge; then the proof fixtures, 92, the trials and the proof chapters.
 
 ## Done
 
