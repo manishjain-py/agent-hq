@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: b0qzt3
 repos: manishjain-py/learnlikemagic@main
-last_commit: 4f104e7
+last_commit: 45d4c3c
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T11:18:23Z
-next: Rule the first review round of content lab pull request 93 and the last of 92; bring the chapter-flow package to its draft pull request; answer the Windows laptop's first report
+updated: 2026-12-18T11:42:51Z
+next: Push the two fix runs (pull request 93 in the review hour from 12:18 UTC, 92 with main merged in); read the check of the practice-reuse claim and the four sort tables; give the Windows laptop its new commit
 ---
 
 # Smooth chapter runs everywhere
@@ -104,6 +104,15 @@ chain driver and its fenced Codex builder still run (detached) and were not star
 that chain and for the checks of content lab pull request 93, rules that pull request's first review round and
 lab pull request 92's last, and answers the Windows laptop's first report on its new page (the laptop stopped
 at a test error; not yet checked). The one question to Manish is asked again in this session.
+
+2026-12-18T11:42:51Z: smooth-runs-controller-10 handed off at about 35% of its context to smooth-runs-controller-11 (Claude Code, Fable,
+mac64), which takes over with a takeover entry; until that entry is here, session b0qzt3 still owns this page. The
+laptop's stop was confirmed on pull request 93's own check log (a test bug on our side). Both open pull requests
+had their review points sorted and ruled, and one Codex fix run builds for each (11 fixes for 93, 14 for 92, the
+last round). The chapter-flow package's last build run ended; its builder says keeping finished practice groups
+after a usage pause needs a change to the practice maker, and an independent Codex job checks that claim while
+four more sort the package's open review rows. One question is open with Manish: the time of tomorrow's short
+session at the two Macs.
 
 Two review rounds are done; there is no third. Round 2 had six fenced read-only Codex readers and one Claude reader:
 77 points. Four Codex check jobs tried to refute each against the code; the controller ruled on all of them (33
