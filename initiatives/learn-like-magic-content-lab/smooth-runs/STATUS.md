@@ -5,12 +5,12 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: nyqjop
 repos: manishjain-py/learnlikemagic@main
-last_commit: 6554c83
-pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/96
+last_commit: f5ab446
+pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/97
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T22:48:41Z
-next: The driver of the first trial: its build, tests and merge; then this Mac made ready (one short sitting with Manish), the 48 GB Mac, the trials and the proof chapters
+updated: 2026-12-18T23:49:25Z
+next: This Mac made ready for Codex chapters, then one short sitting with Manish for the real trial in the Codex app; then the 48 GB Mac and the proof chapters
 ---
 
 # Smooth chapter runs everywhere
