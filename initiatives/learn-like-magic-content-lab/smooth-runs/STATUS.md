@@ -5,11 +5,11 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: a2oj3t
 repos: manishjain-py/learnlikemagic@main
-last_commit: 051110b
+last_commit: b0f612a
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/93
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-18T12:09:32Z
+updated: 2026-12-18T12:31:18Z
 next: Push pull request 93 for its last review round and 92 after its suites; prove 92 on the 64 GB Mac (his yeses are in); the chapter-flow builder works through three runs
 ---
 
@@ -137,6 +137,13 @@ fix runs (for content lab pull requests 93 and 92) and four read-only sorting jo
 started again; the check of the practice-reuse claim has ended and is read next. This session pushes the two fix
 runs when they end, rules the chapter-flow package's open points, gives the Windows laptop its new commit, and
 asks Manish the one open question again.
+
+2026-12-18T12:31:18Z: smooth-runs-controller-11 handed off at 34% of its context to smooth-runs-controller-12 (Claude Code, Fable,
+mac64), which takes over with a takeover entry; until that entry is here, session a2oj3t still owns this page.
+Since its takeover: Manish gave both yeses and the proof chapters in chat, with full authority, so no session
+with him is booked. Pull request 93's fixed version is pushed and both review bots are reading it. Pull request
+92 gets one more small fix before its push. The chapter-flow builder works through three runs. The Windows
+laptop got the new commit and its next steps.
 
 ## Done
 
