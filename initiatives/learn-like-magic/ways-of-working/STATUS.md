@@ -1,16 +1,16 @@
 ---
 title: Ways of working
 goal: Agree how agents find and apply shared and project-specific working agreements across devices.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: dd9661b
+last_commit: 5d0a4b7
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:38:17Z
-next: Await the interview trigger decision. Local checks on the other four machines remain pending.
+updated: 2026-12-19T17:40:47Z
+next: Define how an agent recognizes important work. Four device checks still await local sessions.
 ---
 
 # Ways of working
@@ -21,7 +21,7 @@ Re-evaluate the purpose and usefulness of each practice with Manish. Make agreed
 
 ## Where it stands
 
-Waiting for the answer to question 14. Decisions are recorded in the discovery note. No rollout or background jobs.
+Interview in progress. Decisions are in the discovery note. No rollout or background jobs.
 
 ## Done
 
@@ -31,11 +31,11 @@ Waiting for the answer to question 14. Decisions are recorded in the discovery n
 
 ## Next steps
 
-1. Record the interview trigger decision. Track coverage using the one-machine brief.
+1. Define how an agent recognizes important work. Four device checks still await local sessions.
 
 ## Blockers and questions for Manish
 
-- [Question 14](questions/2026-12-19T173808Z--codex-unknown-mac48--vwvuzv.md)
+- None yet.
 
 ## Links
 
