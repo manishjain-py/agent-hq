@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: f5e7351
+last_commit: 769cb6b
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:37:56Z
+updated: 2026-12-19T17:38:08Z
 next: Review the first proposed principle and prepare a consistent written-source check for the remaining machines.
 ---
 
@@ -35,7 +35,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 14](questions/2026-12-19T173808Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
