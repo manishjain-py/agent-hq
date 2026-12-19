@@ -1,16 +1,16 @@
 ---
 title: Ways of working
 goal: Agree how agents find and apply shared and project-specific working agreements across devices.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 2ee2b88
+last_commit: 2a7e556
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:53:09Z
-next: Resolve how a planned transfer of ownership should be authorized. Four device checks still await local sessions.
+updated: 2026-12-19T17:54:04Z
+next: Determine the durable home for continuing work that has no project repository. Four device checks still await local sessions.
 ---
 
 # Ways of working
@@ -21,7 +21,7 @@ Re-evaluate the purpose and usefulness of each practice with Manish. Make agreed
 
 ## Where it stands
 
-Waiting for the answer to question 21. Decisions are recorded in the discovery note. No rollout or background jobs.
+Interview in progress. Decisions are in the discovery note. No rollout or background jobs.
 
 ## Done
 
@@ -31,11 +31,11 @@ Waiting for the answer to question 21. Decisions are recorded in the discovery n
 
 ## Next steps
 
-1. Resolve how a planned transfer of ownership should be authorized. Four device checks still await local sessions.
+1. Determine the durable home for continuing work that has no project repository. Four device checks still await local sessions.
 
 ## Blockers and questions for Manish
 
-- [Question 21](questions/2026-12-19T175302Z--codex-unknown-mac48--vwvuzv.md)
+- None yet.
 
 ## Links
 
