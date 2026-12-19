@@ -15,3 +15,7 @@ Preliminary findings on 19 December 2026. This page does not introduce or change
 Decide what can appear publicly. Then agree where shared rules and exceptions live, how changes are approved, and how to resolve conflicting instructions. Identify which tasks and roles each rule covers. Preserve each project's own execution details and the evidence needed for a new session to resume.
 
 Compare fresh starts, continuing sessions and account switches. Check actual behaviour when a source changes or cannot be reached. Plan a small reversible trial before any rollout. Keep detailed inventories and private examples off public HQ.
+
+## Interview decisions
+
+1. 2026-12-19 · Show a public overview and keep the full guide in one place behind sign-in.

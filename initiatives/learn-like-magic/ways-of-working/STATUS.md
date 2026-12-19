@@ -1,7 +1,7 @@
 ---
 title: Ways of working
 goal: Agree how agents find and apply shared and project-specific working agreements across devices.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
@@ -9,8 +9,8 @@ last_commit: bd0f117
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T10:26:41Z
-next: Await the first interview answer about public visibility.
+updated: 2026-12-19T10:27:06Z
+next: Agree how shared rules and exceptions fit together.
 ---
 
 # Ways of working
@@ -21,7 +21,7 @@ Make the agreements easy for Manish to see and update, and reliable for each age
 
 ## Where it stands
 
-Discovery and interview only. The first question is visible in Needs input. Both read-only workers finished. Nothing is running. No policy or product change.
+The interview is under way. No implementation or rollout. Nothing running in the background.
 
 ## Done
 
@@ -30,11 +30,11 @@ Discovery and interview only. The first question is visible in Needs input. Both
 
 ## Next steps
 
-1. Record the visibility decision. Then compare shared rules with project exceptions using a concrete example.
+1. Agree how shared rules and exceptions fit together.
 
 ## Blockers and questions for Manish
 
-- [Dashboard visibility](questions/2026-12-19T102543Z--codex-unknown-mac48--vwvuzv.md)
+- None yet.
 
 ## Links
 
