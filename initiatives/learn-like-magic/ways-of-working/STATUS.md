@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 77c069a
+last_commit: bf79eda
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:28:25Z
+updated: 2026-12-19T17:28:29Z
 next: Decide how a new session should handle temporary loss of access to the private guide.
 ---
 
@@ -34,7 +34,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 7](questions/2026-12-19T172829Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
