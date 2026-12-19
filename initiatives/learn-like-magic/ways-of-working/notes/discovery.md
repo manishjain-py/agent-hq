@@ -10,6 +10,12 @@ Preliminary findings on 19 December 2026. This page does not introduce or change
 - The current machine registry covers three Macs and a Windows laptop plus cloud. The requested scope includes a fourth Mac. A registry entry is not a test of that machine.
 - The initial comparison reviewed this Mac, shared tools and selected project instructions on the default branches. Some local copies differ from upstream. Other devices and account combinations are unverified.
 
+## How to review each practice
+
+Manish clarified the scope on 19 December 2026. Re-evaluate every existing practice, including those where all sources agree. Identify its purpose, check whether it still serves that purpose, and explain any assumptions. Consider keeping, rewriting, combining, narrowing or retiring it. Separate lasting intent from details that can change. Show a concrete example and get Manish’s agreement before adopting a recommendation.
+
+Existing instructions remain in force within their scope. Discovery alone authorizes no changes to them. Keep the source evidence and detailed proposals private.
+
 ## For the interview
 
 Decide what can appear publicly. Then agree where shared rules and exceptions live, how changes are approved, and how to resolve conflicting instructions. Identify which tasks and roles each rule covers. Preserve each project's own execution details and the evidence needed for a new session to resume.

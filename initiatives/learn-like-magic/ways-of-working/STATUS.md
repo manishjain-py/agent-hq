@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 3123c81
+last_commit: 7b64cb3
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T10:30:24Z
+updated: 2026-12-19T10:30:43Z
 next: Decide what belongs in the shared guide.
 ---
 
@@ -17,11 +17,11 @@ next: Decide what belongs in the shared guide.
 
 ## Goal
 
-Make the agreements easy for Manish to see and update, and reliable for each agent to follow.
+Re-evaluate the purpose and usefulness of each practice with Manish. Make agreed rules easy to see, update and apply across projects and agents.
 
 ## Where it stands
 
-Resumed for a scope clarification. Question 3 is open. No rollout or background jobs.
+Manish clarified that each practice needs review before adoption. Question 3 is still open. No rollout or background jobs.
 
 ## Done
 
