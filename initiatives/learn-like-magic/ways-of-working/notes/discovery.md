@@ -33,3 +33,4 @@ Compare fresh starts, continuing sessions and account switches. Check actual beh
 7. 2026-12-19 · If a new session cannot fetch the current guide, it first tries to restore access. If recovery fails, pause task work and notify Manish.
 8. 2026-12-19 · Before launching each ordinary worker, the controller checks the latest guide and includes the relevant rules in its brief. Independent sessions check directly. Isolated workers receive only approved task inputs.
 9. 2026-12-19 · Apply relevant common agreements to all work for Manish in configured agents across machines and subscriptions, including future projects and work outside repositories.
+10. 2026-12-19 · Use written sources only for discovery, including instructions, skills, configuration, documentation, saved preferences and decision records. Exclude past conversations entirely.
