@@ -30,3 +30,4 @@ Compare fresh starts, continuing sessions and account switches. Check actual beh
 4. 2026-12-19 · Open the full guide inside Agent HQ after sign-in, with a project selector showing the applicable rules and exceptions.
 5. 2026-12-19 · Manish can approve a lasting change in any agent conversation after reviewing the proposed wording and scope. The agent then updates HQ. One-time instructions stay with the task.
 6. 2026-12-19 · New sessions fetch the latest approved guide. Existing sessions keep their starting version until they finish. Explicit stop instructions apply as soon as received.
+7. 2026-12-19 · If a new session cannot fetch the current guide, it first tries to restore access. If recovery fails, pause task work and notify Manish.
