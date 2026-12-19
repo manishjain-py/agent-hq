@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 4654c9e
+last_commit: 7ac79f9
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:29:16Z
+updated: 2026-12-19T17:29:19Z
 next: Decide how delegated workers receive relevant instructions.
 ---
 
@@ -34,7 +34,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 8](questions/2026-12-19T172919Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
