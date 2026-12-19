@@ -28,3 +28,4 @@ Compare fresh starts, continuing sessions and account switches. Check actual beh
 2. 2026-12-19 · Use a common rule unless Manish approves a named exception. Show the exception and the reason in HQ.
 3. 2026-12-19 · HQ holds the agreed principles, common procedures and approved exceptions. Link from HQ to execution steps maintained by each project or tool.
 4. 2026-12-19 · Open the full guide inside Agent HQ after sign-in, with a project selector showing the applicable rules and exceptions.
+5. 2026-12-19 · Manish can approve a lasting change in any agent conversation after reviewing the proposed wording and scope. The agent then updates HQ. One-time instructions stay with the task.
