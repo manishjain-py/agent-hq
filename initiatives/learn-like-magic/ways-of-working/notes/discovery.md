@@ -26,3 +26,4 @@ Compare fresh starts, continuing sessions and account switches. Check actual beh
 
 1. 2026-12-19 · Show a public overview and keep the full guide in one place behind sign-in.
 2. 2026-12-19 · Use a common rule unless Manish approves a named exception. Show the exception and the reason in HQ.
+3. 2026-12-19 · HQ holds the agreed principles, common procedures and approved exceptions. Link from HQ to execution steps maintained by each project or tool.
