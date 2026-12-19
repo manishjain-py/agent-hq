@@ -35,3 +35,4 @@ Compare fresh starts, continuing sessions and account switches. Check actual beh
 9. 2026-12-19 · Apply relevant common agreements to all work for Manish in configured agents across machines and subscriptions, including future projects and work outside repositories.
 10. 2026-12-19 · Use written sources only for discovery, including instructions, skills, configuration, documentation, saved preferences and decision records. Exclude past conversations entirely.
 11. 2026-12-19 · After verifying an approved HQ replacement works, replace duplicate active instructions with short references to HQ. Preserve project procedures, tool setup and historical decisions.
+12. 2026-12-19 · Provide a compact private overview with details on demand for each known machine, agent, account and session. Show the loaded version and last check. Distinguish loading from evidence of following a rule, and valid older sessions from failures.
