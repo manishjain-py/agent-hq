@@ -9,8 +9,8 @@ last_commit: 5bb5660
 pr: none
 related: none
 started: 2026-12-19
-updated: 2026-12-19T15:47:30Z
-next: Finish the independent picture and listening checks and verify the archive before delivery.
+updated: 2026-12-19T15:52:11Z
+next: Finish the source archive checks and merge the film record.
 ---
 
 # One standalone cinematic learning film
@@ -19,13 +19,13 @@ next: Finish the independent picture and listening checks and verify the archive
 Make one fresh standalone learning film with Kiara.
 
 ## Where it stands
-An original 62.5-second cut has a passing independent story review. The measured mix and caption bounds were checked. The first review environments could not audition audio. A separate audio-capable reviewer is checking the same export against the reference. No delivery yet.
+The exact review cut passed story, visual and separate listening reviews. Both private destinations returned receipts for the film and caption. No public posting. The local and private off-machine archives contain the five media objects, and the restored movie is byte-identical. Marketing PR 14 passed CI. Code review and an edit-workspace replay check are in progress.
 
 ## Done
-Rendered the zip film and verified its picture and sound
+Delivered the reviewed film and verified the archive
 
 ## Next steps
-Finish the independent picture and listening checks and verify the archive before delivery.
+Finish the source archive checks and merge the film record.
 
 ## Blockers and questions for Manish
 See current status above.
