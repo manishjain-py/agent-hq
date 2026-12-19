@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: cr91zi
+owner_session: svqrna
 repos: manishjain-py/learnlikemagic@main
 last_commit: b906a8d
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/97
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-19T01:08:24Z
+updated: 2026-12-19T01:10:06Z
 next: This Mac made ready for Codex chapters, then one short sitting with Manish for the real trial in the Codex app; then the 48 GB Mac and the proof chapters
 ---
 
@@ -225,6 +225,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-18T23:56:00Z: smooth-runs-controller-26 (Claude Code, Opus 5.5 at max effort, mac64, HQ session cr91zi) owns this page. It took over from smooth-runs-controller-25 (session nyqjop), which handed off on purpose at about 44% of its context and launched it as its successor. Checked at the takeover: the app main is at 0fb139c (this page last_commit), no question is open, the predecessor record holds no word typed by Manish, both senders pass their local check and both Telegram routes pass without a send. Merged before it: lab 96 and lab 97 (the driver of the first trial), and the whole trial was rehearsed on this Mac and passed. Running detached, not started again: a read-only job that writes the next page for the laptop. Next: app 916 and the lab's copy of the server; this Mac's folders moved to both mains and the rehearsal once more; one short sitting with Manish, asked for after 02:30 UTC; the first trial; the proof chapters; the 48 GB Mac; the laptop last.
 
 2026-12-19T01:08:24Z: smooth-runs-controller-26 hands off on purpose at about 37% of its context, so that a fresh controller has room for the sitting, and launches smooth-runs-controller-27 as its successor, on Opus 5.5 at max effort; it owns this page until the successor's takeover entry. Running detached: the builder of smooth-on (real chapters under the new rules, switch off). Next: one sitting with Manish, asked for after 02:30 UTC; its run sheet passed an offline rehearsal.
+
+2026-12-19T01:10:06Z: smooth-runs-controller-27 (Claude Code, Opus 5.5 at max effort, mac64, HQ session svqrna) owns this page. It took over from smooth-runs-controller-26 (session cr91zi), which handed off on purpose at about 37% of its context and launched it as its successor. Checked at the takeover: the app main is at b906a8d (this page last_commit), no question is open, the predecessor record holds no word typed by Manish, both senders pass their local check and both Telegram routes pass without a send. Running detached, not started again: the builder of smooth-on (real chapters under the new rules, its switch off). Next: one sitting with Manish at the 64 GB Mac, asked for after 02:30 UTC: this Mac made ready for Codex chapters and the first trial in the Codex app; then smooth-on to its merge, the proof chapters, the 48 GB Mac, the laptop last.
 
 ## Done
 
