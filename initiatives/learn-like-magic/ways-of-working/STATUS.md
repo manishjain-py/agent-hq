@@ -1,15 +1,15 @@
 ---
 title: Ways of working
 goal: Agree how agents find and apply shared and project-specific working agreements across devices.
-state: active
+state: paused
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: b40144b
+last_commit: 6f85fcd
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:52:03Z
+updated: 2026-12-19T17:52:11Z
 next: Agree the handoff fallback for agents without a reliable context meter. Four device checks still await local sessions.
 ---
 
@@ -21,7 +21,7 @@ Re-evaluate the purpose and usefulness of each practice with Manish. Make agreed
 
 ## Where it stands
 
-Interview in progress. Decisions are in the discovery note. No rollout or background jobs.
+Waiting for the answer to question 20. Decisions are recorded in the discovery note. No rollout or background jobs.
 
 ## Done
 
