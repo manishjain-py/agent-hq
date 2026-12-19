@@ -48,3 +48,4 @@ Compare fresh starts, continuing sessions and account switches. Check actual beh
 22. 2026-12-19 · Use a private initiative workspace in HQ for continuing work without a project repository. Move detailed records to the project repository when one is established and link to them from HQ. One-off chats need no dedicated workspace.
 23. 2026-12-19 · Use shared minimum standards plus each project’s required checks. Add verification in proportion to the risk and consequences of failure. Existing mandatory checks remain until explicitly changed.
 24. 2026-12-19 · Exercise every changed user-facing workflow in the running product, manually or with a realistic automated test. State what could not be verified and never claim unverified behaviour works.
+25. 2026-12-19 · First compare Claude Code, Codex and Gemini on one Mac. Then test across Mac and Windows and expand verification across the other devices and subscriptions. This decides the sequence only.

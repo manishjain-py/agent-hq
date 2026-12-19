@@ -1,16 +1,16 @@
 ---
 title: Ways of working
 goal: Agree how agents find and apply shared and project-specific working agreements across devices.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 3f79c1e
+last_commit: 99889d6
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:58:09Z
-next: Choose the first small pilot for the working agreements. Four other device checks still await local sessions.
+updated: 2026-12-19T17:59:25Z
+next: Consolidate the interview and define the scope and proof for a small isolated pilot. Four local device checks remain pending.
 ---
 
 # Ways of working
@@ -21,7 +21,7 @@ Re-evaluate the purpose and usefulness of each practice with Manish. Make agreed
 
 ## Where it stands
 
-Waiting for the answer to question 25. Decisions are recorded in the discovery note. No rollout or background jobs.
+Interview in progress. Decisions are in the discovery note. No rollout or background jobs.
 
 ## Done
 
@@ -31,11 +31,11 @@ Waiting for the answer to question 25. Decisions are recorded in the discovery n
 
 ## Next steps
 
-1. Choose the first small pilot for the working agreements. Four other device checks still await local sessions.
+1. Consolidate the interview and define the scope and proof for a small isolated pilot. Four local device checks remain pending.
 
 ## Blockers and questions for Manish
 
-- [Question 25](questions/2026-12-19T175800Z--codex-unknown-mac48--vwvuzv.md)
+- None yet.
 
 ## Links
 
