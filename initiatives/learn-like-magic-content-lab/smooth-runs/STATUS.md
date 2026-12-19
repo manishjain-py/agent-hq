@@ -9,7 +9,7 @@ last_commit: 58e5363
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/97
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-19T15:42:28Z
+updated: 2026-12-19T17:52:52Z
 next: The package that lets real chapters run the new rules (its merge, then a one-line switch), then the first real chapter on the 64 GB Mac; then the 48 GB Mac, the Claude chapters and the Windows laptop
 ---
 
