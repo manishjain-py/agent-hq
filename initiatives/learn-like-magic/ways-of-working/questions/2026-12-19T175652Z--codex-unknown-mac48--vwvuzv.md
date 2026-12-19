@@ -1,0 +1,13 @@
+---
+question: Should agents always exercise a changed user workflow before calling it verified?
+status: open
+asked: 2026-12-19T17:56:52Z
+agent: codex-unknown-mac48
+session: vwvuzv
+where: Codex on mac48, account unknown, Consolidate AI Working Agreements
+link: none
+answered:
+answer:
+---
+I recommend checking the affected workflow in a running product, manually or through a realistic automated journey. If it cannot be exercised safely, state what is unverified.
+Alternatively, allow the agent to rely on narrower tests for low-risk changes when the project permits it. Existing mandatory requirements remain in force.
