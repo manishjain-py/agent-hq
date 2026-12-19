@@ -5,12 +5,12 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: ef38761
+last_commit: 666109b
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T10:25:30Z
-next: Begin with the audience for the dashboard.
+updated: 2026-12-19T10:25:43Z
+next: Await the first interview answer about public visibility.
 ---
 
 # Ways of working
@@ -34,7 +34,7 @@ Discovery and interview only. No rollout, policy edits or changes to existing re
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Dashboard visibility](questions/2026-12-19T102543Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
