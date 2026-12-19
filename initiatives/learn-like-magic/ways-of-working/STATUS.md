@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 47232f3
+last_commit: f5e7351
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:37:03Z
+updated: 2026-12-19T17:37:56Z
 next: Review the first proposed principle and prepare a consistent written-source check for the remaining machines.
 ---
 
@@ -26,6 +26,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 ## Done
 
 - Reviewed the current HQ startup requirements and checked both Telegram routes.
+- [One-machine discovery brief](notes/machine-check.md)
 - [First comparison and open topics](notes/discovery.md)
 
 ## Next steps
