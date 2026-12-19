@@ -29,3 +29,4 @@ Compare fresh starts, continuing sessions and account switches. Check actual beh
 3. 2026-12-19 · HQ holds the agreed principles, common procedures and approved exceptions. Link from HQ to execution steps maintained by each project or tool.
 4. 2026-12-19 · Open the full guide inside Agent HQ after sign-in, with a project selector showing the applicable rules and exceptions.
 5. 2026-12-19 · Manish can approve a lasting change in any agent conversation after reviewing the proposed wording and scope. The agent then updates HQ. One-time instructions stay with the task.
+6. 2026-12-19 · New sessions fetch the latest approved guide. Existing sessions keep their starting version until they finish. Explicit stop instructions apply as soon as received.
