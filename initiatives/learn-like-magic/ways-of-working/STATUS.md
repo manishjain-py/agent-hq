@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: cbfae22
+last_commit: 6c27ef7
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:49:33Z
+updated: 2026-12-19T17:49:37Z
 next: Review how to choose models and reasoning effort without relying on stale instructions. Four device checks still await local sessions.
 ---
 
@@ -35,7 +35,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 18](questions/2026-12-19T174937Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
