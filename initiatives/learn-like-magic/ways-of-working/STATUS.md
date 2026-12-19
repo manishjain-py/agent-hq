@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: dac1fc9
+last_commit: 89eedee
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T18:02:16Z
+updated: 2026-12-19T18:07:12Z
 next: Run only the approved fictional pilot on this Mac, verify the evidence and return results to Manish.
 ---
 
@@ -21,7 +21,7 @@ Re-evaluate the purpose and usefulness of each practice with Manish. Make agreed
 
 ## Where it stands
 
-Interview in progress. Decisions are in the discovery note. No rollout or background jobs.
+The one-Mac pilot is running on temporary fictional tasks. Model eligibility was tightened during testing. Prior runs are excluded. No configuration change or rollout.
 
 ## Done
 
