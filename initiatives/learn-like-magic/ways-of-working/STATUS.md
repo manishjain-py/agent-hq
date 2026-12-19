@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 5d0a4b7
+last_commit: d6e66d9
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:40:47Z
+updated: 2026-12-19T17:40:50Z
 next: Define how an agent recognizes important work. Four device checks still await local sessions.
 ---
 
@@ -35,7 +35,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 15](questions/2026-12-19T174050Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
