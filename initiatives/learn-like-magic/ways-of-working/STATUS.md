@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 01525cc
+last_commit: b40144b
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:52:00Z
+updated: 2026-12-19T17:52:03Z
 next: Agree the handoff fallback for agents without a reliable context meter. Four device checks still await local sessions.
 ---
 
@@ -35,7 +35,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 20](questions/2026-12-19T175203Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
