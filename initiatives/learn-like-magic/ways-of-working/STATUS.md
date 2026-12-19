@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 48b085c
+last_commit: d9e9517
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:30:04Z
+updated: 2026-12-19T17:30:07Z
 next: Define which work the shared agreements cover.
 ---
 
@@ -34,7 +34,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 9](questions/2026-12-19T173007Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
