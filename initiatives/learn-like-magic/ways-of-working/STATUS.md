@@ -1,16 +1,16 @@
 ---
 title: Ways of working
 goal: Agree how agents find and apply shared and project-specific working agreements across devices.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 2e93b07
+last_commit: 0efe22e
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T15:53:08Z
-next: Choose how Manish and agents will access the full guide.
+updated: 2026-12-19T17:26:19Z
+next: Agree how Manish can approve a lasting change to the guide.
 ---
 
 # Ways of working
@@ -21,7 +21,7 @@ Re-evaluate the purpose and usefulness of each practice with Manish. Make agreed
 
 ## Where it stands
 
-Waiting for the answer to question 4. Decisions are recorded in the discovery note. No rollout or background jobs.
+Interview in progress. Decisions are in the discovery note. No rollout or background jobs.
 
 ## Done
 
@@ -30,11 +30,11 @@ Waiting for the answer to question 4. Decisions are recorded in the discovery no
 
 ## Next steps
 
-1. Choose how Manish and agents will access the full guide.
+1. Agree how Manish can approve a lasting change to the guide.
 
 ## Blockers and questions for Manish
 
-- [Question 4](questions/2026-12-19T155152Z--codex-unknown-mac48--vwvuzv.md)
+- None yet.
 
 ## Links
 
