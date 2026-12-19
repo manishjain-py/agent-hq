@@ -1,15 +1,15 @@
 ---
 title: Ways of working
 goal: Agree how agents find and apply shared and project-specific working agreements across devices.
-state: paused
+state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 031a834
+last_commit: 3123c81
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T10:29:50Z
+updated: 2026-12-19T10:30:24Z
 next: Decide what belongs in the shared guide.
 ---
 
@@ -21,7 +21,7 @@ Make the agreements easy for Manish to see and update, and reliable for each age
 
 ## Where it stands
 
-Waiting for the answer to question 3. Decisions are recorded in the discovery note. No implementation or rollout. No background jobs.
+Resumed for a scope clarification. Question 3 is open. No rollout or background jobs.
 
 ## Done
 
