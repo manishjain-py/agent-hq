@@ -9,7 +9,7 @@ last_commit: b906a8d
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/97
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-19T04:43:51Z
+updated: 2026-12-19T06:13:25Z
 next: This Mac made ready for Codex chapters, then one short sitting with Manish for the real trial in the Codex app; then the 48 GB Mac and the proof chapters
 ---
 
