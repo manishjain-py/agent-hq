@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: a9f0fef
+last_commit: 705820b
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T18:00:44Z
+updated: 2026-12-19T18:00:54Z
 next: Decide whether to run the isolated first pilot. Four other device checks are pending.
 ---
 
@@ -36,7 +36,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 26](questions/2026-12-19T180054Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
