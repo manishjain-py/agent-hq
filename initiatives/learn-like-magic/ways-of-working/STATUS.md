@@ -5,12 +5,12 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 99889d6
+last_commit: a9f0fef
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:59:25Z
-next: Consolidate the interview and define the scope and proof for a small isolated pilot. Four local device checks remain pending.
+updated: 2026-12-19T18:00:44Z
+next: Decide whether to run the isolated first pilot. Four other device checks are pending.
 ---
 
 # Ways of working
@@ -26,12 +26,13 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 ## Done
 
 - Reviewed the current HQ startup requirements and checked both Telegram routes.
+- [Proposed pilot and pass criteria](notes/pilot.md)
 - [One-machine discovery brief](notes/machine-check.md)
 - [First comparison and open topics](notes/discovery.md)
 
 ## Next steps
 
-1. Consolidate the interview and define the scope and proof for a small isolated pilot. Four local device checks remain pending.
+1. Decide whether to run the proposed pilot. Keep remaining device checks separate.
 
 ## Blockers and questions for Manish
 
