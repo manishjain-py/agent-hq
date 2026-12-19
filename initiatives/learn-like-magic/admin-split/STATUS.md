@@ -5,12 +5,12 @@ state: active
 owner: code-manishsimplifyloop-mac36
 owner_session: 36c2n3
 repos: manishjain-py/learnlikemagic@feat/run-server-checks
-last_commit: 04c82331e
+last_commit: 8fea69b6c
 pr: https://github.com/manishjain-py/learnlikemagic/pull/914
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-19T00:36:12Z
-next: app pull request 914 (the run checks): its push, reviews, test gate and merge; then one Content Lab pull request; then the choice per machine of a run's server, built as a draft in the Content Lab. The content pages are switched to the admin server
+updated: 2026-12-19T02:26:31Z
+next: the Content Lab pull request for the choice per machine of a run's server (built, read and folded); then the core deletion's draft pull request, merged after every moved route's quiet week (about 2026-12-26) and Manish's walk. Every kept admin page reads from the admin server since 2026-12-19 02:23 UTC. Older: The content pages are switched to the admin server
 ---
 
 # Admin split
@@ -46,9 +46,9 @@ admin pages may be deleted.
 
 ## Next steps
 
-1. The watch over the UX team's page is paused at Manish's word since 2026-12-14; when he resumes it, it starts from the admin repo's copy of its skill.
-2. The interview about the admin pages (ready: eleven short questions), then a ten-minute walk with Manish.
-3. From 2026-12-24, after a quiet week, the old code leaves the core.
+1. The UX team's watch runs again since 2026-12-18, from the admin repo, at Manish's word.
+2. No pages interview: every admin page is kept (Manish, 2026-12-18), and all of them read from the admin server since 2026-12-19. A ten-minute walk with Manish before the deletion.
+3. The old code leaves the core (built and reviewed) after every moved route's quiet week, about 2026-12-26.
 4. The content server moves to the Content Lab in seven small steps; the first two are done (912, lab 89); the third makes the admin server answer the content pages (app 913 first, then admin 13).
 
 ## Blockers and questions for Manish
