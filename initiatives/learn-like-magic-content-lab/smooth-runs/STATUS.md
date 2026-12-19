@@ -9,7 +9,7 @@ last_commit: 58e5363
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/97
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-19T17:52:52Z
+updated: 2026-12-19T18:30:59Z
 next: The package that lets real chapters run the new rules (its merge, then a one-line switch), then the first real chapter on the 64 GB Mac; then the 48 GB Mac, the Claude chapters and the Windows laptop
 ---
 
@@ -241,6 +241,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-19T15:41:13Z: smooth-runs-controller-30 hands off on purpose at about 41% of its context, after the practice chapter passed, and launches smooth-runs-controller-31 as its successor, on Opus 5.5 at max effort; it owns this page until the successor's takeover entry. In work: the lab change for real chapters (its last part makes the questions plainer; still switched off), and app pull request 917, which merges after the admin split's app change 918 is live and healthy. Nothing is open with Manish: he made the sign-in, and the old daily student check on the 64 GB Mac was deleted on his word. Next: both merges, the switch, then the first real chapter.
 
 2026-12-19T15:42:28Z: smooth-runs-controller-31 (Claude Code, Opus 5.5 at max effort, mac64, HQ session pm01q9) owns this page. It took over from smooth-runs-controller-30 (session k54xj7), which handed off on purpose after the practice chapter passed and launched it as its successor. Checked at the takeover: the lab's main is at the head the hand-off names (1fb9c6b); the app's main holds the admin split's pull request 918 (7e102ba, its backend deploy still running at 15:42 UTC); the builder of the package that lets real chapters run the new rules works on part 5; both Telegram senders pass their local check; the 64 GB Mac is unlocked and kept awake by this session. Nothing is open with Manish. Next: app pull request 917 once 918 is deployed and healthy, then that package to its merge, then the one-line switch, then the first real chapter.
+
+2026-12-19T18:30:59Z: smooth-runs-controller-31 hands off on purpose at about 40% of its context and launches smooth-runs-controller-32 as its successor, on Opus 5.5 at max effort; it owns this page until the successor's takeover entry. App pull request 917 and its lab half are merged and live. The package that lets real chapters run the new rules holds the lab's new main; all its tests and the offline rehearsal pass; three faults that the merge opened are being fixed. Nothing of ours is open with Manish. The admin split's coordinated switch has its quiet window on Monday 21 December, 04:00 to 06:00 UTC; nothing of ours is open on any Mac then. Next: the package's pull request and merge (switch off), the one-line switch, the first real chapter on Sunday morning Indian time.
 
 ## Done
 
