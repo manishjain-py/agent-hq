@@ -41,3 +41,4 @@ Compare fresh starts, continuing sessions and account switches. Check actual beh
 15. 2026-12-19 · The agent uses its judgment to decide whether an initiative is important. It may weigh impact, size or any other relevant factor. There is no fixed threshold.
 16. 2026-12-19 · Conclude with a short recap of the problem, agreed solution, decisions, execution plan and success criteria. When execution is already authorized, proceed within that scope without a second confirmation. Planning alone does not authorize implementation.
 17. 2026-12-19 · The controller uses its judgment about what to handle directly and what to delegate, including coding. It remains accountable for the outcome.
+18. 2026-12-19 · Agents choose the most suitable available model and reasoning effort for the task, considering complexity, importance, reliability, speed and subscription availability. Respect explicit instructions, authorized subscriptions and spending limits.
