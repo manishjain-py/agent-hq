@@ -9,8 +9,8 @@ last_commit: a7cdb4c
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T10:27:19Z
-next: Agree how shared rules and exceptions fit together.
+updated: 2026-12-19T10:27:55Z
+next: Decide what belongs in the shared guide.
 ---
 
 # Ways of working
@@ -30,11 +30,11 @@ The interview is under way. No implementation or rollout. Nothing running in the
 
 ## Next steps
 
-1. Agree how shared rules and exceptions fit together.
+1. Decide what belongs in the shared guide.
 
 ## Blockers and questions for Manish
 
-- [Question 2](questions/2026-12-19T102719Z--codex-unknown-mac48--vwvuzv.md)
+- None yet.
 
 ## Links
 
