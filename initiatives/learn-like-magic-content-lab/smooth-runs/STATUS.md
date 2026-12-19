@@ -5,7 +5,7 @@ state: active
 owner: code-simplifyloopgmail-mac64
 owner_session: pm01q9
 repos: manishjain-py/learnlikemagic@main
-last_commit: 00bcb93
+last_commit: 58e5363
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/97
 related: learn-like-magic/admin-split
 started: 2026-12-17
