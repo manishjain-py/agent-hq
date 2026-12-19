@@ -3,13 +3,13 @@ title: UX Feedback auto-watch
 goal: Answer each UX team report on the UX Feedback page with a fix run, until Manish asks to stop
 state: active
 owner: code-unknown-mac36
-owner_session: ncg1f3
+owner_session: 6b69h0
 repos: manishjain-py/learnlikemagic-admin@main, manishjain-py/learnlikemagic@main
 last_commit: none
 pr: https://github.com/manishjain-py/learnlikemagic/pull/626
 related: learn-like-magic/admin-split
 started: 2026-12-13
-updated: 2026-12-19T08:03:52Z
+updated: 2026-12-19T16:41:59Z
 next: Watch the page; one report's preview waits on the UX team's check
 ---
 
@@ -24,10 +24,10 @@ hands off to a fresh controller before its context or the account's weekly usage
 
 ## Where it stands
 
-`ux-feedback-controller-66` (session `ncg1f3`) took over this entry on 2026-12-19 from owner session `c06cbf`
-(`ux-feedback-controller-62`), working from `ux-feedback-controller-65`'s written hand-off (PR 626, comment
-7857519890), on Manish's answer a to the takeover question: each new controller now takes over this entry itself
-after the written hand-off. The controller runs on mac36 from the admin repo; its page watcher, weekly-usage loop
+`ux-feedback-controller-67` (session `6b69h0`) took over this entry on 2026-12-19 at 16:41 UTC from owner
+session `ncg1f3` (`ux-feedback-controller-66`), working from its written hand-off (PR 626, comment 7870740199), under
+Manish's answer a to the takeover question: each new controller takes over this entry itself after the written
+hand-off. The controller runs on mac36 from the admin repo; its page watcher, weekly-usage loop
 and PR 626 poll run as background jobs in its session. No UX run or helper session is live. One report's preview
 waits on the UX team's check, and the team's approval brings a build run. The controller also orders the shared
 heavy-step lock on mac36 for other initiatives (the admin split asks it before each heavy step). The watch keeps no
@@ -42,6 +42,7 @@ on PR 626 in the private product repo; this file holds only a public summary.
    answered the takeover question (a).
 4. 2026-12-19: heavy-step goes given on mac36 for the admin split (six admin page checks, one full app test gate).
 5. 2026-12-19: the UX skills' lessons merged (admin repo PR 25), the takeover rule from Manish's answer a among them.
+6. 2026-12-19: `ux-feedback-controller-67` started from `-66`'s written hand-off; both reporting paths checked.
 
 ## Next steps
 
