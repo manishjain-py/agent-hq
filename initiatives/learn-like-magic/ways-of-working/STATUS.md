@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: c1efb12
+last_commit: 92c7c4f
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:32:51Z
+updated: 2026-12-19T17:32:55Z
 next: Decide what to do with old copies of shared rules after verifying the replacement.
 ---
 
@@ -34,7 +34,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 11](questions/2026-12-19T173255Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
