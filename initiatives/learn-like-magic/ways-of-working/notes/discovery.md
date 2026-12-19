@@ -1,0 +1,17 @@
+# Working agreements discovery
+
+Preliminary findings on 19 December 2026. This page does not introduce or change any rules.
+
+## What exists
+
+- The [earlier rollout](../../../agent-hq/repo-onboarding/notes/rollout.md) covered eleven repositories including HQ. Its checks distinguish finding instructions from following them.
+- The [dashboard](../../../../dashboard/README.md) publishes pages from the public HQ repository. Readers need no sign-in. Only public information belongs here, including in questions and commit metadata.
+- The [HQ rulebook](../../../../AGENTS.md) already covers reporting, ownership, explicit takeover and inter-agent messages. Supervisors report for workers. Keep isolated jobs within their own briefs.
+- The current machine registry covers three Macs and a Windows laptop plus cloud. The requested scope includes a fourth Mac. A registry entry is not a test of that machine.
+- The initial comparison reviewed this Mac, shared tools and selected project instructions on the default branches. Some local copies differ from upstream. Other devices and account combinations are unverified.
+
+## For the interview
+
+Decide what can appear publicly. Then agree where shared rules and exceptions live, how changes are approved, and how to resolve conflicting instructions. Identify which tasks and roles each rule covers. Preserve each project's own execution details and the evidence needed for a new session to resume.
+
+Compare fresh starts, continuing sessions and account switches. Check actual behaviour when a source changes or cannot be reached. Plan a small reversible trial before any rollout. Keep detailed inventories and private examples off public HQ.
