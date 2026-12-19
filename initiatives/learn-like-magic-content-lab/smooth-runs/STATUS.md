@@ -9,7 +9,7 @@ last_commit: 6b79b72
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/97
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-19T07:40:32Z
+updated: 2026-12-19T15:31:58Z
 next: This Mac made ready for Codex chapters, then one short sitting with Manish for the real trial in the Codex app; then the 48 GB Mac and the proof chapters
 ---
 
@@ -235,6 +235,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-19T07:39:22Z: smooth-runs-controller-29 hands off on purpose at about 42% of its context, so that one fresh session can hold the whole third try, and launches smooth-runs-controller-30 as its successor, on Opus 5.5 at max effort; it owns this page until the successor's takeover entry. Since its takeover: Manish unlocked the 64 GB Mac at 06:12 UTC and typed that a session may keep the Mac awake itself (it does). The practice chapter's second try stopped at step 15 on a real timing fault in the lab's runner; lab pull request 101 fixes it and is merged (1fb9c6b, 07:38 UTC; undo: revert that merge). The build for real chapters under the new rules has all four parts (switch off); app pull request 917 is reviewed twice and waits for the end of the trial. Both main branches stand still again. Next: the third try from step 01, with one sign-in by Manish in it.
 
 2026-12-19T07:40:32Z: smooth-runs-controller-30 (Claude Code, Opus 5.5 at max effort, mac64, HQ session k54xj7) owns this page. It took over from smooth-runs-controller-29 (session dsv1zb), which handed off on purpose between the second and the third try of the practice chapter and launched it as its successor. The second try stopped on a real timing fault in the lab's runner; lab pull request 101 fixed it and is merged. Checked at the takeover: both main branches are at the heads the hand-off names (lab 1fb9c6b, app 6b79b72) and stand still until the sitting ends; both senders pass their local check; the 64 GB Mac is unlocked and kept awake by this session. Open with Manish: the sitting (2026-12-19T023009Z), which needs one sign-in about an hour after the third try's start, and one small yes or no without hurry (the daily student check on the 64 GB Mac). Next: the third try from step 01.
+
+2026-12-19T15:31:58Z: the practice chapter on the 64 GB Mac PASSED on its third try (15:28 UTC): every step of the sheet, with nothing written to production and nothing paid. It proves the new rules in the real Codex app: stops that ask in plain words, a reply typed while the chat is busy, a usage limit that waits for him, a change of account, a clean end. Both main branches are free again. In work now: plainer questions (the app hid the end of a long one), one last small fix in app pull request 917, then the large lab change for real chapters, still switched off. One small yes or no is open with Manish: switch off the old daily student check on that Mac.
 
 ## Done
 
