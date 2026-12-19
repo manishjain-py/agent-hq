@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: bad7a9e
+last_commit: 51319dc
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:47:52Z
+updated: 2026-12-19T17:47:56Z
 next: Review the division of work between the controller and its workers. Four device checks still await local sessions.
 ---
 
@@ -35,7 +35,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 17](questions/2026-12-19T174756Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
