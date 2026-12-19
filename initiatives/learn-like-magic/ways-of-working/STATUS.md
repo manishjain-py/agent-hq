@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: bd0f117
+last_commit: a7cdb4c
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T10:27:06Z
+updated: 2026-12-19T10:27:19Z
 next: Agree how shared rules and exceptions fit together.
 ---
 
@@ -34,7 +34,7 @@ The interview is under way. No implementation or rollout. Nothing running in the
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 2](questions/2026-12-19T102719Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
