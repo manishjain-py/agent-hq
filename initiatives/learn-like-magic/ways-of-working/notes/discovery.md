@@ -42,3 +42,4 @@ Compare fresh starts, continuing sessions and account switches. Check actual beh
 16. 2026-12-19 · Conclude with a short recap of the problem, agreed solution, decisions, execution plan and success criteria. When execution is already authorized, proceed within that scope without a second confirmation. Planning alone does not authorize implementation.
 17. 2026-12-19 · The controller uses its judgment about what to handle directly and what to delegate, including coding. It remains accountable for the outcome.
 18. 2026-12-19 · Agents choose the most suitable available model and reasoning effort for the task, considering complexity, importance, reliability, speed and subscription availability. Respect explicit instructions, authorized subscriptions and spending limits.
+19. 2026-12-19 · For continuing work with measurable context usage, start preparing the handoff at 50% used and aim to complete the transfer by 55%. This is the shared default.
