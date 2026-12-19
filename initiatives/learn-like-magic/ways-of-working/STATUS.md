@@ -5,12 +5,12 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 89eedee
+last_commit: d0bedc1
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T18:07:12Z
-next: Run only the approved fictional pilot on this Mac, verify the evidence and return results to Manish.
+updated: 2026-12-19T18:20:01Z
+next: Review the first pilot before any expansion or adoption.
 ---
 
 # Ways of working
@@ -21,11 +21,12 @@ Re-evaluate the purpose and usefulness of each practice with Manish. Make agreed
 
 ## Where it stands
 
-The one-Mac pilot is running on temporary fictional tasks. Model eligibility was tightened during testing. Prior runs are excluded. No configuration change or rollout.
+The one-Mac pilot finished. All three clients showed the expected behaviour on seven fictional checks. See first results for the failures, exclusions and limits. Nothing running. No rollout.
 
 ## Done
 
 - Reviewed the current HQ startup requirements and checked both Telegram routes.
+- [First results](notes/first-results.md)
 - [Proposed pilot and pass criteria](notes/pilot.md)
 - [One-machine discovery brief](notes/machine-check.md)
 - [First comparison and open topics](notes/discovery.md)
