@@ -3,13 +3,13 @@ title: Smooth chapter runs everywhere
 goal: Chapter runs are as smooth and autonomous on Codex, on any subscription, and on the Windows laptop for both Claude Code and Codex, as Claude Code runs are on the Macs
 state: active
 owner: code-simplifyloopgmail-mac64
-owner_session: dsv1zb
+owner_session: k54xj7
 repos: manishjain-py/learnlikemagic@main
 last_commit: 6b79b72
 pr: https://github.com/manishjain-py/learnlikemagic-content-lab/pull/97
 related: learn-like-magic/admin-split
 started: 2026-12-17
-updated: 2026-12-19T07:39:22Z
+updated: 2026-12-19T07:40:32Z
 next: This Mac made ready for Codex chapters, then one short sitting with Manish for the real trial in the Codex app; then the 48 GB Mac and the proof chapters
 ---
 
@@ -233,6 +233,8 @@ folds 93's last round, and pushes the chapter-flow branch and opens its pull req
 2026-12-19T04:43:51Z: smooth-runs-controller-29 (Claude Code, Opus 5.5 at max effort, mac64, HQ session dsv1zb) owns this page. It took over from smooth-runs-controller-28 (session f9z3hu), which handed off on purpose at about 35% of its context, between the first and the second try of the practice chapter, and launched it as its successor. The first try stopped on a slip in its own made-up data; lab pull request 100 fixed it and is merged. Checked at the takeover: both main branches are at the heads the hand-off names (lab c19ca08, app 562a65d) and stand still until the sitting ends; both senders pass their local check; the predecessor's record holds no word typed by Manish. Open with him: unlock the 64 GB Mac and leave it unlocked for about 3 hours (2026-12-19T040312Z), and the sitting itself (2026-12-19T023009Z), which still needs one sign-in. Next: the second try's steps 01 to 04, which need no screen; from step 05 on when the Mac is unlocked.
 
 2026-12-19T07:39:22Z: smooth-runs-controller-29 hands off on purpose at about 42% of its context, so that one fresh session can hold the whole third try, and launches smooth-runs-controller-30 as its successor, on Opus 5.5 at max effort; it owns this page until the successor's takeover entry. Since its takeover: Manish unlocked the 64 GB Mac at 06:12 UTC and typed that a session may keep the Mac awake itself (it does). The practice chapter's second try stopped at step 15 on a real timing fault in the lab's runner; lab pull request 101 fixes it and is merged (1fb9c6b, 07:38 UTC; undo: revert that merge). The build for real chapters under the new rules has all four parts (switch off); app pull request 917 is reviewed twice and waits for the end of the trial. Both main branches stand still again. Next: the third try from step 01, with one sign-in by Manish in it.
+
+2026-12-19T07:40:32Z: smooth-runs-controller-30 (Claude Code, Opus 5.5 at max effort, mac64, HQ session k54xj7) owns this page. It took over from smooth-runs-controller-29 (session dsv1zb), which handed off on purpose between the second and the third try of the practice chapter and launched it as its successor. The second try stopped on a real timing fault in the lab's runner; lab pull request 101 fixed it and is merged. Checked at the takeover: both main branches are at the heads the hand-off names (lab 1fb9c6b, app 6b79b72) and stand still until the sitting ends; both senders pass their local check; the 64 GB Mac is unlocked and kept awake by this session. Open with Manish: the sitting (2026-12-19T023009Z), which needs one sign-in about an hour after the third try's start, and one small yes or no without hurry (the daily student check on the 64 GB Mac). Next: the third try from step 01.
 
 ## Done
 
