@@ -1,16 +1,16 @@
 ---
 title: One standalone cinematic learning film
 goal: Make and verify a fresh short film and its short caption for private review
-state: active
+state: done
 owner: codex-unknown-mac48
 owner_session: 27roz5
 repos: manishjain-py/learnlikemagic-marketing@main
-last_commit: 5bb5660
+last_commit: f8bfd65
 pr: none
 related: none
 started: 2026-12-19
-updated: 2026-12-19T15:52:11Z
-next: Finish the source archive checks and merge the film record.
+updated: 2026-12-19T15:54:31Z
+next: No production work remains. Any revisions or public posting are separate.
 ---
 
 # One standalone cinematic learning film
@@ -19,13 +19,13 @@ next: Finish the source archive checks and merge the film record.
 Make one fresh standalone learning film with Kiara.
 
 ## Where it stands
-The exact review cut passed story, visual and separate listening reviews. Both private destinations returned receipts for the film and caption. No public posting. The local and private off-machine archives contain the five media objects, and the restored movie is byte-identical. Marketing PR 14 passed CI. Code review and an edit-workspace replay check are in progress.
+Both private film deliveries and both caption receipts were verified. Digital picture, story and independent listening checks passed. No physical device check or public post. The archived master restores byte for byte. Rebuilding reproduced the same audio with minor picture encoding differences. Marketing PR 14 merged at f8bfd65. All 51 tests, size guard and merged CI passed. Codex had no findings. CodeRabbit did not respond. Routine closeout sent. No active runs.
 
 ## Done
-Delivered the reviewed film and verified the archive
+Completed the school bag zip review cut and merged the film record
 
 ## Next steps
-Finish the source archive checks and merge the film record.
+No production work remains. Any revisions or public posting are separate.
 
 ## Blockers and questions for Manish
 See current status above.
