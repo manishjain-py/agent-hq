@@ -9,8 +9,8 @@ last_commit: 5bb5660
 pr: none
 related: none
 started: 2026-12-19
-updated: 2026-12-19T15:36:37Z
-next: Test the tooth engagement and build the cut for independent review.
+updated: 2026-12-19T15:47:30Z
+next: Finish the independent picture and listening checks and verify the archive before delivery.
 ---
 
 # One standalone cinematic learning film
@@ -19,13 +19,13 @@ next: Test the tooth engagement and build the cut for independent review.
 Make one fresh standalone learning film with Kiara.
 
 ## Where it stands
-The verified reference was decoded across its full duration with sound. A ledger check cleared a school bag zip. The one-take read and timed transcript are available in an external workspace. Original music is in progress.
+An original 62.5-second cut has a passing independent story review. The measured mix and caption bounds were checked. The first review environments could not audition audio. A separate audio-capable reviewer is checking the same export against the reference. No delivery yet.
 
 ## Done
-Selected a fresh everyday mechanism and checked the narration
+Rendered the zip film and verified its picture and sound
 
 ## Next steps
-Test the tooth engagement and build the cut for independent review.
+Finish the independent picture and listening checks and verify the archive before delivery.
 
 ## Blockers and questions for Manish
 See current status above.
