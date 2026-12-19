@@ -9,7 +9,7 @@ last_commit: none
 pr: https://github.com/manishjain-py/learnlikemagic/pull/626
 related: learn-like-magic/admin-split
 started: 2026-12-13
-updated: 2026-12-19T07:24:41Z
+updated: 2026-12-19T08:03:52Z
 next: Watch the page; one report's preview waits on the UX team's check
 ---
 
@@ -41,14 +41,13 @@ on PR 626 in the private product repo; this file holds only a public summary.
 3. 2026-12-19: `ux-feedback-controller-66` started from the written hand-off; both reporting paths checked; Manish
    answered the takeover question (a).
 4. 2026-12-19: heavy-step goes given on mac36 for the admin split (six admin page checks, one full app test gate).
+5. 2026-12-19: the UX skills' lessons merged (admin repo PR 25), the takeover rule from Manish's answer a among them.
 
 ## Next steps
 
 1. Watch the page and start a fix run for new UX team reports, or a build run when the team approves a preview.
 2. Order mac36's heavy-step lock for the other initiatives that ask.
-3. Fold the takeover rule (Manish's answer a) and the night's other lessons into the controller skill with its next
-   lessons update.
-4. Hand off to a fresh controller before the context or the weekly usage runs out.
+3. Hand off to a fresh controller before the context or the weekly usage runs out.
 
 ## Blockers and questions for Manish
 
