@@ -9,7 +9,7 @@ last_commit: 8fea69b6c
 pr: https://github.com/manishjain-py/learnlikemagic/pull/914
 related: learn-like-magic-content-lab/smooth-runs, learn-like-magic-content-lab/exam-pilot, learn-like-magic/ux-feedback-autowatch, learn-like-magic/telugu
 started: 2026-12-17
-updated: 2026-12-19T10:52:31Z
+updated: 2026-12-19T12:57:58Z
 next: the Content Lab pull request for the choice per machine of a run's server (built, read and folded); then the core deletion's draft pull request, merged after every moved route's quiet week (about 2026-12-26) and Manish's walk. Every kept admin page reads from the admin server since 2026-12-19 02:23 UTC. Older: The content pages are switched to the admin server
 ---
 
