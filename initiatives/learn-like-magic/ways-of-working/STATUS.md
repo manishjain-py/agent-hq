@@ -1,15 +1,15 @@
 ---
 title: Ways of working
 goal: Agree how agents find and apply shared and project-specific working agreements across devices.
-state: active
+state: paused
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 7b64cb3
+last_commit: a3eb9f3
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T10:30:43Z
+updated: 2026-12-19T10:30:50Z
 next: Decide what belongs in the shared guide.
 ---
 
