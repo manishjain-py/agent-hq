@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 80ca19f
+last_commit: ec376ce
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:52:58Z
+updated: 2026-12-19T17:53:02Z
 next: Resolve how a planned transfer of ownership should be authorized. Four device checks still await local sessions.
 ---
 
@@ -35,7 +35,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 21](questions/2026-12-19T175302Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
