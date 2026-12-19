@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: d0bedc1
+last_commit: 5d51b34
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T18:20:01Z
+updated: 2026-12-19T18:20:10Z
 next: Review the first pilot before any expansion or adoption.
 ---
 
@@ -37,7 +37,7 @@ The one-Mac pilot finished. All three clients showed the expected behaviour on s
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 27](questions/2026-12-19T182010Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
