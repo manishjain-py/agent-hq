@@ -5,11 +5,11 @@ state: active
 owner: codex-unknown-mac48
 owner_session: vwvuzv
 repos: manishjain-py/agent-hq@main
-last_commit: 79754e9
+last_commit: 4fb6cd3
 pr: none
 related: agent-hq/repo-onboarding
 started: 2026-12-19
-updated: 2026-12-19T17:35:36Z
+updated: 2026-12-19T17:35:39Z
 next: Decide how to sequence reviews while completing discovery on the other machines.
 ---
 
@@ -34,7 +34,7 @@ Interview in progress. Decisions are in the discovery note. No rollout or backgr
 
 ## Blockers and questions for Manish
 
-- None yet.
+- [Question 13](questions/2026-12-19T173539Z--codex-unknown-mac48--vwvuzv.md)
 
 ## Links
 
